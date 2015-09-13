@@ -1,4 +1,4 @@
-**PseudoTV Live detection w/ no dialog playback:**
+**PseudoTV Live detection w/ min dialog playback:**
 
 `PseudoTV = xbmcgui.Window(10000).getProperty('PseudoTVRunning')`
 
