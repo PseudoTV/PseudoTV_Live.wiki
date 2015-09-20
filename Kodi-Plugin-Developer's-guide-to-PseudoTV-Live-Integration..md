@@ -7,3 +7,4 @@
 `#play by setresolved`
     `item = xbmcgui.ListItem(path=url)`
     `xbmcplugin.setResolvedUrl(int(sys.argv[1]), True, item)`
+
