@@ -21,9 +21,13 @@ Important labels that need to be set:
 Optional labels:
 
 *TVDBID/IMDBID
+
 *Description
+
 *Genre
+
 *Rating
+
 *Tagline
 
 It's important all plugins set as much setinfolabels as possible. 
