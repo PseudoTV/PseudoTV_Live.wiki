@@ -8,6 +8,7 @@
     `item = xbmcgui.ListItem(path=url)`
     `xbmcplugin.setResolvedUrl(int(sys.argv[1]), True, item)`
 
+
 **Integration:**
 
 Important labels that need to be set:
