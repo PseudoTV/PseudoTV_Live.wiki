@@ -19,11 +19,13 @@ Important labels that need to be set:
 *isFolder=True - All folders, ie: `xbmcplugin.addDirectoryItem(handle=addonHandle, url=url, listitem=li, isFolder=True)`
 
 Optional labels:
+
 *TVDBID/IMDBID
 *Description
 *Genre
 *Rating
 *Tagline
+
 It's important all plugins set as much setinfolabels as possible. 
 http://romanvm.github.io/xbmcstubs/docs/xbmcgui.ListItem-class.html
 
