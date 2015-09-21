@@ -11,8 +11,11 @@
 **Integration:**
 
 Important labels that need to be set:
+
 *Labelname/Foldername - Formats for TV and Movies should be "Showtitle (Year)"
+
 *IsPlayable=True - All playable links, ie: `li.setProperty('IsPlayable', 'true')
+
 *isFolder=True - All folders, ie: `xbmcplugin.addDirectoryItem(handle=addonHandle, url=url, listitem=li, isFolder=True)
 
 Optional labels:
