@@ -32,7 +32,6 @@ Optional labels:
 *Tagline
 
 It's important all plugins set as much setinfolabels as possible. 
-http://romanvm.github.io/xbmcstubs/docs/xbmcgui.ListItem-class.html
-
+http://romanvm.github.io/xbmcstubs/docs/xbmcgui.ListItem-class.html#setInfo
 
 
