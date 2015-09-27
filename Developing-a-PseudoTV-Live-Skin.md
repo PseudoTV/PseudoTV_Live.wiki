@@ -30,8 +30,6 @@ Labels:
 
 `$INFO[Window(10000)].Property(%s.Rating)]`
 
-`$INFO[Window(10000)].Property(%s.Managed)]`
-
 `$INFO[Window(10000)].Property(%s.Tagline)]`
 
 `$INFO[Window(10000)].Property(%s.Title)]`
