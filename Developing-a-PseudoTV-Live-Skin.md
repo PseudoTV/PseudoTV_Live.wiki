@@ -66,4 +66,4 @@ Labels:
 
 `$INFO[Window(10000)].Property(%s.isNEW)]`
 
-`$INFO[Window(10000)].Property(%s.Managed)]`
+`$INFO[Window(10000)].Property(%s.isManaged)]`
