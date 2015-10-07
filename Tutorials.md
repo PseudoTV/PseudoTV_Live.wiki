@@ -12,4 +12,4 @@
 
 *If you would like to access "Community Lists" navigate to the "Community/Donor" tab and enable/configure settings.*
 
-`If you are a PseudoTV Live "Donor" please enable/configure settings now.`
+*If you are a PseudoTV Live "Donor" please enable/configure settings now.*
