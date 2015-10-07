@@ -4,6 +4,10 @@
 
 2. [Install Lunatix's repository](http://wiki.xbmc.org/index.php?title=HOW-TO:Install_an_Add-on_from_a_zip_file)
 
-3. Enter PseudoTV Live Settings; 
+3. Install "PseudoTV Live" via "Kodi/Programs/get more..."
+
+4. After install, Enter PseudoTV Live Settings via "Kodi/context menu/addon settings"
+
+5. Assuming you are new to PseudoTV Live it's recommend you leave default options for most settings except the following:
 * If you would like to access "Community Lists" navigate to the "Community/Donor" tab and enable/configure settings.
 * If you are a PseudoTV Live "Donor" please enable/configure settings now.
