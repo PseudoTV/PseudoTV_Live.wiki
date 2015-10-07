@@ -10,6 +10,8 @@
 
 5. Assuming you are new to PseudoTV Live it's recommend you leave default options for most settings except the following: 
 
-* *If you would like to access "Community Lists" navigate to the "Community/Donor" tab and enable/configure settings.*
+* *If you would like to access "Community Lists" navigate to the "Community/Donor" tab and enable/configure settings. If you are a PseudoTV Live "Donor" please enable/configure settings as well. Click "OK" to save changes and then reenter settings.*
 
-* *If you are a PseudoTV Live "Donor" please enable/configure settings now.*
+* *If you plan to use LiveTV XMLTV data, head to the "DVR" tab and configure xmltv file location*
+
+* *Navigate to the "Autotune" tab and choose your desired sources, click "OK" and run PseudoTV Live.*
