@@ -9,6 +9,7 @@
 4. After install, Enter PseudoTV Live Settings via "Kodi/context menu/addon settings"
 
 5. Assuming you are new to PseudoTV Live it's recommend you leave default options for most settings except the following: 
+
 `If you would like to access "Community Lists" navigate to the "Community/Donor" tab and enable/configure settings.`
 
 `If you are a PseudoTV Live "Donor" please enable/configure settings now.`
