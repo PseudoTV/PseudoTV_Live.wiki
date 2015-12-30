@@ -6,7 +6,7 @@
 
 **Artwork:**
 
-`Set artwork for each window, a max of 4 artwork types per window (ie. poster,fanart, banner,landscape,clearlogo,clearart)`
+Set artwork for each window, a max of 4 artwork types per window (ie. poster,fanart, banner,landscape,clearlogo,clearart)
 
 `<onload>SetProperty(OVERLAY.type1,landscape,10000)</onload>`
 
@@ -24,17 +24,17 @@
 
 `<onload>SetProperty(EPG.type4,poster,10000)</onload>`
 
-`Artwork for OnNow Menu`
+Artwork for OnNow Menu
 
 `<onload>SetProperty(OVERLAY.ONNOW_TYPE,landscape,10000)</onload>`
 
-`Artwork for "Coming Up Next" Popup`
+Artwork for "Coming Up Next" Popup
 
 `<onload>SetProperty(OVERLAY.POPUP_TYPE,landscape,10000)</onload>`
 
 **Other:**
 
-`Change Row Count, recommend 3min, 6max`
+Change Row Count, recommend 3min, 6max
 
 `<onload>SetProperty(EPG.rowCount,6,10000)</onload>`
 
@@ -42,7 +42,7 @@
 
 **Textures:**
 
-`Artwork type needs to match what was set`
+Artwork type needs to match what was set
 
 `$INFO[Window(10000)].Property(OVERLAY.poster)]`
 
@@ -62,7 +62,7 @@
 
 **Labels:**
 
-`Currently Playing Info`
+Currently Playing Info
 
 `$INFO[Window(10000)].Property(OVERLAY.Year)]`
 
@@ -108,7 +108,7 @@
 
 `$INFO[Window(10000)].Property(OVERLAY.isManaged)]`
 
-`Coming Up Next Info`
+Coming Up Next Info
 
 `$INFO[Window(10000)].Property(OVERLAY.NEXT.Year)]`
 
@@ -160,7 +160,7 @@
 
 **Textures:**
 
-`Artwork type needs to match what was set`
+Artwork type needs to match what was set
 
 `$INFO[Window(10000)].Property(EPG.poster)]`
 
@@ -176,7 +176,7 @@
 
 **Labels:**
 
-`Currently Selected Info`
+Currently Selected Info
 
 `$INFO[Window(10000)].Property(EPG.Year)]`
 
