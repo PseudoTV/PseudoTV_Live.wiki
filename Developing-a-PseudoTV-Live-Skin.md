@@ -5,6 +5,7 @@
 ### Setting Properties :
 
 **Artwork:**
+
 `Set artwork for each window, a max of 4 artwork types per window (ie. poster,fanart, banner,landscape,clearlogo,clearart)`
 
 `<onload>SetProperty(OVERLAY.type1,landscape,10000)</onload>`
@@ -17,18 +18,23 @@
 `<onload>SetProperty(EPG.type4,poster,10000)</onload>`
 
 `Artwork for OnNow Menu`
+
 `<onload>SetProperty(OVERLAY.ONNOW_TYPE,landscape,10000)</onload>`
 
 `Artwork for "Coming Up Next" Popup`
+
 `<onload>SetProperty(OVERLAY.POPUP_TYPE,landscape,10000)</onload>`
 
 **Other:**
+
 `Change Row Count, recommend 3min, 6max`
+
 `<onload>SetProperty(EPG.rowCount,6,10000)</onload>`
 
 ### Info Properties:
 
 **Textures:**
+
 `Artwork type needs to match what was set`
 
 `$INFO[Window(10000)].Property(OVERLAY.poster)]`
@@ -37,8 +43,11 @@
 `$INFO[Window(10000)].Property(OVERLAY.landscape)]`   
 `$INFO[Window(10000)].Property(OVERLAY.clearlogo)]`
 `$INFO[Window(10000)].Property(OVERLAY.clearart)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.POPUP_ART)]`
+`$INFO[Window(10000)].Property(OVERLAY.ONNOW_ART)]`
 
 **Labels:**
+
 `Currently Playing Info`
 
 `$INFO[Window(10000)].Property(OVERLAY.Year)]`
@@ -63,3 +72,28 @@
 `$INFO[Window(10000)].Property(OVERLAY.Episode)]`
 `$INFO[Window(10000)].Property(OVERLAY.isNEW)]`
 `$INFO[Window(10000)].Property(OVERLAY.isManaged)]`
+
+`Coming Up Next Info`
+
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.Year)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.ID)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.Genre)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.Rating)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.Tagline)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.Title)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.Showtitle)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.Cleantitle)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.Chtype)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.Mpath)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.Mediapath)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.Chname)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.SEtitle)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.Type)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.DBID)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.EPID)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.Description)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.Playcount)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.Season)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.Episode)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.isNEW)]`
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.isManaged)]`
