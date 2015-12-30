@@ -5,23 +5,24 @@ script.pseudotv.live.TVOverlay.xml (ie, Main Window & Currently Playing Info)
 Setting Properties :
 
 Artwork:
+
 `Each window is allowed a max of 4 artwork types, ie (poster,fanart, banner,landscape,clearlogo,clearart)`
 
-`<onload>SetProperty(OVERLAY.type1,landscape,10000)</onload>
-`<onload>SetProperty(OVERLAY.type2,poster,10000)</onload>
-`<onload>SetProperty(OVERLAY.type3,landscape,10000)</onload>
-`<onload>SetProperty(OVERLAY.type4,poster,10000)</onload>
-`<onload>SetProperty(OVERLAY.ONNOW_TYPE,landscape,10000)</onload>
-`<onload>SetProperty(OVERLAY.POPUP_TYPE,landscape,10000)</onload>
-`<onload>SetProperty(EPG.type1,landscape,10000)</onload>
-`<onload>SetProperty(EPG.type2,poster,10000)</onload>
-`<onload>SetProperty(EPG.type3,landscape,10000)</onload>
-`<onload>SetProperty(EPG.type4,poster,10000)</onload>
+`<onload>SetProperty(OVERLAY.type1,landscape,10000)</onload>`
+`<onload>SetProperty(OVERLAY.type2,poster,10000)</onload>`
+`<onload>SetProperty(OVERLAY.type3,landscape,10000)</onload>`
+`<onload>SetProperty(OVERLAY.type4,poster,10000)</onload>`
+`<onload>SetProperty(OVERLAY.ONNOW_TYPE,landscape,10000)</onload>`
+`<onload>SetProperty(OVERLAY.POPUP_TYPE,landscape,10000)</onload>`
+`<onload>SetProperty(EPG.type1,landscape,10000)</onload>`
+`<onload>SetProperty(EPG.type2,poster,10000)</onload>`
+`<onload>SetProperty(EPG.type3,landscape,10000)</onload>`
+`<onload>SetProperty(EPG.type4,poster,10000)</onload>`
 
 Other:
 `Change Row Count, recommend 3min, 6max`
 
-`<onload>SetProperty(EPG.rowCount,6,10000)</onload>
+`<onload>SetProperty(EPG.rowCount,6,10000)</onload>`
 
 Info Properties:
 
