@@ -1,3 +1,15 @@
+Required files and media:
+
+`script.pseudotv.TVOverlay.xml`
+
+`script.pseudotv.EPG.xml`
+
+`script.pseudotv.live.Ondemand.xml`
+
+`script.pseudotv.live.Apps.xml`
+
+`script.pseudotv.live.DVR`
+
 # Available Properties
 
 ## script.pseudotv.live.TVOverlay.xml
