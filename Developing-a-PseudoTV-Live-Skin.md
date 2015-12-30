@@ -51,6 +51,7 @@
 `Currently Playing Info`
 
 `$INFO[Window(10000)].Property(OVERLAY.Year)]`
+
 `$INFO[Window(10000)].Property(OVERLAY.ID)]`
 `$INFO[Window(10000)].Property(OVERLAY.Genre)]`
 `$INFO[Window(10000)].Property(OVERLAY.Rating)]`
