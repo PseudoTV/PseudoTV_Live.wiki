@@ -6,7 +6,7 @@
 
 **Artwork:**
 
-Set artwork for each window, a max of 4 artwork types per window (ie. poster,fanart, banner,landscape,clearlogo,clearart)
+Set artwork for each window, a max of 4 artwork types per window (ie. poster,fanart, banner,landscape,clearlogo,clearart). Use duplicates to fill in unused artwork types. It's recommend you limit the artwork to two unique types, performance can be impacted when loading too much artwork.
 
 `<onload>SetProperty(OVERLAY.type1,landscape,10000)</onload>`
 
@@ -31,7 +31,7 @@ Artwork for OnNow Menu
 
 **Other:**
 
-Change Row Count, recommend 3min, 6max
+Change Row Count, recommend 3min, 6max. Performance can be greatly impacted when using more than 6 rows.
 
 `<onload>SetProperty(EPG.rowCount,6,10000)</onload>`
 
