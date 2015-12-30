@@ -1,10 +1,10 @@
 # Available Properties
 
-## script.pseudotv.live.TVOverlay.xml (ie, Main Window & Currently Playing Info)
+## script.pseudotv.live.TVOverlay.xml
 
-Setting Properties :
+### Setting Properties :
 
-Artwork:
+**Artwork:**
 `Set artwork for each window, a max of 4 artwork types per window (ie. poster,fanart, banner,landscape,clearlogo,clearart)`
 
 `<onload>SetProperty(OVERLAY.type1,landscape,10000)</onload>`
@@ -17,22 +17,18 @@ Artwork:
 `<onload>SetProperty(EPG.type4,poster,10000)</onload>`
 
 `Artwork for OnNow Menu`
-
 `<onload>SetProperty(OVERLAY.ONNOW_TYPE,landscape,10000)</onload>`
 
 `Artwork for "Coming Up Next" Popup`
-
 `<onload>SetProperty(OVERLAY.POPUP_TYPE,landscape,10000)</onload>`
 
-
-Other:
+**Other:**
 `Change Row Count, recommend 3min, 6max`
-
 `<onload>SetProperty(EPG.rowCount,6,10000)</onload>`
 
-**Info Properties:**
+### Info Properties:
 
-Textures:
+**Textures:**
 `Artwork type needs to match what was set`
 
 `$INFO[Window(10000)].Property(OVERLAY.poster)]`
@@ -42,7 +38,8 @@ Textures:
 `$INFO[Window(10000)].Property(OVERLAY.clearlogo)]`
 `$INFO[Window(10000)].Property(OVERLAY.clearart)]`
 
-Labels:
+**Labels:**
+`Currently Playing Info`
 
 `$INFO[Window(10000)].Property(OVERLAY.Year)]`
 `$INFO[Window(10000)].Property(OVERLAY.ID)]`
