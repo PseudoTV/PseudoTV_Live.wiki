@@ -28,9 +28,6 @@ Artwork for OnNow Menu
 
 `<onload>SetProperty(OVERLAY.ONNOW_TYPE,landscape,10000)</onload>`
 
-Artwork for "Coming Up Next" Popup
-
-`<onload>SetProperty(OVERLAY.POPUP_TYPE,landscape,10000)</onload>`
 
 **Other:**
 
@@ -39,27 +36,6 @@ Change Row Count, recommend 3min, 6max
 `<onload>SetProperty(EPG.rowCount,6,10000)</onload>`
 
 ### Info Properties:
-
-**Textures:**
-
-Artwork type needs to match what was set
-
-`$INFO[Window(10000)].Property(OVERLAY.poster)]`
-
-`$INFO[Window(10000)].Property(OVERLAY.fanart)]`
-
-`$INFO[Window(10000)].Property(OVERLAY.banner)]`
-
-`$INFO[Window(10000)].Property(OVERLAY.landscape)]`   
-
-`$INFO[Window(10000)].Property(OVERLAY.clearlogo)]`
-
-`$INFO[Window(10000)].Property(OVERLAY.clearart)]`
-
-`$INFO[Window(10000)].Property(OVERLAY.NEXT.POPUP_ART)]`
-
-`$INFO[Window(10000)].Property(OVERLAY.ONNOW_ART)]`
-
 
 **Labels:**
 
@@ -105,12 +81,30 @@ Currently Playing Info
 
 `$INFO[Window(10000)].Property(OVERLAY.Episode)]`
 
-
 **Bool:**
 
 `$INFO[Window(10000)].Property(OVERLAY.isNEW)]`
 
 `$INFO[Window(10000)].Property(OVERLAY.isManaged)]`
+
+
+**Art:**
+
+Artwork type needs to match what was set
+
+`$INFO[Window(10000)].Property(OVERLAY.poster)]`
+
+`$INFO[Window(10000)].Property(OVERLAY.fanart)]`
+
+`$INFO[Window(10000)].Property(OVERLAY.banner)]`
+
+`$INFO[Window(10000)].Property(OVERLAY.landscape)]`   
+
+`$INFO[Window(10000)].Property(OVERLAY.clearlogo)]`
+
+`$INFO[Window(10000)].Property(OVERLAY.clearart)]`
+
+`$INFO[Window(10000)].Property(OVERLAY.ONNOW_ART)]`
 
 
 Coming Up Next Info
@@ -155,9 +149,30 @@ Coming Up Next Info
 
 `$INFO[Window(10000)].Property(OVERLAY.NEXT.Episode)]`
 
+
+**Bool:**
+
 `$INFO[Window(10000)].Property(OVERLAY.NEXT.isNEW)]`
 
 `$INFO[Window(10000)].Property(OVERLAY.NEXT.isManaged)]`
+
+
+**Art:**
+
+Artwork type needs to match what was set
+
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.poster)]`
+
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.fanart)]`
+
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.banner)]`
+
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.landscape)]`   
+
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.clearlogo)]`
+
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.clearart)]`
+
 
 ## script.pseudotv.live.EPG.xml
 
