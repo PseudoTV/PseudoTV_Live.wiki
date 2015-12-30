@@ -60,6 +60,7 @@ Artwork type needs to match what was set
 
 `$INFO[Window(10000)].Property(OVERLAY.ONNOW_ART)]`
 
+
 **Labels:**
 
 Currently Playing Info
@@ -104,9 +105,13 @@ Currently Playing Info
 
 `$INFO[Window(10000)].Property(OVERLAY.Episode)]`
 
+
+**Bool:**
+
 `$INFO[Window(10000)].Property(OVERLAY.isNEW)]`
 
 `$INFO[Window(10000)].Property(OVERLAY.isManaged)]`
+
 
 Coming Up Next Info
 
@@ -161,6 +166,7 @@ Coming Up Next Info
 **Textures:**
 
 Artwork type needs to match what was set
+
 
 `$INFO[Window(10000)].Property(EPG.poster)]`
 
@@ -217,6 +223,8 @@ Currently Selected Info
 `$INFO[Window(10000)].Property(EPG.Season)]`
 
 `$INFO[Window(10000)].Property(EPG.Episode)]`
+
+**Bool:**
 
 `$INFO[Window(10000)].Property(EPG.isNEW)]`
 
