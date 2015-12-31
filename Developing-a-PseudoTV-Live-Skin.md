@@ -18,7 +18,7 @@ Required files and media:
 
 **Artwork:**
 
-Set artwork for each window, a max of 4 artwork types per window (ie. poster,fanart, banner,landscape,clearlogo,clearart). Use duplicates to fill in unused artwork types. It's recommend you limit the artwork to two unique types, performance can be impacted when loading too much artwork.
+Set artwork for each window, a max of 4 artwork types per window (ie. poster,fanart, banner,landscape,clearlogo,clearart). Use duplicates to fill in unused artwork types. It's recommend you limit the artwork to two unique types, performance can be impacted when loading too many.
 
 `<onload>SetProperty(OVERLAY.type1,landscape,10000)</onload>`
 
