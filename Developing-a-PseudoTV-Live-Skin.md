@@ -53,6 +53,12 @@ Change Row Count, recommend 3min, 6max. Performance can be greatly impacted when
 
 Currently Playing Info
 
+`$INFO[Window(10000)].Property(OVERLAY.Chtype)]`
+
+`$INFO[Window(10000)].Property(OVERLAY.Chnum)]`
+
+`$INFO[Window(10000)].Property(OVERLAY.TimeStamp)]`
+
 `$INFO[Window(10000)].Property(OVERLAY.Year)]`
 
 `$INFO[Window(10000)].Property(OVERLAY.ID)]`
@@ -116,10 +122,18 @@ Artwork type needs to match what was set
 
 `$INFO[Window(10000)].Property(OVERLAY.clearart)]`
 
+`$INFO[Window(10000)].Property(OVERLAY.LOGOART)]`
+
 `$INFO[Window(10000)].Property(OVERLAY.ONNOW_ART)]`
 
 
 Coming Up Next Info
+
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.Chtype)]`
+
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.Chnum)]`
+
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.TimeStamp)]`
 
 `$INFO[Window(10000)].Property(OVERLAY.NEXT.Year)]`
 
@@ -185,6 +199,7 @@ Artwork type needs to match what was set
 
 `$INFO[Window(10000)].Property(OVERLAY.NEXT.clearart)]`
 
+`$INFO[Window(10000)].Property(OVERLAY.NEXT.LOGOART)]`
 
 ## script.pseudotv.live.EPG.xml
 
@@ -207,9 +222,17 @@ Artwork type needs to match what was set
 
 `$INFO[Window(10000)].Property(EPG.clearart)]`
 
+`$INFO[Window(10000)].Property(EPG.LOGOART)]`
+
 **Labels:**
 
 Currently Selected Info
+
+`$INFO[Window(10000)].Property(EPG.Chtype)]`
+
+`$INFO[Window(10000)].Property(EPG.Chnum)]`
+
+`$INFO[Window(10000)].Property(EPG.TimeStamp)]`
 
 `$INFO[Window(10000)].Property(EPG.Year)]`
 
