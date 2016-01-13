@@ -53,11 +53,11 @@ Change Row Count, recommend 3min, 6max. Performance can be greatly impacted when
 
 Replace % with one of the below:
 
-'OVERLAY'      = Currently Playing Info
+`OVERLAY`      = Currently Playing Info
 
-'OVERLAY.NEXT' = Next Show details for Currently Playing channel
+`OVERLAY.NEXT` = Next Show details for Currently Playing channel
 
-'EPG'          = EPG focus Info
+`EPG`          = EPG focus Info
 
 
 `$INFO[Window(10000)].Property(%.Chtype)]`
