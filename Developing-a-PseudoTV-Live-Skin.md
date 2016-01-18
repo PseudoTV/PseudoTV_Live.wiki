@@ -223,5 +223,10 @@ Replace % with one of the below:
 
 Artwork type needs to match what was set
 
-$ = poster,fanart, banner,landscape,clearlogo,clearart,ONNOW_ART,LOGOART
+$ = poster,fanart, banner,landscape,clearlogo,clearart
+
 `$INFO[Window(10000)].Property(%.$)]`
+
+`$INFO[Window(10000)].Property(%.LOGOART)]`Channel Logo
+
+`$INFO[Window(10000)].Property(OVERLAY.ONNOW_ART)]` ONNOW Menu Artwork
