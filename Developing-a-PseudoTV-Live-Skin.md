@@ -60,36 +60,40 @@
 
 `321+=rowcount: Show Listing Channel Logos`
 
-`$INFO[Window(10000)].Property(EPG.DYNAMIC_LABEL)]: Position Label ie 'Now Watching/ON Now/Coming Up'
+`$INFO[Window(10000)].Property(EPG.DYNAMIC_LABEL)]: Position Label ie 'Now Watching/ON Now/Coming Up`
 
 
-## script.pseudotv.live.TVOverlay.xml
+## Overlay Controls & Properties
 
-### Setting Properties :
+script.pseudotv.live.TVOverlay.xml
+
+### Set Variables:
 
 **Artwork:**
 
-Set artwork for each window, a max of 4 artwork types per window (ie. poster,fanart, banner,landscape,clearlogo,clearart). Use duplicates to fill in unused artwork types. It's recommend you limit the artwork to two unique types, performance can be impacted when loading to many.
+Set artwork for each window, a max of 4 artwork types per xml. Use duplicates to fill in unused artwork types. It's recommend you limit the artwork to two unique types, performance can be impacted when loading to many.
 
-`<onload>SetProperty(OVERLAY.type1,landscape,10000)</onload>`
+% = poster,fanart, banner,landscape,clearlogo,clearart
 
-`<onload>SetProperty(OVERLAY.type2,poster,10000)</onload>`
+`<onload>SetProperty(OVERLAY.type1,%,10000)</onload>`
 
-`<onload>SetProperty(OVERLAY.type3,landscape,10000)</onload>`
+`<onload>SetProperty(OVERLAY.type2,%,10000)</onload>`
 
-`<onload>SetProperty(OVERLAY.type4,poster,10000)</onload>`
+`<onload>SetProperty(OVERLAY.type3,%,10000)</onload>`
 
-`<onload>SetProperty(EPG.type1,landscape,10000)</onload>`
+`<onload>SetProperty(OVERLAY.type4,%,10000)</onload>`
 
-`<onload>SetProperty(EPG.type2,poster,10000)</onload>`
+`<onload>SetProperty(EPG.type1,%,10000)</onload>`
 
-`<onload>SetProperty(EPG.type3,landscape,10000)</onload>`
+`<onload>SetProperty(EPG.type2,%,10000)</onload>`
 
-`<onload>SetProperty(EPG.type4,poster,10000)</onload>`
+`<onload>SetProperty(EPG.type3,%,10000)</onload>`
+
+`<onload>SetProperty(EPG.type4,%,10000)</onload>`
 
 Artwork for OnNow Menu
 
-`<onload>SetProperty(OVERLAY.ONNOW_TYPE,landscape,10000)</onload>`
+`<onload>SetProperty(OVERLAY.ONNOW_TYPE,%,10000)</onload>`
 
 
 **Other:**
@@ -98,6 +102,18 @@ Change Row Count, recommend 3min, 6max. Performance can be greatly impacted when
 
 `<onload>SetProperty(EPG.rowCount,6,10000)</onload>`
 
+`<onload>SetProperty(EPG.shadowColor,0xFF000000,10000)</onload>`
+
+`<onload>SetProperty(EPG.focused_textColor,0xFF0297eb,10000)</onload>`
+
+`<onload>SetProperty(EPG.textColor,0xFFFFFFFF,10000)</onload>`
+
+`<onload>SetProperty(EPG.textFont,font14,10000,10000)</onload>`
+
+
+
+
+##########################################
 ### Info Properties:
 
 **Labels:**
