@@ -60,8 +60,6 @@
 
 `321+=rowcount: Show Listing Channel Logos`
 
-`$INFO[Window(10000)].Property(EPG.DYNAMIC_LABEL)]: Position Label ie 'Now Watching/ON Now/Coming Up`
-
 
 ## Overlay Controls & Properties
 
@@ -111,43 +109,34 @@ Change Row Count, recommend 3min, 6max. Performance can be greatly impacted when
 `<onload>SetProperty(EPG.textFont,font14,10000,10000)</onload>`
 
 
-`321+=rowcount: Show Listing Channel Logos`
-
 `101: Loading Background Group`
-`101: Loading Background Group`
-`101: Loading Background Group`
-`101: Loading Background Group`
-`101: Loading Background Group`
-:background
-102:main overlay
-103:corner bug
-222:Moreinfo group/control (secondary overlay triggered by context button)
-OVERLAY.DYNAMIC_LABEL
-5007:seekbar group
-120: coming up popup control
-119: sidebar menu
-104:startover
-1012-1015:context options
-516-518: time controls
-130:sidebar alt control
-132:sidebar pos controls
-1000-1011: sidebar controls
+
+`102: Infobar Overlay Group`
+
+`103: Corner Channel Bug`
+
+`104: Startover Overlay Group`
+
+`119: Sidebar Menu Group`
+
+`1000-1011: Sidebar Menu Buttons`
+
+`120: Coming Up Popup Group`
+
+`130: Sidebar Alt "OnNow" menu group`
+
+`132:  Sidebar Alt "OnNow" menu position`
+
+`222:  MoreInfo Overlay Group (secondary overlay triggered by context button)`
+
+`5007: Seekbar Group`
+
+`1012-1015:: MoreInfo Overlay Context menu`
+
+`516-518:: Infobar/MoreInfo seekbar time labels`
 
 
-
-
-
-
-
-
-
-
-
-
-##########################################
-### Info Properties:
-
-**Labels:**
+# Info Properties:
 
 Replace % with one of the below:
 
@@ -157,6 +146,18 @@ Replace % with one of the below:
 
 `EPG`          = EPG focus Info
 
+`DVR`          = DVR focus Info
+
+`APPS`         = APPS focus Info
+
+`OnDemand`     = OnDemand focus Info
+
+
+**Labels:**
+
+`$INFO[Window(10000)].Property(%.DYNAMIC_LABEL)]: Position Label ie 'Now Watching/ON Now/Coming Up`
+
+`$INFO[Window(10000)].Property(%.Chtype)]`
 
 `$INFO[Window(10000)].Property(%.Chtype)]`
 
@@ -222,18 +223,5 @@ Replace % with one of the below:
 
 Artwork type needs to match what was set
 
-`$INFO[Window(10000)].Property(%.poster)]`
-
-`$INFO[Window(10000)].Property(%.fanart)]`
-
-`$INFO[Window(10000)].Property(%.banner)]`
-
-`$INFO[Window(10000)].Property(%.landscape)]`   
-
-`$INFO[Window(10000)].Property(%.clearlogo)]`
-
-`$INFO[Window(10000)].Property(%.clearart)]`
-
-`$INFO[Window(10000)].Property(%.LOGOART)]`
-
-`$INFO[Window(10000)].Property(%.ONNOW_ART)]`
+$ = poster,fanart, banner,landscape,clearlogo,clearart,ONNOW_ART,LOGOART
+`$INFO[Window(10000)].Property(%.$)]`
