@@ -14,37 +14,53 @@
 # Required PNGs:
 
 `TIME_BAR = 'pstvlTimeBar.png'`
+
 `TIME_BUTTON = 'pstvlTimeButton.png'`
+
 `BUTTON_FOCUS = 'pstvlButtonFocus.png'`
+
 `BUTTON_NO_FOCUS = 'pstvlButtonNoFocus.png'`
+
 `BUTTON_BACKGROUND_CONTEXT = 'pstvlContextBackground.png'`
+
 `BUTTON_GAUSS_CONTEXT = 'pstvlBackground_gauss.png'`
+
 `BUTTON_FOCUS_ALT = 'pstvlButtonFocusAlt.png'`
+
 `BUTTON_NO_FOCUS_ALT = 'pstvlButtonNoFocusAlt.png'`
 
 
 ## EPG Controls & Properties
+
  script.pseudotv.live.epg.xml
 
 `5001: Current Date`
+
 `5002: Left Arrow`
+
 `5003: Right Arrow`
+
 `5004: Show Listing Fade (past)`
+
 `5005: Show Listing Fade (future)`
+
 `5006: Current Time Button`
+
 `5007: Timebar position`
+
 `5008: Seekbar group`
+
 `101-103, Show Listing Time +=30min inc.`
+
 `111+=rowcount: Show Listing position.`
+
 `301+=rowcount: Show Listing Channel Names`
+
 `311+=rowcount: Show Listing Channel Numbers`
+
 `321+=rowcount: Show Listing Channel Logos`
+
 `$INFO[Window(10000)].Property(EPG.DYNAMIC_LABEL)]: Position Label ie 'Now Watching/ON Now/Coming Up'
-
-
- 
-
-
 
 
 ## script.pseudotv.live.TVOverlay.xml
