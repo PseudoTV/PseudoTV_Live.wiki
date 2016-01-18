@@ -111,6 +111,37 @@ Change Row Count, recommend 3min, 6max. Performance can be greatly impacted when
 `<onload>SetProperty(EPG.textFont,font14,10000,10000)</onload>`
 
 
+`321+=rowcount: Show Listing Channel Logos`
+
+`101: Loading Background Group`
+`101: Loading Background Group`
+`101: Loading Background Group`
+`101: Loading Background Group`
+`101: Loading Background Group`
+:background
+102:main overlay
+103:corner bug
+222:Moreinfo group/control (secondary overlay triggered by context button)
+OVERLAY.DYNAMIC_LABEL
+5007:seekbar group
+120: coming up popup control
+119: sidebar menu
+104:startover
+1012-1015:context options
+516-518: time controls
+130:sidebar alt control
+132:sidebar pos controls
+1000-1011: sidebar controls
+
+
+
+
+
+
+
+
+
+
 
 
 ##########################################
