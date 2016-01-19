@@ -117,6 +117,8 @@ Change Row Count, recommend 3min, 6max. Performance can be greatly impacted when
 
 `104: Startover Overlay Group`
 
+`105: PTVLnews RSS Feed`
+
 `119: Sidebar Menu Group`
 
 `1000-1011: Sidebar Menu Buttons`
