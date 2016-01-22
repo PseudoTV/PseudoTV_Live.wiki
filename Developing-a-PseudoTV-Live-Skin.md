@@ -157,7 +157,7 @@ Replace % with one of the below:
 
 **Labels:**
 
-`$INFO[Window(10000)].Property(%.DYNAMIC_LABEL)]: Position Label ie 'Now Watching/ON Now/Coming Up`
+`$INFO[Window(10000)].Property(%.DYNAMIC_LABEL)]: Position Label ie 'Ondemand/Already Seen/Now Watching/On Now/Coming Up`
 
 `$INFO[Window(10000)].Property(%.Chtype)]`
 
