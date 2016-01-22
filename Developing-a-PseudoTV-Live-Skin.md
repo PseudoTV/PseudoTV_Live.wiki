@@ -96,7 +96,7 @@ Artwork for OnNow Menu
 
 **Other:**
 
-Change Row Count, recommend 3min, 6max. Performance can be greatly impacted when using more than 6 rows.
+Change Row Count, recommend 3min, 6max. Performance can be greatly impacted when using more then 6 rows.
 
 `<onload>SetProperty(EPG.rowCount,6,10000)</onload>`
 
