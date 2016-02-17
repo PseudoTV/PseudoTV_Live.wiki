@@ -157,69 +157,69 @@ Replace % with one of the below:
 
 **Labels:**
 
-`$INFO[Window(10000)].Property(%.DYNAMIC_LABEL)]: Position Label ie 'Ondemand/Already Seen/Now Watching/On Now/Coming Up`
+`$INFO[Window(10000).Property(%.DYNAMIC_LABEL)]: Position Label ie 'Ondemand/Already Seen/Now Watching/On Now/Coming Up`
 
-`$INFO[Window(10000)].Property(%.Chtype)]`
+`$INFO[Window(10000).Property(%.Chtype)]`
 
-`$INFO[Window(10000)].Property(%.Chtype)]`
+`$INFO[Window(10000).Property(%.Chtype)]`
 
-`$INFO[Window(10000)].Property(%.Chnum)]`
+`$INFO[Window(10000).Property(%.Chnum)]`
 
-`$INFO[Window(10000)].Property(%.TimeStamp)]`
+`$INFO[Window(10000).Property(%.TimeStamp)]`
 
-`$INFO[Window(10000)].Property(%.Year)]`
+`$INFO[Window(10000).Property(%.Year)]`
 
-`$INFO[Window(10000)].Property(%.ID)]`
+`$INFO[Window(10000).Property(%.ID)]`
 
-`$INFO[Window(10000)].Property(%.Genre)]`
+`$INFO[Window(10000).Property(%.Genre)]`
 
-`$INFO[Window(10000)].Property(%.Rating)]`
+`$INFO[Window(10000).Property(%.Rating)]`
 
-`$INFO[Window(10000)].Property(%.Tagline)]`
+`$INFO[Window(10000).Property(%.Tagline)]`
 
-`$INFO[Window(10000)].Property(%.Title)]`
+`$INFO[Window(10000).Property(%.Title)]`
 
 `$INFO[Window(10000)].Property(%.Showtitle)]`
 
-`$INFO[Window(10000)].Property(%.Cleantitle)]`
+`$INFO[Window(10000).Property(%.Cleantitle)]`
 
-`$INFO[Window(10000)].Property(%.Chtype)]`
+`$INFO[Window(10000).Property(%.Chtype)]`
 
-`$INFO[Window(10000)].Property(%.Mpath)]`
+`$INFO[Window(10000).Property(%.Mpath)]`
 
-`$INFO[Window(10000)].Property(%.Mediapath)]`
+`$INFO[Window(10000).Property(%.Mediapath)]`
 
-`$INFO[Window(10000)].Property(%.Chname)]`
+`$INFO[Window(10000).Property(%.Chname)]`
 
-`$INFO[Window(10000)].Property(%.SEtitle)]`
+`$INFO[Window(10000).Property(%.SEtitle)]`
 
-`$INFO[Window(10000)].Property(%.Type)]`
+`$INFO[Window(10000).Property(%.Type)]`
 
-`$INFO[Window(10000)].Property(%.DBID)]`
+`$INFO[Window(10000).Property(%.DBID)]`
 
-`$INFO[Window(10000)].Property(%.EPID)]`
+`$INFO[Window(10000).Property(%.EPID)]`
 
-`$INFO[Window(10000)].Property(%.Description)]`
+`$INFO[Window(10000).Property(%.Description)]`
 
-`$INFO[Window(10000)].Property(%.Playcount)]`
+`$INFO[Window(10000).Property(%.Playcount)]`
 
-`$INFO[Window(10000)].Property(%.Season)]`
+`$INFO[Window(10000).Property(%.Season)]`
 
-`$INFO[Window(10000)].Property(%.Episode)]`
+`$INFO[Window(10000).Property(%.Episode)]`
 
-`$INFO[Window(10000)].Property(%.Stars)]`
+`$INFO[Window(10000).Property(%.Stars)]`
 
 **Bool:**
 
-`$INFO[Window(10000)].Property(%.isNEW)]`
+`$INFO[Window(10000).Property(%.isNEW)]`
 
-`$INFO[Window(10000)].Property(%.isManaged)]`
+`$INFO[Window(10000).Property(%.isManaged)]`
 
-`$INFO[Window(10000)].Property(%.isHD)]`
+`$INFO[Window(10000).Property(%.isHD)]`
 
-`$INFO[Window(10000)].Property(%.hasCC)]`
+`$INFO[Window(10000).Property(%.hasCC)]`
 
-`$INFO[Window(10000)].Property(%.Stars)]`
+`$INFO[Window(10000).Property(%.Stars)]`
 
 **Art:**
 
@@ -227,8 +227,8 @@ Artwork type needs to match what was set
 
 $ = poster,fanart, banner,landscape,clearlogo,clearart
 
-`$INFO[Window(10000)].Property(%.$)]`
+`$INFO[Window(10000).Property(%.$)]`
 
-`$INFO[Window(10000)].Property(%.LOGOART)]`Channel Logo
+`$INFO[Window(10000).Property(%.LOGOART)]`Channel Logo
 
-`$INFO[Window(10000)].Property(OVERLAY.ONNOW_ART)]` ONNOW Menu Artwork
+`$INFO[Window(10000).Property(OVERLAY.ONNOW_ART)]` ONNOW Menu Artwork
