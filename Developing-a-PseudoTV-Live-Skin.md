@@ -142,7 +142,9 @@ Change Row Count, recommend 3min, 6max. Performance can be greatly impacted when
 
 Replace % with one of the below:
 
-`OVERLAY`      = Currently Playing Info
+`OVERLAY`      = OVERLAY focus Info
+
+`OVERLAY.PLAYING` = PLAYING Show details for Currently Playing channel
 
 `OVERLAY.NEXT` = Next Show details for Currently Playing channel
 
