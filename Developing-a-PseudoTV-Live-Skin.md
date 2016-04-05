@@ -50,15 +50,19 @@
 
 `5008: Seekbar group`
 
+`5009: Channel Listing Focused texture`
+
+`6000-6004: EPG Button ID's`
+
 `101-103, Show Listing Time +=30min inc.`
 
 `111+=rowcount: Show Listing position.`
 
-`301+=rowcount: Show Listing Channel Names`
+`301+=rowcount: Channel Listing Channel Names`
 
-`311+=rowcount: Show Listing Channel Numbers`
+`311+=rowcount: Channel Listing Channel Numbers`
 
-`321+=rowcount: Show Listing Channel Logos`
+`321+=rowcount: Channel Listing Channel Logos`
 
 
 ## Overlay Controls & Properties
