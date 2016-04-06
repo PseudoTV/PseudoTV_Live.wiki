@@ -52,6 +52,8 @@
 
 `5009: Channel Listing Focused texture`
 
+`5010: Channel Listing Playing texture`
+
 `6000-6004: EPG Button ID's`
 
 `101-103, Show Listing Time +=30min inc.`
