@@ -1,5 +1,7 @@
 If you have "Find Logos" enabled and they are still missing, Check file write permission for the logo folder.
 
+You can manually add a channel logo by either using the in-app manager or placing a *.png image file in your selected logo folder. File must match channel name (Cap Sensitive).
+
 ### Please contribute logos to the following sources for added support:
 
 * [The LogoDB](http://www.thelogodb.com/)
