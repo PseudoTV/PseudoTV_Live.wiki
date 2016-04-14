@@ -143,7 +143,9 @@ Change Row Count, recommend 3min, 6max. Performance can be greatly impacted when
 
 `516-518: Infobar/MoreInfo seekbar time labels`
 
-`7000-7003: Idle Timer Background, Label & Buttons`
+`7000-7002: Sleep/Idle Prompt Background & Buttons`
+
+`7003-7005: Reminder Prompt Background & Buttons`
 
 
 # Info Properties:
