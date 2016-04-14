@@ -29,6 +29,8 @@
 
 `BUTTON_NO_FOCUS_ALT = 'pstvlButtonNoFocusAlt.png'`
 
+`BACKGROUND_SKIN = 'pstvlBackground.png'`
+
 
 ## EPG Controls & Properties
 
