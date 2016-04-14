@@ -139,9 +139,11 @@ Change Row Count, recommend 3min, 6max. Performance can be greatly impacted when
 
 `5007: Seekbar Group`
 
-`1012-1015:: MoreInfo Overlay Context menu`
+`1012-1015: MoreInfo Overlay Context menu`
 
-`516-518:: Infobar/MoreInfo seekbar time labels`
+`516-518: Infobar/MoreInfo seekbar time labels`
+
+`7000-7003: Idle Timer Background, Label & Buttons`
 
 
 # Info Properties:
