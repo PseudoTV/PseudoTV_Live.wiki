@@ -8,10 +8,11 @@
     `item = xbmcgui.ListItem(path=url)`
     `xbmcplugin.setResolvedUrl(int(sys.argv[1]), True, item)`
 
+`#flatten folder listitems`
 
 **Integration:**
 
-Important labels that need to be set:
+Important labels that should be set:
 
 *Labelname/Foldername - Formats for TV and Movies should be "Showtitle (Year)"
 
