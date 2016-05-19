@@ -139,7 +139,7 @@ Change Row Count, recommend 3min, 6max. Performance can be greatly impacted when
 
 `222:  MoreInfo Overlay Group (secondary overlay triggered by context button)`
 
-`5006: Progress bar Time Button`
+`5005,5006: Progress bar Time Button for Info and More Info Overlay`
 
 `5007: Seekbar Group`
 
