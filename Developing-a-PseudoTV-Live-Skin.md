@@ -101,12 +101,14 @@ Artwork for OnNow Menu
 
 `<onload>SetProperty(OVERLAY.ONNOW_TYPE,%,10000)</onload>`
 
-
 **Other:**
 
 Change Row Count, recommend 3min, 6max. Performance can be greatly impacted when using more then 6 rows.
 
 `<onload>SetProperty(EPG.rowCount,6,10000)</onload>`
+
+Progress bar Time Button Types, % = 'Player.Time' or 'Player.TimeRemaining'
+`<onload>SetProperty(OVERLAY.PROGBAR_TYPE,%,10000)</onload>`
 
 `<onload>SetProperty(EPG.shadowColor,0xFF000000,10000)</onload>`
 
