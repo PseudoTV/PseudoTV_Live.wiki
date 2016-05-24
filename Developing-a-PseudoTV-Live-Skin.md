@@ -107,8 +107,8 @@ Change Row Count, recommend 3min, 6max. Performance can be greatly impacted when
 
 `<onload>SetProperty(EPG.rowCount,6,10000)</onload>`
 
-Progress bar Time Button Types, % = 'Player.Time' or 'Player.TimeRemaining'
 `<onload>SetProperty(OVERLAY.PROGBAR_TYPE,%,10000)</onload>`
+Progress-bar Label Type, % = 'Player.Time' or 'Player.TimeRemaining'
 
 `<onload>SetProperty(EPG.shadowColor,0xFF000000,10000)</onload>`
 
@@ -141,9 +141,9 @@ Progress bar Time Button Types, % = 'Player.Time' or 'Player.TimeRemaining'
 
 `222:  MoreInfo Overlay Group (secondary overlay triggered by context button)`
 
-`5005,5006: Progress bar Time Button for Info and More Info Overlay`
+`5005,5006: Progress-bar Time Button (5005 MoreInfo, 5006 Info)`
 
-`5007: Seekbar Group`
+`5004,5007: Progress-bar Group (5004 MoreInfo, 5007 Info)`
 
 `1012-1015: MoreInfo Overlay Context menu`
 
