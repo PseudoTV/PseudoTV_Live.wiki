@@ -107,9 +107,6 @@ Change Row Count, recommend 3min, 6max. Performance can be greatly impacted when
 
 `<onload>SetProperty(EPG.rowCount,6,10000)</onload>`
 
-`<onload>SetProperty(OVERLAY.PROGBAR_TYPE,%,10000)</onload>`
-Progress-bar Label Type, % = 'Player.Time' or 'Player.TimeRemaining'
-
 `<onload>SetProperty(EPG.shadowColor,0xFF000000,10000)</onload>`
 
 `<onload>SetProperty(EPG.focused_textColor,0xFF0297eb,10000)</onload>`
