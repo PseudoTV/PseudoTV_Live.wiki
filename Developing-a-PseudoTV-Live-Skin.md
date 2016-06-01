@@ -4,9 +4,9 @@
 
 `script.pseudotv.EPG.xml`
 
-`script.pseudotv.live.Ondemand.xml`
+`script.pseudotv.live.VOD.xml`
 
-`script.pseudotv.live.Apps.xml`
+`script.pseudotv.live.APP.xml`
 
 `script.pseudotv.live.DVR`
 
@@ -163,14 +163,14 @@ Replace % with one of the below:
 
 `DVR`          = DVR focus Info
 
-`APPS`         = APPS focus Info
+`APP`          = APP focus Info
 
-`OnDemand`     = OnDemand focus Info
+`VOD`          = VOD focus Info
 
 
 **Labels:**
 
-`$INFO[Window(10000).Property(%.DYNAMIC_LABEL)]: Position Label ie 'Ondemand/Already Seen/Now Watching/On Now/Coming Up`
+`$INFO[Window(10000).Property(%.DYNAMIC_LABEL)]: Position Label ie 'VOD/Already Seen/Now Watching/On Now/Coming Up`
 
 `$INFO[Window(10000).Property(%.Chtype)]`
 
@@ -179,6 +179,10 @@ Replace % with one of the below:
 `$INFO[Window(10000).Property(%.Chnum)]`
 
 `$INFO[Window(10000).Property(%.TimeStamp)]`
+
+`$INFO[Window(10000).Property(%.Duration)]`
+
+`$INFO[Window(10000).Property(%.Time)]`
 
 `$INFO[Window(10000).Property(%.Year)]`
 
