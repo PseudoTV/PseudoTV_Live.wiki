@@ -4,9 +4,9 @@
 
 `script.pseudotv.EPG.xml`
 
-`script.pseudotv.live.VOD.xml`
+`script.pseudotv.live.Ondemand.xml`
 
-`script.pseudotv.live.APP.xml`
+`script.pseudotv.live.Apps.xml`
 
 `script.pseudotv.live.DVR`
 
