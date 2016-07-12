@@ -174,9 +174,9 @@ Replace % with one of the below:
 
 `$INFO[Window(10000).Property(%.Chtype)]`
 
-`$INFO[Window(10000).Property(%.Chtype)]`
-
 `$INFO[Window(10000).Property(%.Chnum)]`
+
+`$INFO[Window(10000).Property(%.ChtypeLabel)]`
 
 `$INFO[Window(10000).Property(%.TimeStamp)]`
 
@@ -199,8 +199,6 @@ Replace % with one of the below:
 `$INFO[Window(10000)].Property(%.Showtitle)]`
 
 `$INFO[Window(10000).Property(%.Cleantitle)]`
-
-`$INFO[Window(10000).Property(%.Chtype)]`
 
 `$INFO[Window(10000).Property(%.Mpath)]`
 
