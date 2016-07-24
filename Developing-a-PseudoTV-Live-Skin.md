@@ -1,12 +1,12 @@
 # Required XMLs:
 
-`script.pseudotv.TVOverlay.xml`
+`script.pseudotv.live.TVOverlay.xml`
 
-`script.pseudotv.EPG.xml`
+`script.pseudotv.live.EPG.xml`
 
-`script.pseudotv.live.Ondemand.xml`
+`script.pseudotv.live.VOD.xml`
 
-`script.pseudotv.live.Apps.xml`
+`script.pseudotv.live.APP.xml`
 
 `script.pseudotv.live.DVR`
 
@@ -67,6 +67,8 @@
 `311+=rowcount: Channel Listing Channel Numbers`
 
 `321+=rowcount: Channel Listing Channel Logos`
+
+`9000: Video window condition`
 
 
 ## Overlay Controls & Properties
