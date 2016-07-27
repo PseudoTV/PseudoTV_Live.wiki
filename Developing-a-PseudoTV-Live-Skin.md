@@ -58,7 +58,7 @@
 
 `6000-6004: EPG Button ID's`
 
-`101-103, Show Listing Time +=30min inc.`
+`101-104, Show Listing Time +=30min inc.`
 
 `111+=rowcount: Show Listing position.`
 
