@@ -8,8 +8,9 @@
 
 `script.pseudotv.live.APP.xml`
 
-`script.pseudotv.live.DVR`
+`script.pseudotv.live.DVR.xml`
 
+`script.pseudotv.live.fonts.xml`
 
 # Required PNGs:
 
@@ -30,7 +31,6 @@
 `BUTTON_NO_FOCUS_ALT = 'pstvlButtonNoFocusAlt.png'`
 
 `Primary Skin Background = 'pstvlBackground.png'`
-
 
 ## EPG Controls & Properties
 
@@ -251,4 +251,15 @@ $ = poster,fanart, banner,landscape,clearlogo,clearart
 `$INFO[Window(10000).Property(OVERLAY.ONNOW_ART)]` ONNOW Menu Artwork
 
 
-# ListItems:
+# ListItems / Containers:
+
+**Fonts:**
+Limit one open source font *.ttf (must include font license.txt). Files located in '/fonts'.
+
+# script.pseudotv.live.fonts.xml:
+No limit to names (use unique naming schemes) and size combinations. It's required you provide two sets for each entry. For 720p and 1080i users.
+
+`<fonts>
+    <font res="720p"  name="PTVL10" filename="Poppins-Medium.ttf" size="14" />
+    <font res="1080i" name="PTVL10" filename="Poppins-Medium.ttf" size="24" />
+</fonts>`
