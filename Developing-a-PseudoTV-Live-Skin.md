@@ -62,13 +62,17 @@
 
 `111+=rowcount: Show Listing position.`
 
-`301+=rowcount: Channel Listing Channel Names`
-
-`311+=rowcount: Channel Listing Channel Numbers`
-
-`321+=rowcount: Channel Listing Channel Logos`
-
 `9000: Video window condition`
+
+**Optional:**
+
+% = Rowcount
+
+`301+=rowcount: Channel Listing Channel Names`   or `EPG.NAME_ROW%`
+
+`311+=rowcount: Channel Listing Channel Numbers` or `EPG.NUMB_ROW%`
+
+`321+=rowcount: Channel Listing Channel Logos`   or `EPG.LOGO_ROW%`
 
 
 ## Overlay Controls & Properties
