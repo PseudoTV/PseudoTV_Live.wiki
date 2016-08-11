@@ -68,11 +68,11 @@
 
 % = Rowcount
 
-`301+=rowcount: Channel Listing Channel Names`   or `EPG.NAME_ROW%`
+`301+=rowcount: Channel Listing Channel Names`   or Property `EPG.NAME_ROW%`
 
-`311+=rowcount: Channel Listing Channel Numbers` or `EPG.NUMB_ROW%`
+`311+=rowcount: Channel Listing Channel Numbers` or Property `EPG.NUMB_ROW%`
 
-`321+=rowcount: Channel Listing Channel Logos`   or `EPG.LOGO_ROW%`
+`321+=rowcount: Channel Listing Channel Logos`   or Property `EPG.LOGO_ROW%`
 
 
 ## Overlay Controls & Properties
