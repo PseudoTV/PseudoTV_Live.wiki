@@ -250,16 +250,19 @@ $ = poster,fanart, banner,landscape,clearlogo,clearart
 
 `$INFO[Window(10000).Property(%.LOGOART)]`Channel Logo
 
-`$INFO[Window(10000).Property(OVERLAY.ONNOW_ART)]` ONNOW Menu Artwork
-
-`$INFO[Window(10000).Property(PTVL.LOGO)]` PseudoTV Live Logo
-
 
 **Misc Properties:**
 
 `$INFO[Window(10000).Property(EPG.SEASON)]` Texture - EPG background based on holiday.
 
 `$INFO[Window(10000).Property(EPG.DATETIME)]` Label - Current date
+
+`$INFO[Window(10000).Property(OVERLAY.ONNOW_ART)]` ONNOW Menu Artwork
+
+`$INFO[Window(10000).Property(PTVL.LOGO)]` PseudoTV Live Logo
+
+`$INFO[Window(10000).Property(PTVL.ANILOGO)]` Animated PseudoTV Live Logo
+
 
 
 # ListItems / Containers:
