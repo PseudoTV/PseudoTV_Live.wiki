@@ -253,7 +253,7 @@ $ = poster,fanart, banner,landscape,clearlogo,clearart
 
 **Misc Properties:**
 
-`$INFO[Window(10000).Property(EPG.SEASON)]` Texture - EPG background based on holiday.
+`$INFO[Window(10000).Property(PTVL.SEASONAL_ART)]` Texture - EPG background based on holiday.
 
 `$INFO[Window(10000).Property(EPG.DATETIME)]` Label - Current date
 
