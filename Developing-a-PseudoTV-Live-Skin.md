@@ -36,8 +36,6 @@
 
  script.pseudotv.live.epg.xml
 
-`5001: Current Date`
-
 `5002: Left Arrow`
 
 `5003: Right Arrow`
@@ -255,6 +253,13 @@ $ = poster,fanart, banner,landscape,clearlogo,clearart
 `$INFO[Window(10000).Property(OVERLAY.ONNOW_ART)]` ONNOW Menu Artwork
 
 `$INFO[Window(10000).Property(PTVL.LOGO)]` PseudoTV Live Logo
+
+
+**Misc Properties:**
+
+`$INFO[Window(10000).Property(EPG.SEASON)]` Texture - EPG background based on holiday.
+
+`$INFO[Window(10000).Property(EPG.DATETIME)]` Label - Current date
 
 
 # ListItems / Containers:
