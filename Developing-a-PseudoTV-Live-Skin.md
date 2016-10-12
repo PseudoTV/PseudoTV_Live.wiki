@@ -101,9 +101,13 @@ Set artwork for each window, a max of 4 artwork types per xml. Use duplicates to
 
 `<onload>SetProperty(EPG.type4,%,10000)</onload>`
 
-Artwork for OnNow Menu
+`<onload>SetProperty(ONNOW.type1,%,10000)</onload>`
 
-`<onload>SetProperty(OVERLAY.ONNOW_TYPE,%,10000)</onload>`
+`<onload>SetProperty(ONNOW.type2,%,10000)</onload>`
+
+`<onload>SetProperty(ONNOW.type3,%,10000)</onload>`
+
+`<onload>SetProperty(ONNOW.type4,%,10000)</onload>`
 
 **Other:**
 
