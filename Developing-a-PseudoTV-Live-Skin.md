@@ -10,6 +10,8 @@
 
 `script.pseudotv.live.DVR.xml`
 
+`script.pseudotv.live.OnNow.xml`
+
 `script.pseudotv.live.fonts.xml`
 
 # Required PNGs:
