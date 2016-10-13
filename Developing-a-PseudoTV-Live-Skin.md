@@ -283,7 +283,7 @@ $ = poster,fanart, banner,landscape,clearlogo,clearart
 
 
 # Fonts:
-Limit one open source font *.ttf (must include font license.txt). Files located in '/fonts'.
+No font limit, Only include open source fonts *.ttf (must include font license.txt). Files located in '/fonts'.
 
 **script.pseudotv.live.fonts.xml**
 No limit to names (use unique naming schemes) and size combinations. It's required you provide two sets for each entry. For 720p and 1080i users.
