@@ -83,7 +83,7 @@ script.pseudotv.live.TVOverlay.xml
 
 **Artwork:**
 
-Set artwork for each window, a max of 4 artwork types per xml. Use duplicates to fill in unused artwork types. It's recommend you limit the artwork to two unique types, performance can be impacted when loading to many.
+Set artwork for each window, a max of 4 artwork types per xml. It's recommend you limit the artwork to two unique types, performance impacted when loading too many unique types.
 
 % = poster,fanart, banner,landscape,clearlogo,clearart
 
