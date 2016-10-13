@@ -181,7 +181,7 @@ Replace % with one of the below:
 
 `ONNOW.NEXT`      = Next Show details for OnNow Window *
 
-* ONLY AVAILABLE WHEN WINDOW IS OPEN
+`*` ONLY AVAILABLE WHEN WINDOW IS OPEN
 
 
 **Labels:**
