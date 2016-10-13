@@ -163,19 +163,25 @@ Change Row Count, recommend 3min, 6max. Performance can be greatly impacted when
 
 Replace % with one of the below:
 
-`OVERLAY`      = OVERLAY focus Info
+`OVERLAY`         = OVERLAY focus Info`
 
-`OVERLAY.PLAYING` = PLAYING Show details for Currently Playing channel
+`OVERLAY.PLAYING` = PLAYING Show details for Currently Playing channel`
 
-`OVERLAY.NEXT` = Next Show details for Currently Playing channel
+`OVERLAY.NEXT`    = Next Show details for Currently Playing channel`
 
-`EPG`          = EPG focus Info
+`EPG`             = EPG Window`
 
-`DVR`          = DVR focus Info
+`DVR`             = DVR Window *`
 
-`APP`          = APP focus Info
+`APP`             = APP Window *`
 
-`VOD`          = VOD focus Info
+`VOD`             = VOD Window *`
+
+`ONNOW`           = ONNOW Window *`
+
+`ONNOW.NEXT`      = Next Show details for OnNow Window *`
+
+* ONLY AVAILABLE WHEN WINDOW IS OPEN
 
 
 **Labels:**
@@ -244,8 +250,6 @@ Replace % with one of the below:
 
 `$INFO[Window(10000).Property(%.hasCC)]`
 
-`$INFO[Window(10000).Property(%.Stars)]`
-
 **Art:**
 
 Artwork type needs to match what was set
@@ -262,8 +266,6 @@ $ = poster,fanart, banner,landscape,clearlogo,clearart
 `$INFO[Window(10000).Property(PTVL.SEASONAL_ART)]` Texture - EPG background based on holiday.
 
 `$INFO[Window(10000).Property(EPG.DATETIME)]` Label - Current date
-
-`$INFO[Window(10000).Property(OVERLAY.ONNOW_ART)]` ONNOW Menu Artwork
 
 `$INFO[Window(10000).Property(PTVL.LOGO)]` PseudoTV Live Logo
 
