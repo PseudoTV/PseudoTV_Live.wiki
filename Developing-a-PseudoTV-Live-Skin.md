@@ -163,23 +163,23 @@ Change Row Count, recommend 3min, 6max. Performance can be greatly impacted when
 
 Replace % with one of the below:
 
-`OVERLAY`         = OVERLAY focus Info`
+`OVERLAY`         = OVERLAY focus Info
 
-`OVERLAY.PLAYING` = PLAYING Show details for Currently Playing channel`
+`OVERLAY.PLAYING` = PLAYING Show details for Currently Playing channel
 
-`OVERLAY.NEXT`    = Next Show details for Currently Playing channel`
+`OVERLAY.NEXT`    = Next Show details for Currently Playing channel
 
-`EPG`             = EPG Window`
+`EPG`             = EPG Window
 
-`DVR`             = DVR Window *`
+`DVR`             = DVR Window *
 
-`APP`             = APP Window *`
+`APP`             = APP Window *
 
-`VOD`             = VOD Window *`
+`VOD`             = VOD Window *
 
-`ONNOW`           = ONNOW Window *`
+`ONNOW`           = ONNOW Window *
 
-`ONNOW.NEXT`      = Next Show details for OnNow Window *`
+`ONNOW.NEXT`      = Next Show details for OnNow Window *
 
 * ONLY AVAILABLE WHEN WINDOW IS OPEN
 
