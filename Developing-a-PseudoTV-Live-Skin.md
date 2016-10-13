@@ -1,4 +1,4 @@
-# Required XMLs:
+# Required files:
 
 `script.pseudotv.live.TVOverlay.xml`
 
@@ -14,7 +14,8 @@
 
 `script.pseudotv.live.fonts.xml`
 
-# Required PNGs:
+
+# Required images:
 
 `TIME_BAR = 'pstvlTimeBar.png'`
 
@@ -34,50 +35,8 @@
 
 `Primary Skin Background = 'pstvlBackground.png'`
 
-## EPG Controls & Properties
 
- script.pseudotv.live.epg.xml
-
-`5002: Left Arrow`
-
-`5003: Right Arrow`
-
-`5004: Show Listing Fade (past)`
-
-`5005: Show Listing Fade (future)`
-
-`5006: Current Time Button`
-
-`5007: Timebar position`
-
-`5008: Seekbar group`
-
-`5009: Channel Listing Focused texture`
-
-`5010: Channel Listing Playing texture`
-
-`6000-6004: EPG Button ID's`
-
-`101-104, Show Listing Time +=30min inc.`
-
-`111+=rowcount: Show Listing position.`
-
-`9000: Video window condition`
-
-**Optional:**
-
-% = Rowcount
-
-`301+=rowcount: Channel Listing Channel Names`   or `$INFO[Window(10000).Property(EPG.NAME_ROW%)]`
-
-`311+=rowcount: Channel Listing Channel Numbers` or `$INFO[Window(10000).Property(EPG.NUMB_ROW%)]`
-
-`321+=rowcount: Channel Listing Channel Logos`   or `$INFO[Window(10000).Property(EPG.LOGO_ROW%)]`
-
-
-## Overlay Controls & Properties
-
-script.pseudotv.live.TVOverlay.xml
+## Overlay Control IDs & Properties - script.pseudotv.live.TVOverlay.xml *Primary window handle with care
 
 ### Set Variables:
 
@@ -113,18 +72,19 @@ Set artwork for each window, a max of 4 artwork types per xml. It's recommend yo
 
 **Other:**
 
-Change Row Count, recommend 3min, 6max. Performance can be greatly impacted when using more then 6 rows.
+Change Rowcount, recommend 3min, 6max. Performance greatly impacted when using more than 6 rows.
 
-`<onload>SetProperty(EPG.rowCount,6,10000)</onload>`
+`<onload>SetProperty(EPG.rowCount,6,10000)</onload>`                   = Guidedata rows
 
-`<onload>SetProperty(EPG.shadowColor,0xFF000000,10000)</onload>`
+`<onload>SetProperty(EPG.shadowColor,0xFF000000,10000)</onload>`       = Label shadow color
 
-`<onload>SetProperty(EPG.focused_textColor,0xFF0297eb,10000)</onload>`
+`<onload>SetProperty(EPG.focused_textColor,0xFF0297eb,10000)</onload>` = Label focused color
 
-`<onload>SetProperty(EPG.textColor,0xFFFFFFFF,10000)</onload>`
+`<onload>SetProperty(EPG.textColor,0xFFFFFFFF,10000)</onload>`         = Label color
 
-`<onload>SetProperty(EPG.textFont,font14,10000,10000)</onload>`
+`<onload>SetProperty(EPG.textFont,font14,10000,10000)</onload>`        = Label font
 
+**IDs:**
 
 `101: Loading Background Group`
 
@@ -157,6 +117,51 @@ Change Row Count, recommend 3min, 6max. Performance can be greatly impacted when
 `516-518: Infobar/MoreInfo seekbar time labels`
 
 `7000-7002: Sleep/Idle/Reminder Prompt Background & Buttons`
+
+
+## EPG Control IDs & Properties - script.pseudotv.live.epg.xml
+
+`<onload>SetProperty(PTVL.EPG_Opened,true,10000)</onload>`
+
+`<onunload>SetProperty(PTVL.EPG_Opened,false,10000)</onunload>`
+
+**IDs:**
+
+`5002: Left Arrow`
+
+`5003: Right Arrow`
+
+`5004: Show Listing Fade (past)`
+
+`5005: Show Listing Fade (future)`
+
+`5006: Current Time Button`
+
+`5007: Timebar position`
+
+`5008: Seekbar group`
+
+`5009: Channel Listing Focused texture`
+
+`5010: Channel Listing Playing texture`
+
+`6000-6004: EPG Button ID's`
+
+`101-104, Show Listing Time +=30min inc.`
+
+`111+=rowcount: Show Listing position.`
+
+`9000: Video window condition`
+
+**Optional:**
+
+`301+=rowcount: Channel Listing Channel Names`   or `$INFO[Window(10000).Property(EPG.NAME_ROW%)]`
+
+`311+=rowcount: Channel Listing Channel Numbers` or `$INFO[Window(10000).Property(EPG.NUMB_ROW%)]`
+
+`321+=rowcount: Channel Listing Channel Logos`   or `$INFO[Window(10000).Property(EPG.LOGO_ROW%)]`
+
+`%` = Rowcount
 
 
 # Info Properties:
@@ -240,6 +245,8 @@ Replace % with one of the below:
 
 `$INFO[Window(10000).Property(%.Stars)]`
 
+`$INFO[Window(10000).Property(EPG.DATETIME)]` EPG Guidedate
+
 **Bool:**
 
 `$INFO[Window(10000).Property(%.isNEW)]`
@@ -250,7 +257,9 @@ Replace % with one of the below:
 
 `$INFO[Window(10000).Property(%.hasCC)]`
 
-**Art:**
+`$INFO[Window(10000).Property(ONNOW.Show_Plot)]` = Open plot panel window
+
+**Textures:**
 
 Artwork type needs to match what was set
 
@@ -258,22 +267,20 @@ $ = poster,fanart, banner,landscape,clearlogo,clearart
 
 `$INFO[Window(10000).Property(%.$)]`
 
-`$INFO[Window(10000).Property(%.LOGOART)]`Channel Logo
+`$INFO[Window(10000).Property(%.LOGOART)]` = Channel Logo
+
+`$INFO[Window(10000).Property(PTVL.LOGO)]` = PseudoTV Live Logo
+
+`$INFO[Window(10000).Property(PTVL.ANILOGO)]` = Animated PseudoTV Live Logo
+
+`$INFO[Window(10000).Property(PTVL.SEASONAL_ART)]` = Background based on date (Holiday art).
 
 
 **Misc Properties:**
 
-`$INFO[Window(10000).Property(PTVL.SEASONAL_ART)]` Texture - EPG background based on holiday.
-
-`$INFO[Window(10000).Property(EPG.DATETIME)]` Label - Current date
-
-`$INFO[Window(10000).Property(PTVL.LOGO)]` PseudoTV Live Logo
-
-`$INFO[Window(10000).Property(PTVL.ANILOGO)]` Animated PseudoTV Live Logo
-
-
 
 # ListItems / Containers:
+
 
 # Fonts:
 Limit one open source font *.ttf (must include font license.txt). Files located in '/fonts'.
