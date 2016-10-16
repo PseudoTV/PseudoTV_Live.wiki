@@ -176,15 +176,15 @@ Replace % with one of the below:
 
 `EPG`             = EPG Window
 
-`DVR`             = DVR Window *
+`DVR`             = DVR Window
 
-`APP`             = APP Window *
+`APP`             = APP Window
 
-`VOD`             = VOD Window *
+`VOD`             = VOD Window
 
-`ONNOW`           = ONNOW Window *
+`ONNOW`           = ONNOW Window
 
-`ONNOW.NEXT`      = Next Show details for OnNow Window *
+`ONNOW.NEXT`      = Next Show details for OnNow Window
 
 `*` ONLY AVAILABLE WHEN WINDOW IS OPEN
 
@@ -257,7 +257,7 @@ Replace % with one of the below:
 
 `$INFO[Window(10000).Property(%.hasCC)]`
 
-`$INFO[Window(10000).Property(ONNOW.Show_Plot)]` = Open plot panel window
+`$INFO[Window(10000).Property(ONNOW.Show_Plot)]` = Open plot panel
 
 **Textures:**
 
