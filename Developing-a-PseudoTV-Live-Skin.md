@@ -38,43 +38,7 @@
 
 ## Overlay Control IDs & Properties - script.pseudotv.live.TVOverlay.xml *Primary window handle with care
 
-### Set Variables:
-
-**Artwork:**
-
-Set artwork for each window, a max of 4 artwork types per xml. It's recommend you limit the artwork to two unique types, performance impacted when loading too many unique types.
-
-% = poster,fanart, banner,landscape,clearlogo,clearart
-
-`<onload>SetProperty(OVERLAY.type1,%,10000)</onload>`
-
-`<onload>SetProperty(OVERLAY.type2,%,10000)</onload>`
-
-`<onload>SetProperty(OVERLAY.type3,%,10000)</onload>`
-
-`<onload>SetProperty(OVERLAY.type4,%,10000)</onload>`
-
-`<onload>SetProperty(EPG.type1,%,10000)</onload>`
-
-`<onload>SetProperty(EPG.type2,%,10000)</onload>`
-
-`<onload>SetProperty(EPG.type3,%,10000)</onload>`
-
-`<onload>SetProperty(EPG.type4,%,10000)</onload>`
-
-`<onload>SetProperty(ONNOW.type1,%,10000)</onload>`
-
-`<onload>SetProperty(ONNOW.type2,%,10000)</onload>`
-
-`<onload>SetProperty(ONNOW.type3,%,10000)</onload>`
-
-`<onload>SetProperty(ONNOW.type4,%,10000)</onload>`
-
-**Other:**
-
-Change Rowcount, recommend 3min, 6max. Performance greatly impacted when using more than 6 rows.
-
-`<onload>SetProperty(EPG.rowCount,6,10000)</onload>`                   = Guidedata rows
+`<onload>SetProperty(EPG.rowCount,6,10000)</onload>`                   = EPG Rows, recommend 3min, 6max. Performance greatly impacted when using more than 6 rows.
 
 `<onload>SetProperty(EPG.shadowColor,0xFF000000,10000)</onload>`       = Label shadow color
 
@@ -166,7 +130,9 @@ Change Rowcount, recommend 3min, 6max. Performance greatly impacted when using m
 
 # Info Properties:
 
-Replace % with one of the below:
+Example: `$INFO[Window(10000).Property(OVERLAY.PLAYING.Title)]` = Current Playing Title
+
+**Available Types:**
 
 `OVERLAY`         = OVERLAY focus Info
 
@@ -186,66 +152,51 @@ Replace % with one of the below:
 
 `ONNOW.NEXT`      = Next Show details for OnNow Window
 
-`*` ONLY AVAILABLE WHEN WINDOW IS OPEN
 
+**Available Labels:**
 
-**Labels:**
+http://kodi.wiki/view/JSON-RPC_API/v6#List.Fields.Files
+
+`"title","artist","albumartist","genre","year","rating","album","track","duration","comment","lyrics","musicbrainztrackid","musicbrainzartistid","musicbrainzalbumid","musicbrainzalbumartistid","playcount","fanart","director","trailer","tagline","plot","plotoutline","originaltitle","lastplayed","writer","studio","mpaa","cast","country","imdbnumber","premiered","productioncode","runtime","set","showlink","streamdetails","top250","votes","firstaired","season","episode","showtitle","thumbnail","file","resume","artistid","albumid","tvshowid","setid","watchedepisodes","disc","tag","art","genreid","displayartist","albumartistid","description","theme","mood","style","albumlabel","sorttitle","episodeguide","uniqueid","dateadded","size","lastmodified","mimetype","specialsortseason","specialsortepisode"`
+
+**Additional Labels:**
 
 `$INFO[Window(10000).Property(%.DYNAMIC_LABEL)]: Position Label ie 'VOD/Already Seen/Now Watching/On Now/Coming Up`
 
-`$INFO[Window(10000).Property(%.Chtype)]`
-
 `$INFO[Window(10000).Property(%.Chnum)]`
-
-`$INFO[Window(10000).Property(%.ChtypeLabel)]`
-
-`$INFO[Window(10000).Property(%.TimeStamp)]`
-
-`$INFO[Window(10000).Property(%.Duration)]`
-
-`$INFO[Window(10000).Property(%.Time)]`
-
-`$INFO[Window(10000).Property(%.Year)]`
-
-`$INFO[Window(10000).Property(%.ID)]`
-
-`$INFO[Window(10000).Property(%.Genre)]`
-
-`$INFO[Window(10000).Property(%.Rating)]`
-
-`$INFO[Window(10000).Property(%.Tagline)]`
-
-`$INFO[Window(10000).Property(%.Title)]`
-
-`$INFO[Window(10000)].Property(%.Showtitle)]`
-
-`$INFO[Window(10000).Property(%.Cleantitle)]`
-
-`$INFO[Window(10000).Property(%.Mpath)]`
-
-`$INFO[Window(10000).Property(%.Mediapath)]`
 
 `$INFO[Window(10000).Property(%.Chname)]`
 
-`$INFO[Window(10000).Property(%.SEtitle)]`
+`$INFO[Window(10000).Property(%.Chtype)]`
 
-`$INFO[Window(10000).Property(%.Type)]`
+`$INFO[Window(10000).Property(%.ChtypeLabel)]`
 
-`$INFO[Window(10000).Property(%.DBID)]`
+`$INFO[Window(10000).Property(%.Duration)]`
 
-`$INFO[Window(10000).Property(%.EPID)]`
+`$INFO[Window(10000).Property(%.Label)]`
+
+`$INFO[Window(10000).Property(%.Title)]`
 
 `$INFO[Window(10000).Property(%.Description)]`
 
-`$INFO[Window(10000).Property(%.Playcount)]`
+`$INFO[Window(10000).Property(%.Subtitle)]`
 
-`$INFO[Window(10000).Property(%.Season)]`
+`$INFO[Window(10000).Property(%.TimeStamp)]`
 
-`$INFO[Window(10000).Property(%.Episode)]`
+`$INFO[Window(10000).Property(%.Mediapath)]`
 
-`$INFO[Window(10000).Property(%.Stars)]`
+`$INFO[Window(10000).Property(OVERLAY.PLAYING.Time)]`
+
+`$INFO[Window(10000).Property(OVERLAY.PLAYING.TimeRemaining)]`
 
 `$INFO[Window(10000).Property(EPG.DATETIME)]` EPG Guidedate
+
+`$INFO[Window(10000).Property(EPG.NAME_ROW%d)]` EPG Displaying Row Channel Name %d = row number
+
+`$INFO[Window(10000).Property(EPG.NUMB_ROW)]` EPG Displaying Row Channel Number %d = row number
+
+`$INFO[Window(10000).Property(EPG.LOGO_ROW)]` EPG Displaying Row Channel Logo %d = row number
+
 
 **Bool:**
 
@@ -261,9 +212,7 @@ Replace % with one of the below:
 
 **Textures:**
 
-Artwork type needs to match what was set
-
-$ = poster,fanart, banner,landscape,clearlogo,clearart
+$ = All Available Kodi art types, except for tvshows. Exclude ('tvshow.') ex. 'tvshow.poster' becomes 'poster'.
 
 `$INFO[Window(10000).Property(%.$)]`
 
