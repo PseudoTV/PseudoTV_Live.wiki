@@ -212,11 +212,11 @@ http://kodi.wiki/view/JSON-RPC_API/v6#List.Fields.Files
 
 **Textures:**
 
-$ = All Available Kodi art types, except for tvshows. Exclude ('tvshow.') ex. 'tvshow.poster' becomes 'poster'.
+$ = All Available Kodi art types, Exclude ('tvshow.') ex. 'tvshow.poster' becomes 'poster'.
 
 `$INFO[Window(10000).Property(%.$)]`
 
-`$INFO[Window(10000).Property(%.LOGOART)]` = Channel Logo
+`$INFO[Window(10000).Property(%.Chlogo)]` = Channel Logo
 
 `$INFO[Window(10000).Property(PTVL.LOGO)]` = PseudoTV Live Logo
 
