@@ -177,6 +177,8 @@ http://kodi.wiki/view/JSON-RPC_API/v6#List.Fields.Files
 
 `$INFO[Window(10000).Property(%.Title)]`
 
+`$INFO[Window(10000).Property(%.Genre)]`
+
 `$INFO[Window(10000).Property(%.Description)]`
 
 `$INFO[Window(10000).Property(%.Subtitle)]`
@@ -212,6 +214,7 @@ http://kodi.wiki/view/JSON-RPC_API/v6#List.Fields.Files
 
 **Textures:**
 
+`"thumb","poster","fanart","banner","landscape","clearart","clearlogo","season.poster","discart","animatedposter"`
 $ = All Available Kodi art types, Exclude ('tvshow.') ex. 'tvshow.poster' becomes 'poster'.
 
 `$INFO[Window(10000).Property(%.$)]`
