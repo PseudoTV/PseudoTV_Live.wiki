@@ -208,6 +208,10 @@ http://kodi.wiki/view/JSON-RPC_API/v6#List.Fields.Files
 
 `$INFO[Window(10000).Property(%.isHD)]`
 
+`$INFO[Window(10000).Property(%.isFav)]`
+
+`$INFO[Window(10000).Property(%.isPin)]`
+
 `$INFO[Window(10000).Property(%.hasCC)]`
 
 `$INFO[Window(10000).Property(ONNOW.Show_Plot)]` = Open plot panel
