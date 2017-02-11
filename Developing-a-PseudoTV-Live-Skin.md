@@ -1,3 +1,6 @@
+# Resources:
+`http://www.colorhexa.com/`
+
 # Required files:
 
 `script.pseudotv.live.TVOverlay.xml`
