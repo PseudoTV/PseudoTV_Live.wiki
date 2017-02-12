@@ -43,7 +43,7 @@
 
 `<onload>SetProperty(EPG.rowCount,6,10000)</onload>`                   = EPG Rows, recommend 3min, 6max. Performance greatly impacted when using more than 6 rows.
 
-`<onload>SetProperty(EPG.time_rowCount,3,10000)</onload>`              = EPG Time Increments. 
+`<onload>SetProperty(EPG.time_colCount,3,10000)</onload>`              = EPG Time Increments. 
 
 `<onload>SetProperty(EPG.shadowColor,0xFF000000,10000)</onload>`       = Label shadow color
 
@@ -116,7 +116,7 @@
 
 `6000-6004: EPG Button ID's`
 
-`101+=time_rowcount, Show Listing Time +=30min inc.`
+`101+=time_colCount, Show Listing Time +=30min inc.`
 
 `111+=rowcount: Show Listing position.`
 
