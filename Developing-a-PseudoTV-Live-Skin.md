@@ -116,21 +116,21 @@
 
 `6000-6004: EPG Button ID's`
 
+`100, Current Time Info ('%A, %B %d')`
+
 `101+=time_colCount, Show Listing Time +=30min inc.`
 
 `111+=rowcount: Show Listing position.`
 
+`301+=rowcount: Channel Name standalone`
+
+`331+=rowcount: Channel Name paired with Channel Logo`
+
+`321+=rowcount: Channel Logo standalone`
+
+`341+=rowcount: Channel Logo paired with Channel Name`
+
 `9000: Video window condition`
-
-**Optional:**
-
-`301+=rowcount: Channel Listing Channel Names`   or `$INFO[Window(10000).Property(EPG.NAME_ROW%)]`
-
-`311+=rowcount: Channel Listing Channel Numbers` or `$INFO[Window(10000).Property(EPG.NUMB_ROW%)]`
-
-`321+=rowcount: Channel Listing Channel Logos`   or `$INFO[Window(10000).Property(EPG.LOGO_ROW%)]`
-
-`%` = Rowcount
 
 
 # Info Properties:
@@ -195,15 +195,6 @@ http://kodi.wiki/view/JSON-RPC_API/v6#List.Fields.Files
 `$INFO[Window(10000).Property(OVERLAY.PLAYING.Time)]`
 
 `$INFO[Window(10000).Property(OVERLAY.PLAYING.TimeRemaining)]`
-
-`$INFO[Window(10000).Property(EPG.DATETIME)]` EPG Guidedate
-
-`$INFO[Window(10000).Property(EPG.NAME_ROW%d)]` EPG Displaying Row Channel Name %d = row number
-
-`$INFO[Window(10000).Property(EPG.NUMB_ROW)]` EPG Displaying Row Channel Number %d = row number
-
-`$INFO[Window(10000).Property(EPG.LOGO_ROW)]` EPG Displaying Row Channel Logo %d = row number
-
 
 **Bool:**
 
