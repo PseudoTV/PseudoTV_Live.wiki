@@ -21,4 +21,4 @@
 5. Where can I find support?[Kodi Forums](http://forum.kodi.tv/forumdisplay.php?fid=231) & [PseudoTV Live Forums](http://pseudotvlive.com/index.php/forum)
 
 
-6. How do I submit a bug report?[GitHub Issues](https://github.com/PseudoTV/PseudoTV_Live/issues) & [PseudoTV Live Ticket](http://pseudotvlive.com/index.php/support/report-a-bug)
+6. How do I submit a bug report?[GitHub Issues](https://github.com/PseudoTV/PseudoTV_Live/issues) or [PseudoTV Live Ticket](http://pseudotvlive.com/index.php/support/report-a-bug)
