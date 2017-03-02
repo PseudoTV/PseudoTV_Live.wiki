@@ -12,7 +12,7 @@
 
 
 3. How do I get started? 
-``If you are 100% new to PseudoTV I recommend reading, including this wiki: [Milkman's Guide](https://s3.amazonaws.com/github/downloads/xbmc/xbmc/Milkmans_Guide_to_the_Ultimate_Media_System.pdf) Despite being outdated, the general insight and examples lay a good foundation of knowledge.``
+``If you are 100% new to PseudoTV I recommend reading, including this wiki:`` [Milkman's Guide](https://s3.amazonaws.com/github/downloads/xbmc/xbmc/Milkmans_Guide_to_the_Ultimate_Media_System.pdf)`` Despite being outdated, the general insight and examples lay a good foundation of knowledge.``
 
 
 4. How do I keep myself informed concerning changes, upcoming releases and project news?
