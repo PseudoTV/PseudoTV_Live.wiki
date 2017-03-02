@@ -19,6 +19,24 @@
 
 4. How do I keep myself informed concerning changes, upcoming releases and project news?
 [ReadME](https://github.com/PseudoTV/PseudoTV_Live/edit/master/README.md)
-[@PseudoTV_Live](https://twitter.com/PseudoTV_Live]@PseudoTV_Live)``
+
+[@PseudoTV_Live](https://twitter.com/PseudoTV_Live]@PseudoTV_Live)
 
 
+5. Where can I find support?
+[Kodi Forums](http://forum.kodi.tv/forumdisplay.php?fid=231)
+
+[PseudoTV Live Forums](http://pseudotvlive.com/index.php/forum)
+
+
+
+
+[color=#1E90FF][size=medium][b]Topic Rules:[/b][/size][/color]
+
+[list]
+I encourage everyone, novice to expert to share information and ideas to improve this plugin. You are free to contribute as you see fit... Share your skins, etc... But please respect a few rules.
+[list]
+[*] PLEASE REVIEW THE [url=https://github.com/PseudoTV/PseudoTV_Live/blob/master/README.md]README [/url], It contains all relevant information.
+[*] Do not post illegal internet feeds, or related plugins [url=http://kodi.wiki/view/Official:Forum_rules/Banned_add-ons]banned from Kodi's forum[/url].
+[*] Before posting, try using the search tool to find your answer. Please do not abuse private messaging, the proper way to ask for help is through the forum.
+[*] Please follow [url=http://kodi.wiki/view/Official:Forum_rules#General_conduct]Kodi's code of conduct[/url].
