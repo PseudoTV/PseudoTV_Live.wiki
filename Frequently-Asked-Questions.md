@@ -3,15 +3,15 @@
 ![screenshot](http://www.cardsentry.com/media/1009/faq-banner.jpg)
 
 
-1.What is PseudoTV Live?
+1. What is PseudoTV Live?
 ``PseudoTV Live, PTVL for short is a media aggregator for your Kodi Media Center. PTVL pools all aspects of Kodi (PVR/Videos/Music/Plugins/UPNP/etc) into one user friendly cable like interface. PTVL can also directly populate channels via hdhomerun, http, rtmp, rss and youtube sources.``
 
 
-2.How does PseudoTV Live work?
+2. How does PseudoTV Live work?
 ``PTVL builds channels from the resources available via channel configurations. Each channel is essentially a playlist. No channel configuration equals No channel... Most channels require you to provide media via the Kodi Library, others can be configured to use Kodi plugins, and other various sources. User can manually create channels using the "In-app" channel manager or type can use the built in "Autotune" feature.``
 
 
-3.How do I get started? 
+3. How do I get started? 
 ``If you are 100% new to PseudoTV I recommend reading, including this wiki:``
 * [Milkman's Guide](https://s3.amazonaws.com/github/downloads/xbmc/xbmc/Milkmans_Guide_to_the_Ultimate_Media_System.pdf)
 ``Despite being outdated, the general insight and examples lay a good foundation of knowledge.``
