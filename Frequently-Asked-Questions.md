@@ -18,7 +18,7 @@
 
 
 4. How do I keep myself informed concerning changes, upcoming releases and project news?
-* [ReadME](https://github.com/PseudoTV/PseudoTV_Live/edit/master/README.md)
-* [@PseudoTV_Live](https://twitter.com/PseudoTV_Live]@PseudoTV_Live)
+* * [ReadME](https://github.com/PseudoTV/PseudoTV_Live/edit/master/README.md)
+* * [@PseudoTV_Live](https://twitter.com/PseudoTV_Live]@PseudoTV_Live)
 
 
