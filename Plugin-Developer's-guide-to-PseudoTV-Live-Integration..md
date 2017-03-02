@@ -2,7 +2,7 @@
 
 `PseudoTV = xbmcgui.Window(10000).getProperty('PseudoTVRunning')`
 
-`if PseudoTV == 'True':`
+`if PseudoTV == 'True': do(something)`
 
 `#play by setresolved`
     `item = xbmcgui.ListItem(path=url)`
@@ -19,18 +19,6 @@ Important labels that should be set:
 *IsPlayable=True - All playable links, ie: `li.setProperty('IsPlayable', 'true')`
 
 *isFolder=True - All folders, ie: `xbmcplugin.addDirectoryItem(handle=addonHandle, url=url, listitem=li, isFolder=True)`
-
-Optional labels:
-
-*TVDBID/IMDBID
-
-*Description
-
-*Genre
-
-*Rating
-
-*Tagline
 
 It's important all plugins set as much setinfolabels as possible. 
 http://romanvm.github.io/xbmcstubs/docs/xbmcgui.ListItem-class.html#setInfo
