@@ -30,13 +30,15 @@
 
 `BUTTON_BACKGROUND_CONTEXT = 'pstvlContextBackground.png'`
 
-`BUTTON_GAUSS_CONTEXT = 'pstvlBackground_gauss.png'`
-
 `BUTTON_FOCUS_ALT = 'pstvlButtonFocusAlt.png'`
 
 `BUTTON_NO_FOCUS_ALT = 'pstvlButtonNoFocusAlt.png'`
 
 `Primary Skin Background = 'pstvlBackground.png'`
+
+`EPG Background = 'pstvlEPGbackground.png'`
+
+`EPG Mini Background = 'pstvlEPGbackground.mini.png'`
 
 
 ## Overlay Control IDs & Properties - script.pseudotv.live.TVOverlay.xml *Primary window handle with care
