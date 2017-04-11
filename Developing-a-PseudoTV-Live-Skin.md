@@ -172,6 +172,8 @@ $ = "Chnum","Chname","Chtype","Chlogo","Icon","ChtypeLabel","Type","Duration","L
 
 `$INFO[Window(10000).Property(%.DYNAMIC_LABEL)]: Position Label ie 'VOD/Already Seen/Now Watching/On Now/Coming Up`
 
+ex. $INFO[Window(10000).Property(EPG.Label)]  - Focused EPG Show Title with Episode details
+
 
 **Bool:**
 
