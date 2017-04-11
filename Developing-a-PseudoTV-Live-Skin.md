@@ -164,7 +164,7 @@ Example: `$INFO[Window(10000).Property(OVERLAY.PLAYING.Title)]` = Current Playin
 
 `$INFO[Window(10000).Property(%.$)]`
 
-$ = "Chnum","Chname","Chtype","Chlogo","Icon","ChtypeLabel","Type","Duration","Label","Title","Description","Genre","MPAA","Rating","Subtitle","TimeStamp","Mediapath","
+$ = "Chnum","Chname","Chtype","ChtypeLabel","Type","Duration","Label","Title","Description","Genre","MPAA","Rating","Subtitle","TimeStamp","Mediapath"
 
 `$INFO[Window(10000).Property(OVERLAY.PLAYING.Time)]`
 
