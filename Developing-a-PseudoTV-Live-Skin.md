@@ -143,9 +143,9 @@ Example: `$INFO[Window(10000).Property(OVERLAY.PLAYING.Title)]` = Current Playin
 
 `OVERLAY`         = OVERLAY focus Info
 
-`OVERLAY.PLAYING` = PLAYING Show details for Currently Playing channel
+`OVERLAY.PLAYING` = PLAYING Show details for currently Playing channel
 
-`OVERLAY.NEXT`    = Next Show details for Currently Playing channel
+`OVERLAY.NEXT`    = Next Show details forcurrently Playing channel
 
 `EPG`             = EPG Window
 
@@ -160,45 +160,24 @@ Example: `$INFO[Window(10000).Property(OVERLAY.PLAYING.Title)]` = Current Playin
 `ONNOW.NEXT`      = Next Show details for OnNow Window
 
 
-**Available Labels:**
+**Labels:**
 
-http://kodi.wiki/view/JSON-RPC_API/v6#List.Fields.Files
+`$INFO[Window(10000).Property(%.$)]`
 
-`"title","artist","albumartist","genre","year","rating","album","track","duration","comment","lyrics","musicbrainztrackid","musicbrainzartistid","musicbrainzalbumid","musicbrainzalbumartistid","playcount","fanart","director","trailer","tagline","plot","plotoutline","originaltitle","lastplayed","writer","studio","mpaa","cast","country","imdbnumber","premiered","productioncode","runtime","set","showlink","streamdetails","top250","votes","firstaired","season","episode","showtitle","thumbnail","file","resume","artistid","albumid","tvshowid","setid","watchedepisodes","disc","tag","art","genreid","displayartist","albumartistid","description","theme","mood","style","albumlabel","sorttitle","episodeguide","uniqueid","dateadded","size","lastmodified","mimetype","specialsortseason","specialsortepisode"`
-
-**Additional Labels:**
-
-`$INFO[Window(10000).Property(%.DYNAMIC_LABEL)]: Position Label ie 'VOD/Already Seen/Now Watching/On Now/Coming Up`
-
-`$INFO[Window(10000).Property(%.Chnum)]`
-
-`$INFO[Window(10000).Property(%.Chname)]`
-
-`$INFO[Window(10000).Property(%.Chtype)]`
-
-`$INFO[Window(10000).Property(%.ChtypeLabel)]`
-
-`$INFO[Window(10000).Property(%.Duration)]`
-
-`$INFO[Window(10000).Property(%.Label)]`
-
-`$INFO[Window(10000).Property(%.Title)]`
-
-`$INFO[Window(10000).Property(%.Genre)]`
-
-`$INFO[Window(10000).Property(%.Description)]`
-
-`$INFO[Window(10000).Property(%.Subtitle)]`
-
-`$INFO[Window(10000).Property(%.TimeStamp)]`
-
-`$INFO[Window(10000).Property(%.Mediapath)]`
+$ = "Chnum","Chname","Chtype","Chlogo","Icon","ChtypeLabel","Type","Duration","Label","Title","Description","Genre","MPAA","Rating","Subtitle","TimeStamp","Mediapath","
 
 `$INFO[Window(10000).Property(OVERLAY.PLAYING.Time)]`
 
 `$INFO[Window(10000).Property(OVERLAY.PLAYING.TimeRemaining)]`
 
+`$INFO[Window(10000).Property(%.DYNAMIC_LABEL)]: Position Label ie 'VOD/Already Seen/Now Watching/On Now/Coming Up`
+
+
 **Bool:**
+
+`$INFO[Window(10000).Property(%.Record)]`
+
+`$INFO[Window(10000).Property(%.Remind)]`
 
 `$INFO[Window(10000).Property(%.isNEW)]`
 
@@ -212,25 +191,32 @@ http://kodi.wiki/view/JSON-RPC_API/v6#List.Fields.Files
 
 `$INFO[Window(10000).Property(%.hasCC)]`
 
-`$INFO[Window(10000).Property(ONNOW.Show_Plot)]` = Open plot panel
+`$INFO[Window(10000).Property(ONNOW.Show_Plot)]` - Open plot panel
+
+ex. StringCompare($INFO[Window(10000).Property(EPG.hasCC)],True)]
+
+
 
 **Textures:**
 
-`"thumb","poster","fanart","banner","landscape","clearart","clearlogo","season.poster","discart","animatedposter"`
-$ = All Available Kodi art types, Exclude ('tvshow.') ex. 'tvshow.poster' becomes 'poster'.
-
 `$INFO[Window(10000).Property(%.$)]`
 
-`$INFO[Window(10000).Property(%.Chlogo)]` = Channel Logo
+$ = `"thumb","poster","fanart","banner","landscape","clearart","clearlogo","Chlogo"`
 
-`$INFO[Window(10000).Property(PTVL.LOGO)]` = PseudoTV Live Logo
+`$INFO[Window(10000).Property(%.managedLogo)]` - Managed Logo, ie. Sonarr, Radarr
 
-`$INFO[Window(10000).Property(PTVL.ANILOGO)]` = Animated PseudoTV Live Logo
+`$INFO[Window(10000).Property(%.newLogo)]`     - New Logo
 
-`$INFO[Window(10000).Property(PTVL.SEASONAL_ART)]` = Background based on date (Holiday art).
+`$INFO[Window(10000).Property(%.Icon)]`        - Selected Source Icon, ie. Plugin Icon, HDHomerun Icon
+
+`$INFO[Window(10000).Property(PTVL.LOGO)]`     - PseudoTV Live Logo
+
+`$INFO[Window(10000).Property(PTVL.ANILOGO)]`  - Animated PseudoTV Live Logo
+
+ex. $INFO[Window(10000).Property(EPG.poster)]  - Focused EPG Poster
 
 
-**Misc Properties:**
+**Misc:**
 
 
 # ListItems / Containers:
