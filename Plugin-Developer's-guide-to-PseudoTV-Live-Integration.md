@@ -1,5 +1,3 @@
-*Tips:*
-
 **Detect when PseudoTV Live is running**
 
 `PseudoTV = xbmcgui.Window(10000).getProperty('PseudoTVRunning')`
