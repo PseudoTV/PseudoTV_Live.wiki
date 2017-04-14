@@ -1,6 +1,7 @@
 **Detect when PseudoTV Live is running**
 
 `PseudoTV = xbmcgui.Window(10000).getProperty('PseudoTVRunning')`
+
 `if PseudoTV == 'True': do(something)`
 
 **Resolve all playable links**
