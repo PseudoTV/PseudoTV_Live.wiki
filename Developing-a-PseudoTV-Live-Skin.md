@@ -116,6 +116,8 @@
 
 `5010: Channel Listing Playing texture`
 
+`5011: Channel Input Bar`
+
 `6000-6004: EPG Button ID's`
 
 `100, Current Time Info ('%A, %B %d')`
