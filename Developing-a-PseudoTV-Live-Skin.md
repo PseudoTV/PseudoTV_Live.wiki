@@ -220,6 +220,12 @@ $ = `"thumb","poster","fanart","banner","landscape","clearart","clearlogo","Chlo
 ex. $INFO[Window(10000).Property(EPG.poster)]  - Focused EPG Poster
 
 
+**Panel:**
+`$INFO[Window(10000).Property(%s.listitem)]`        - Listitem Container for focused item.
+`$INFO[Window(10000).Property(EPG_ROW#.listitem)]`  - Listitem Container for EPG Row #.
+`http://kodi.wiki/view/Container_Item_Layout`
+
+
 **Misc:**
 
 
