@@ -12,7 +12,7 @@
 
 # Controls -
 ### Universal Containers:
-`40000` - Focused Position MetaInfo, listitem(0). Ex - `$INFO[Container(40000).ListItem.Label]`
+`40000` - Focused Position MetaInfo, listitem(0). EX.`$INFO[Container(40000).ListItem.Label]`
 ### script.pseudotv.live.TVOverlay.xml
 ### script.pseudotv.live.EPG.xml
 ### script.pseudotv.live.DVR.xml
