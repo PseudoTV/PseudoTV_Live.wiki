@@ -1,4 +1,7 @@
-# Listitem -
+# InfoLabels -
+http://kodi.wiki/view/InfoLabels
+
+# Listitems -
 ## Labels:
 ### Standard Listitem Properties:
 `['genre','country','year','episode','season','sortepisode','sortseason','episodeguide','showlink','top250','setid','tracknumber','rating','userrating','watched','playcount','overlay','director','mpaa','plot','plotoutline','title','originaltitle','sorttitle','duration','studio','tagline','writer','showtitle','tvshowtitle','premiered','status','set','setoverview','tag','imdbnumber','code','aired','credits','lastplayed','album','artist','votes','path','trailer','dateadded','mediatype','dbid']`
