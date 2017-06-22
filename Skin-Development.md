@@ -20,7 +20,7 @@ EX.`$INFO[Container(#####).ListItem.Art(thumb)]`
 EX.`$INFO[Container(#####).ListItem.Property(Icon)]`
 
 # Controls -
-### Universal Containers:
+### Containers:
 `40000` - Focused Position MetaInfo, listitem(0).
 EX.`$INFO[Container(40000).ListItem(0).Label]`
 ### script.pseudotv.live.TVOverlay.xml
