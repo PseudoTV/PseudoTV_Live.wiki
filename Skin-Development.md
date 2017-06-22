@@ -13,12 +13,8 @@ EX.`$INFO[Container(#####).ListItem.Label]`
 EX.`$INFO[Container(#####).ListItem.Property(Chname)]`
 
 ## Textures:
-### Standard Listitem Properties: 
-`["thumb","poster","fanart","banner","landscape","clearart","clearlogo"]`
-
-EX.`$INFO[Container(#####).ListItem.Art(thumb)]`
 ### Custom Listitem Properties:
-`["Chlogo","Icon","newLogo","managedLogo"]`
+`["thumb","poster","fanart","banner","landscape","clearart","clearlogo","Chlogo","Icon","newLogo","managedLogo"]`
 
 EX.`$INFO[Container(#####).ListItem.Property(Icon)]`
 
