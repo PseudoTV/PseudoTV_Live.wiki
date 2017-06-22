@@ -1,22 +1,22 @@
 # Labels -
-## Standard Listitem Properties:
+### Standard Listitem Properties:
 `['genre','country','year','episode','season','sortepisode','sortseason','episodeguide','showlink','top250','setid','tracknumber','rating','userrating','watched','playcount','overlay','director','mpaa','plot','plotoutline','title','originaltitle','sorttitle','duration','studio','tagline','writer','showtitle','tvshowtitle','premiered','status','set','setoverview','tag','imdbnumber','code','aired','credits','lastplayed','album','artist','votes','path','trailer','dateadded','mediatype','dbid']`
-## Custom Listitem Properties:
+### Custom Listitem Properties:
 `"Chnum","Chname","Chtype","ChtypeLabel","Type","Duration","Label","Title","Description","Genre","MPAA","Rating","ID","Subtitle","TimeStamp","Mediapath","Position","isHD","hasCC","hasPin","isFav","Record","Remind","isManaged","isNEW"]`
 
 # Textures -
-## Standard Listitem Properties: 
+### Standard Listitem Properties: 
 `["thumb","poster","fanart","banner","landscape","clearart","clearlogo"]`
-## Custom Listitem Properties:
+### Custom Listitem Properties:
 `["Chlogo","Icon","newLogo","managedLogo"]`
 # ListItems
 
 # Controls -
-## script.pseudotv.live.TVOverlay.xml
-## script.pseudotv.live.EPG.xml
-## script.pseudotv.live.DVR.xml
-## script.pseudotv.live.VOD.xml
-## script.pseudotv.live.APP.xml
+### script.pseudotv.live.TVOverlay.xml
+### script.pseudotv.live.EPG.xml
+### script.pseudotv.live.DVR.xml
+### script.pseudotv.live.VOD.xml
+### script.pseudotv.live.APP.xml
 
 
 
