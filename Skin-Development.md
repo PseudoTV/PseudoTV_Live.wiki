@@ -17,10 +17,10 @@ EX.`$INFO[Container(#####).ListItem.Property(Chname)]`
 
 ## Textures:
 
-### Custom Listitem Properties:
+### Listitem Properties:
 `["thumb","poster","fanart","banner","landscape","clearart","clearlogo","Chlogo","Icon","newLogo","managedLogo"]`
 
-EX.`$INFO[Container(#####).ListItem.Property(Icon)]`
+EX.`$INFO[Container(#####).ListItem.Art(Icon)]`
 
 ### Miscellaneous Properties:
 
