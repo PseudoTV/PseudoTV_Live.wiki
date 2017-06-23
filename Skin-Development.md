@@ -23,13 +23,22 @@ EX.`$INFO[Container(#####).ListItem.Property(Chname)]`
 EX.`$INFO[Container(#####).ListItem.Property(Icon)]`
 
 ### Miscellaneous Properties:
-`OVERLAY.DYNAMIC_LABEL`
+
+`OVERLAY.Time`
 
 `OVERLAY.PLAYING.Time`
 
 `OVERLAY.PLAYING.TimeRemaining`
 
-`OVERLAY.Chlogo`
+`PTVL.CHLOGO`
+
+`PTVL.LOGO`
+
+`PTVL.IDLE_LABEL`
+
+`OVERLAY.DYNAMIC_LABEL`
+
+`EPG.DYNAMIC_LABEL`
 
 `OVERLAY.BACKGROUND_TEXT`
 
