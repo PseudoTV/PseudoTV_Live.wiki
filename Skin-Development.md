@@ -10,6 +10,18 @@ http://kodi.wiki/view/InfoLabels
 
 EX.`$INFO[Container(#####).ListItem.Label]`
 
+### Custom Listitem Properties:
+`"Chnum","Chname","Chtype","ChtypeLabel","Type","Duration","Label","Title","Description","Genre","MPAA","Rating","ID","Subtitle","TimeStamp","Mediapath","Position","isHD","hasCC","hasPin","isFav","Record","Remind","isManaged","isNEW"]`
+
+EX.`$INFO[Container(#####).ListItem.Property(Chname)]`
+
+## Textures:
+
+### Custom Listitem Properties:
+`["thumb","poster","fanart","banner","landscape","clearart","clearlogo","Chlogo","Icon","newLogo","managedLogo"]`
+
+EX.`$INFO[Container(#####).ListItem.Property(Icon)]`
+
 ### script.pseudotv.live.TVOverlay.xml
 `OVERLAY.DYNAMIC_LABEL`
 
@@ -24,18 +36,6 @@ EX.`$INFO[Container(#####).ListItem.Label]`
 `OVERLAY.BACKGROUND_TEXT2`
 
 `OVERLAY.BACKGROUND_STATUS`
-
-### Custom Listitem Properties:
-`"Chnum","Chname","Chtype","ChtypeLabel","Type","Duration","Label","Title","Description","Genre","MPAA","Rating","ID","Subtitle","TimeStamp","Mediapath","Position","isHD","hasCC","hasPin","isFav","Record","Remind","isManaged","isNEW"]`
-
-EX.`$INFO[Container(#####).ListItem.Property(Chname)]`
-
-## Textures:
-
-### Custom Listitem Properties:
-`["thumb","poster","fanart","banner","landscape","clearart","clearlogo","Chlogo","Icon","newLogo","managedLogo"]`
-
-EX.`$INFO[Container(#####).ListItem.Property(Icon)]`
 
 # Controls -
 
