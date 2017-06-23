@@ -2,9 +2,14 @@
 http://kodi.wiki/view/InfoLabels
 
 # Listitems -
+
 ## Labels:
+
 ### Standard Listitem Properties:
 `['genre','country','year','episode','season','sortepisode','sortseason','episodeguide','showlink','top250','setid','tracknumber','rating','userrating','watched','playcount','overlay','director','mpaa','plot','plotoutline','title','originaltitle','sorttitle','duration','studio','tagline','writer','showtitle','tvshowtitle','premiered','status','set','setoverview','tag','imdbnumber','code','aired','credits','lastplayed','album','artist','votes','path','trailer','dateadded','mediatype','dbid']`
+
+EX.`$INFO[Container(#####).ListItem.Label]`
+
 ### script.pseudotv.live.TVOverlay.xml
 `OVERLAY.DYNAMIC_LABEL`
 
@@ -19,24 +24,27 @@ http://kodi.wiki/view/InfoLabels
 `OVERLAY.BACKGROUND_TEXT2`
 
 `OVERLAY.BACKGROUND_STATUS`
-EX.`$INFO[Container(#####).ListItem.Label]`
+
 ### Custom Listitem Properties:
 `"Chnum","Chname","Chtype","ChtypeLabel","Type","Duration","Label","Title","Description","Genre","MPAA","Rating","ID","Subtitle","TimeStamp","Mediapath","Position","isHD","hasCC","hasPin","isFav","Record","Remind","isManaged","isNEW"]`
 
 EX.`$INFO[Container(#####).ListItem.Property(Chname)]`
 
 ## Textures:
+
 ### Custom Listitem Properties:
 `["thumb","poster","fanart","banner","landscape","clearart","clearlogo","Chlogo","Icon","newLogo","managedLogo"]`
 
 EX.`$INFO[Container(#####).ListItem.Property(Icon)]`
 
 # Controls -
+
 ### Containers:
 `<control type="fixedlist" id="40000">` - Focused Position MetaInfo, listitem(0).
-EX.`$INFO[Container(40000).ListItem(0).Label]`
-### script.pseudotv.live.TVOverlay.xml
 
+EX.`$INFO[Container(40000).ListItem(0).Label]`
+
+### script.pseudotv.live.TVOverlay.xml
 `<control type="image" id="32000">`
 
 `<control type="image" id="32001">`
@@ -187,8 +195,11 @@ EX.`$INFO[Container(40000).ListItem(0).Label]`
 `<control type="button" id="33015">`  
    
 `<control type="group" id="33016">`
+
 ### script.pseudotv.live.DVR.xml
+
 ### script.pseudotv.live.VOD.xml
+
 ### script.pseudotv.live.APP.xml
 
 
