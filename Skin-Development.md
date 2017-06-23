@@ -5,7 +5,20 @@ http://kodi.wiki/view/InfoLabels
 ## Labels:
 ### Standard Listitem Properties:
 `['genre','country','year','episode','season','sortepisode','sortseason','episodeguide','showlink','top250','setid','tracknumber','rating','userrating','watched','playcount','overlay','director','mpaa','plot','plotoutline','title','originaltitle','sorttitle','duration','studio','tagline','writer','showtitle','tvshowtitle','premiered','status','set','setoverview','tag','imdbnumber','code','aired','credits','lastplayed','album','artist','votes','path','trailer','dateadded','mediatype','dbid']`
+### script.pseudotv.live.TVOverlay.xml
+`OVERLAY.DYNAMIC_LABEL`
 
+`OVERLAY.PLAYING.Time`
+
+`OVERLAY.PLAYING.TimeRemaining`
+
+`OVERLAY.Chlogo`
+
+`OVERLAY.BACKGROUND_TEXT`
+
+`OVERLAY.BACKGROUND_TEXT2`
+
+`OVERLAY.BACKGROUND_STATUS`
 EX.`$INFO[Container(#####).ListItem.Label]`
 ### Custom Listitem Properties:
 `"Chnum","Chname","Chtype","ChtypeLabel","Type","Duration","Label","Title","Description","Genre","MPAA","Rating","ID","Subtitle","TimeStamp","Mediapath","Position","isHD","hasCC","hasPin","isFav","Record","Remind","isManaged","isNEW"]`
