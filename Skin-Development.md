@@ -22,7 +22,7 @@ EX.`$INFO[Container(#####).ListItem.Property(Chname)]`
 
 EX.`$INFO[Container(#####).ListItem.Property(Icon)]`
 
-### script.pseudotv.live.TVOverlay.xml
+### Miscellaneous Properties:
 `OVERLAY.DYNAMIC_LABEL`
 
 `OVERLAY.PLAYING.Time`
