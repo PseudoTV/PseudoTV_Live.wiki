@@ -211,7 +211,7 @@ $ = `"thumb","poster","fanart","banner","landscape","clearart","clearlogo","Chlo
 
 `$INFO[Window(10000).Property(%.newLogo)]`     - New Logo
 
-`$INFO[Window(10000).Property(%.Icon)]`        - Selected Source Icon, ie. Plugin Icon, HDHomerun Icon
+`$INFO[Window(10000).Property(%.Sourcelogo)]`  - Selected Source Icon, ie. Plugin Icon, HDHomerun Icon
 
 `$INFO[Window(10000).Property(PTVL.LOGO)]`     - PseudoTV Live Logo
 
