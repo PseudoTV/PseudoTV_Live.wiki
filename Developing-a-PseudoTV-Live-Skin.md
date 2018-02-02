@@ -3,19 +3,27 @@
 
 # Required files:
 
-`script.pseudotv.live.TVOverlay.xml`
+`script.pseudotv.live.AdvancedConfig` - *Channel Manager Advanced Rules Menu
 
-`script.pseudotv.live.EPG.xml`
+`script.pseudotv.live.APP.xml` - APP Kodi Addon Browser
 
-`script.pseudotv.live.VOD.xml`
+`script.pseudotv.live.Background.xml` - *Main Overlay Blackout layer
 
-`script.pseudotv.live.APP.xml`
+`script.pseudotv.live.ChannelConfig` - *Channel Manager Menu
 
-`script.pseudotv.live.DVR.xml`
+`script.pseudotv.live.DVR.xml` - DVR Recorded TV
 
-`script.pseudotv.live.OnNow.xml`
+`script.pseudotv.live.EPG.xml` - EPG Guide
 
-`script.pseudotv.live.fonts.xml`
+`script.pseudotv.live.EPG_Mini.xml` - EPG (Mini) Guide
+
+`script.pseudotv.live.EPG_Guide.xml` - Customizable Listitem Guide (Optional).
+
+`script.pseudotv.live.Fonts.xml` - Custom Fonts (Optional).
+
+`script.pseudotv.live.VOD.xml` - VOD Kodi Library Browser
+
+* Individual skin modification not required, ignore to user default.
 
 
 # Required images:
@@ -43,17 +51,7 @@
 
 ## Overlay Control IDs & Properties - script.pseudotv.live.TVOverlay.xml *Primary window handle with care
 
-`<onload>SetProperty(EPG.rowCount,6,10000)</onload>`                   = EPG Rows, recommend 3min, 6max. Performance greatly impacted when using more than 6 rows.
-
-`<onload>SetProperty(EPG.time_colCount,3,10000)</onload>`              = EPG Time Increments. 
-
-`<onload>SetProperty(EPG.shadowColor,0xFF000000,10000)</onload>`       = Label shadow color
-
-`<onload>SetProperty(EPG.focused_textColor,0xFF0297eb,10000)</onload>` = Label focused color
-
-`<onload>SetProperty(EPG.textColor,0xFFFFFFFF,10000)</onload>`         = Label color
-
-`<onload>SetProperty(EPG.textFont,font14,10000,10000)</onload>`        = Label font
+`<onload>SetProperty(%s.rowCount,6,10000)</onload>`  = %s(EPG,Guide) Guide row count, recommend 3min, 6max. Performance greatly impacted when using more than 6 rows.
 
 **IDs:**
 
@@ -92,9 +90,17 @@
 
 ## EPG Control IDs & Properties - script.pseudotv.live.epg.xml
 
-`<onload>SetProperty(PTVL.EPG_Opened,true,10000)</onload>`
 
-`<onunload>SetProperty(PTVL.EPG_Opened,false,10000)</onunload>`
+`<onload>SetProperty(EPG.time_colCount,3,10000)</onload>`              = EPG Time Increments. 
+
+`<onload>SetProperty(EPG.shadowColor,0xFF000000,10000)</onload>`       = Label shadow color
+
+`<onload>SetProperty(EPG.focused_textColor,0xFF0297eb,10000)</onload>` = Label focused color
+
+`<onload>SetProperty(EPG.textColor,0xFFFFFFFF,10000)</onload>`         = Label color
+
+`<onload>SetProperty(EPG.textFont,font14,10000,10000)</onload>`        = Label font
+
 
 **IDs:**
 
