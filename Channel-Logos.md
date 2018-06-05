@@ -2,11 +2,13 @@ There are two types of Channel logos used within PseudoTV Live:
 * Channel Logos - Used within the GUI
 * Channel Bugs  - Used by the overlay screen as a visual channel reminder, ie. Logo in the bottom corner of screen.
 
+
 Supported logo formats `*.png` or `*.gif`. Naming schema must match the channel name exactly and you can denote a "Bug" image using the tag `*.bug`. ex. Channel name = `ABC Family`
 * Animated Logo = `ABC Family.gif`
 * logo = `ABC Family.png`
 * Animated Bug = `ABC Family.bug.gif`
 * Bug = `ABC Family.bug.png`
+
 
 User have several logo options, However parsing order is:
 * User Folder (`*.gif`,`*.png`)
