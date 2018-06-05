@@ -8,7 +8,7 @@ User have several logo options, However parsing order is:
 * User Folder (`*.gif`,`*.png`)
 * URL provided by meta provider
 * [Resource Folder](https://github.com/PseudoTV/PseudoTV_Resources)
-* [TheLogoDB](https://www.thelogodb.com).
+* [TheLogoDB](https://www.thelogodb.com)
 
 * User Folder can be configured in PseudoTV Live "Visual" settings tab. The folder must be flat (ie. subfolders are ignored) and contain a valid/matching image.
 
