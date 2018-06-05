@@ -1,11 +1,10 @@
-Don't forget to configure your channel logo folder under "Visual" settings.
+There are two types of Channel logos used within PseudoTV Live:
+* Channel Logos - Used within the GUI
+* Channel Bugs  - Used by the overlay screen as a visual channel reminder, ie. Logo in the bottom corner of screen.
+All images can either be a `*.png` or `*.gif`
 
-If you have "Find Logos" enabled and they are still missing, Check file write permission for the logo folder.
+User have several options for logos, However PseudoTV Live uses the following parsing order.
+`User provided Folder, URL provided by meta provider, [Resource Folder](https://github.com/PseudoTV/PseudoTV_Resources), [TheLogoDB](https://www.thelogodb.com).`
 
-You can manually add a channel logo by either using the in-app manager or placing a *.png image file in your selected logo folder. File must match channel name (Cap Sensitive).
-
-### Please contribute logos to the following sources for added support:
-
-* [The LogoDB](http://www.thelogodb.com/)
-
-* [PseudoTV Logo Collection](https://github.com/PseudoTV/PseudoTV_Logos)
+Image Resources
+https://github.com/PseudoTV/PseudoTV_Resources
