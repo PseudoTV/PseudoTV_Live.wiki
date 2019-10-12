@@ -1,6 +1,6 @@
 **Getting Started:**
 
-1. [Download Lunatixz's repository](https://github.com/Lunatixz/XBMC_Addons/raw/master/zips/repository.lunatixz/repository.lunatixz-1.0.zip)
+1. [Download Lunatixz's repository](https://github.com/Lunatixz/KODI_Addons/blob/df4ecd7e4867e715d72d793ee0203e801f8c8a66/zips/repository.lunatixz/repository.lunatixz-1.0.6.zip)
 
 2. [Install Lunatix's repository](http://wiki.xbmc.org/index.php?title=HOW-TO:Install_an_Add-on_from_a_zip_file)
 
