@@ -3,5 +3,5 @@
 * [Kodi v.20+](https://kodi.tv/download/)
 * [Centralized Kodi database](https://kodi.wiki/view/MySQL)
 * [Sources, Smartplaylist and Nodes Path Substitution](https://kodi.wiki/view/Path_substitution) 
-* [NAS, NFS or SMB shared media w/ Scraped media to Kodi's Library](https://kodi.wiki/view/Scrapers)
+* [NAS, NFS or SMB shared media w/ Scraped media](https://kodi.wiki/view/Scrapers)
 * [Apple's Bonjour service (Windows)](https://support.apple.com/en-us/106380)
