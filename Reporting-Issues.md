@@ -13,10 +13,10 @@
 
 1. With a freshly loaded Kodi, ignore PseudoTV Live's prompt to disable debugging and proceed to recreate the circumstances that led to your error. When you believe you have, open Pseudos settings and head over to "Miscellaneous".
 
-1. Upload your log to [https://paste.kodi.tv/](https://paste.kodi.tv/) either manually or using the automatic utility. Save the paste.kodi.tv url for later. Urls, IPs, Usernames and Passwords are scrubbed from the log before uploading.
+1. Upload your log to [https://paste.kodi.tv/](https://paste.kodi.tv/) either manually or using the automatic utility. Save the paste.kodi.tv url for later. IPs, Usernames and Passwords are scrubbed from the log before uploading, it's recommend you review before submitting your log.
 ![](https://i.imgur.com/ndFz6WX.png)
 
-1. Upload your PseudoTV Live snapshot to [https://paste.kodi.tv/](https://paste.kodi.tv/) either manually or using the automatic utility. Save the paste.kodi.tv url for later. Urls, IPs, Usernames and Passwords are scrubbed from the log before uploading.
+1. Upload your PseudoTV Live snapshot to [https://paste.kodi.tv/](https://paste.kodi.tv/) either manually or using the automatic utility. Save the paste.kodi.tv url for later. IPs, Usernames and Passwords are scrubbed from the log before uploading, it's recommend you review before submitting your log.
 ![](https://i.imgur.com/msD1fsk.png)
 
 1. Follow the instructions after clicking "Issues" in the header above.
