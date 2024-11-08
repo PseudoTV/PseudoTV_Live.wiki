@@ -2,25 +2,18 @@
 
 *[Enable Kodi Debugging](https://kodi.wiki/view/Log_file/Easy#:~:text=Enable%20Debug%20Mode%20by%20using,Shift%20%2B%20d%20on%20a%20keyboard) - It is recommend users enable debugging through Kodi's advanced settings when possible; toggling debugging through Kodi's GUI is acceptable.
 
-
-
 *Enable PseudoTV Live Debugging
 ![](https://i.imgur.com/oFEl0pA.png)
-
 
 *Set Minimum Debugging Level to LOGDEBUG
 ![](https://i.imgur.com/umzNfg9.png)
 
-
 *Recreate Issue - With a freshly loaded Kodi, ignore PseudoTV Live's prompt to disable debugging and proceed to recreate the circumstances that led to your error. When you believe you have, open Pseudos settings and head over to "Miscellaneous".
-
 
 1. Upload your log to [https://paste.kodi.tv/](https://paste.kodi.tv/) either manually or using the automatic utility. Save the paste.kodi.tv url for later. Domains, IPs, Usernames and Passwords are scrubbed from the log before uploading.
 ![](https://i.imgur.com/ndFz6WX.png)
 
-
 1. Upload your PseudoTV Live snapshot to [https://paste.kodi.tv/](https://paste.kodi.tv/) either manually or using the automatic utility. Save the paste.kodi.tv url for later. Domains, IPs, Usernames and Passwords are scrubbed from the log before uploading.
 ![](https://i.imgur.com/msD1fsk.png)
-
 
 1. Report Issue - Follow the instructions after clicking "Issues" in the header above.
