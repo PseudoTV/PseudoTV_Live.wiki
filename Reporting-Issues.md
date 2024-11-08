@@ -17,5 +17,4 @@
 1. Upload your PseudoTV Live snapshot to [https://paste.kodi.tv/](https://paste.kodi.tv/) either manually or using the automatic utility. Save the paste.kodi.tv url for later. Domains, IPs, Usernames and Passwords are scrubbed from the log before uploading.
 ![](https://i.imgur.com/msD1fsk.png)
 
-*Report Issue - Follow the instructions in the link below and take note to post the two urls previously saved.
-[](https://github.com/PseudoTV/PseudoTV_Live/issues)
+*Report Issue - Follow the instructions after clicking "Issues" in the header above.
