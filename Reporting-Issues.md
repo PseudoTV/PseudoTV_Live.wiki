@@ -18,4 +18,4 @@
 ![](https://i.imgur.com/msD1fsk.png)
 
 *Report Issue - Follow the instructions in the link below and take note to post the two urls previously saved.
-[#1](../../issues/1
+[Contribution guidelines for this project](issues/bug_report.md)
