@@ -23,4 +23,4 @@
 ![](https://i.imgur.com/msD1fsk.png)
 
 
-*Report Issue - Follow the instructions after clicking "Issues" in the header above.
+1. Report Issue - Follow the instructions after clicking "Issues" in the header above.
