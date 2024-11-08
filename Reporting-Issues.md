@@ -18,4 +18,4 @@
 ![](https://i.imgur.com/msD1fsk.png)
 
 *Report Issue - Follow the instructions in the link below and take note to post the two urls previously saved.
-[](https://github.com/PseudoTV/PseudoTV_Live/issues/new?assignees=&labels=&projects=&template=bug_report.md&title=)
+[](https://github.com/PseudoTV/PseudoTV_Live/issues/new?assignees=&labels=&projects=&template=bug_report.md)
