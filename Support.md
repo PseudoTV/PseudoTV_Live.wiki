@@ -1,4 +1,4 @@
-#![](https://static-00.iconduck.com/assets.00/github-inverted-icon-512x499-xwqq0y67.png)[Github Discussions](https://github.com/PseudoTV/PseudoTV_Live/discussions)
+[![Github Discussions](https://static-00.iconduck.com/assets.00/github-inverted-icon-512x499-xwqq0y67.png)](https://github.com/PseudoTV/PseudoTV_Live/discussions)
 
 #![](https://cdn2.steamgriddb.com/logo/8cc86efa8516f4638e05d49b07244ed5.png)[Kodi Forums](https://forum.kodi.tv/forumdisplay.php?fid=231)
 
