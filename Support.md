@@ -1,5 +1,5 @@
+[![Kodi Forums](https://cdn2.steamgriddb.com/logo/8cc86efa8516f4638e05d49b07244ed5.png)](https://forum.kodi.tv/forumdisplay.php?fid=231)
+
 [![Github Discussions](https://static-00.iconduck.com/assets.00/github-inverted-icon-512x499-xwqq0y67.png)](https://github.com/PseudoTV/PseudoTV_Live/discussions)
 
-#![](https://cdn2.steamgriddb.com/logo/8cc86efa8516f4638e05d49b07244ed5.png)[Kodi Forums](https://forum.kodi.tv/forumdisplay.php?fid=231)
-
-#![](https://www.iconpacks.net/icons/2/free-reddit-logo-icon-2436-thumb.png)[Reddit Sub](https://www.reddit.com/r/PseudoTV)
+[![Reddit Sub](https://www.iconpacks.net/icons/2/free-reddit-logo-icon-2436-thumb.png)](https://www.reddit.com/r/PseudoTV)
