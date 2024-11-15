@@ -1,6 +1,5 @@
 # Prerequisites
-
-1. [Enable Kodi Debugging][(https://kodi.wiki/view/Log_file/Advanced)] - It is recommend users enable debugging through Kodi's advanced settings when possible; toggling debugging through Kodi's GUI is acceptable.
+[Enable Kodi Debugging](https://kodi.wiki/view/Log_file/Advanced) - It is recommend users enable debugging through Kodi's advanced settings when possible; toggling debugging through Kodi's GUI is acceptable.
 ![](https://i.imgur.com/Ev39mKZ.png)
 
 1. Enable PseudoTV Live Debugging
