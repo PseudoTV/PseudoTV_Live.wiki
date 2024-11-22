@@ -10,7 +10,7 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
 
 ## Player
 
-* **"Playback Method"**:
+* **"Playback Method"**
 
     1. "PVR Callback" - Playback is initiated as a PVR channel. Kodi PVR UI and all its features are available.
                         Pros: Kodi PVR UI, Channel Surfing...
@@ -20,8 +20,31 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
                     Pros: Player Seeking, not locked into linear playback.
                     Cons: Lose PVR UI and its features.
 
+* **"Playback Seek Tolerance (Seconds)"**
+
+* **""Adjust Seek Threshold (Percentage)"**
 
 ## Parser
+
+* **"Sort Method"**
+
+* **"Pagination Size"**
+
+* **"Parse for Accurate Duration Meta"**
+
+     1. "Prefer Kodi Metadata" - Use less accurate generalized runtimes parsed from meta providers.
+
+     1. "Prefer File Metadata" - Parse runtimes directly from individual files, slower however accurate.
+                                 - Supported formats: `avi, mp4, m4v, 3gp, 3gp2, f4v, mov, mkv, flv, ts, m2ts, strm`
+                                   *NFO - Adjacent NFO Parsing as a fallback to all supported formats.
+                                   *Youtube - `plugin.video.youtube, plugin.video.tubed, plugin.video.invidious`
+
+                                 - Supported third-party python modules (not provided): `FFProbe, MoviePY, Hachoir, OpenCV, MediaInfo`
+                                   *MediaInfo - Direct file parsing or adjacent `-mediainfo.xml` file.
+           
+                                 
+
+* **"Save Accurate Duration to Kodi's Library"** - Replace Kodi's database duration values with those parsed and deemed accurate either by sourcing the meta directly from the media file or by Kodi's player using ffmpeg.
 
 * **"Interleave set value"** - Interleave content from each path before finalizing the channel. Applies to multiple path configurations where each path is parsed individually. See example below, FYI not to be confused with Even Show Distribution. 
 
