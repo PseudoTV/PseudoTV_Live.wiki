@@ -27,13 +27,13 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
 * **"Even Show Distribution"** - After finalizing channel content ie. "Interleaving". Group available content by TV Show Title with the option of putting available content in episode order and movies by year. Non TV content will be append at the end of each block. See example below. Any remaining content will be append to the end of the block.
 
     `# In 
-     [TVShow-1 (01x04), TVShow-1 (01x02), TVShow-1 (01x03), Movie3, Movie2, TVShow-1 (01x01), TVShow-2 (01x04), Movie1, TVShow-2 (01x02), TVShow-2 (01x03), TVShow-2 (01x01), Movie4]`
+     [TVShow-1 (01x04), Movie5, TVShow-1 (01x02), TVShow-1 (01x03), Movie3, Movie2, TVShow-1 (01x01), TVShow-2 (01x04), Movie1, TVShow-2 (01x02), TVShow-2 (01x03), TVShow-2 (01x01), Movie4]`
 
     `# Out even=2 by episode false 
-     [TVShow-1 (01x03), TVShow-1 (01x01), Movie3, TVShow-2 (01x04), TVShow-2 (01x03), Movie1, TVShow-1 (01x02), Movie2, TVShow-2 (01x02), TVShow-2 (01x01), Movie4]`
+     [TVShow-1 (01x03), TVShow-1 (01x01), Movie5, TVShow-2 (01x04), TVShow-2 (01x03), Movie3, TVShow-1 (01x02), Movie1, TVShow-2 (01x02), TVShow-2 (01x01), Movie2, Movie4]`
 
     `# Out even=2 by episode true
-     [TVShow-1 (01x01), TVShow-1 (01x02), Movie1, TVShow-2 (01x01), TVShow-2 (01x02), Movie2, TVShow-1 (01x03), Movie3, TVShow-2 (01x03), TVShow-2 (01x04), Movie4]`
+     [TVShow-1 (01x01), TVShow-1 (01x02), Movie1, TVShow-2 (01x01), TVShow-2 (01x02), Movie2, TVShow-1 (01x03), Movie3, TVShow-2 (01x03), TVShow-2 (01x04), Movie4, Movie5]`
 
 
 # Fillers
