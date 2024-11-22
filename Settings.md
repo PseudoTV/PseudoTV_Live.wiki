@@ -18,7 +18,7 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
 
     `# Out sets=1 [1, 'a', 'A', 2, 'b', 'B', 3, 'c', 'C', 4, 'd', 'D', 5, 'E'] `
 
-    `# Out sets=4 [1, 2, 3, 4, 'a', 'b', 'c', 'd', 'A', 'B', 'C', 'D', 5, 'E'] `
+    `# Out sets=2 [1, 2, 'a', 'b', 'A', 'B', 3, 4, 'c', 'd', 'C', 'D', 5, 'E'] `
 
 # Fillers
 
