@@ -10,7 +10,7 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
 
 ## Parser
 
-* Interleave set value - Applies to all channels built using multiple paths. Each path is parsed individually. Interleave content from each path before finalizing the channel. Below is a demonstration of the process.
+* Interleave set value - Interleave content from each path before finalizing the channel. Applies to multiple paths configurations where each path is parsed individually. Below is a demonstration of the process.
 
     `# In [[1,2,3,4,5],['a','b','c','d'],['A','B','C','D','E']]`
 
