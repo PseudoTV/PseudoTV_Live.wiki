@@ -3,4 +3,4 @@
 [[https://www.iconpacks.net/icons/2/free-reddit-logo-icon-2436-thumb.png | height = 100px ]]
 [[Kodi Forums]](https://forum.kodi.tv/forumdisplay.php?fid=231)
 [[Github Discussions]](https://github.com/PseudoTV/PseudoTV_Live/discussions)
-[![Reddit Sub]](https://www.reddit.com/r/PseudoTV)
+[[Reddit Sub]](https://www.reddit.com/r/PseudoTV)
