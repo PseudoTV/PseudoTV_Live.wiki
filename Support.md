@@ -21,11 +21,3 @@
 ![](https://i.imgur.com/msD1fsk.png)
 
 1. Follow the instructions after clicking "Issues" in the header above.
-
-# Support Commuinity
-
-[![Kodi Forums]](https://forum.kodi.tv/forumdisplay.php?fid=231)
-
-[![Github Discussions]](https://github.com/PseudoTV/PseudoTV_Live/discussions)
-
-[![Reddit Sub]](https://www.reddit.com/r/PseudoTV)
