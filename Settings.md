@@ -10,15 +10,31 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
 
 ## Parser
 
-* **Interleave set value** - Interleave content from each path before finalizing the channel. Applies to multiple paths configurations where each path is parsed individually. Below is a demonstration of the process. FYI not to be confused with Even show distribution. 
+* **"Interleave set value"** - Interleave content from each path before finalizing the channel. Applies to multiple path configurations where each path is parsed individually. See example below, FYI not to be confused with Even Show Distribution. 
 
-    `# In [[1,2,3,4,5],['a','b','c','d'],['A','B','C','D','E']]`
+    `# In 
+     [[1,2,3,4,5],['a','b','c','d'],['A','B','C','D','E']]`
 
-    `# Out sets=0 [1, 2, 3, 4, 5, 'a', 'b', 'c', 'd', 'A', 'B', 'C', 'D', 'E'] `
+    `# Out sets=0 
+     [1, 2, 3, 4, 5, 'a', 'b', 'c', 'd', 'A', 'B', 'C', 'D', 'E'] `
 
-    `# Out sets=1 [1, 'a', 'A', 2, 'b', 'B', 3, 'c', 'C', 4, 'd', 'D', 5, 'E'] `
+    `# Out sets=1 
+     [1, 'a', 'A', 2, 'b', 'B', 3, 'c', 'C', 4, 'd', 'D', 5, 'E'] `
 
-    `# Out sets=2 [1, 2, 'a', 'b', 'A', 'B', 3, 4, 'c', 'd', 'C', 'D', 5, 'E'] `
+    `# Out sets=2 
+     [1, 2, 'a', 'b', 'A', 'B', 3, 4, 'c', 'd', 'C', 'D', 5, 'E'] `
+
+* **"Even Show Distribution"** - After finalizing channel content ie. "Interleaving". Group available content by TV Show Title with the option of putting available content in episode order. Non TV content will be append at the end of each block. See example below.
+
+    `# In 
+     [TVShow-1 (01x04), TVShow-1 (01x02), TVShow-1 (01x03), Movie3, Movie2, TVShow-1 (01x01), TVShow-2 (01x04), Movie1, TVShow-2 (01x02), TVShow-2 (01x03), TVShow-2 (01x01), Movie4]`
+
+    `# Out even=2 by episode false 
+     [TVShow-1 (01x03), TVShow-1 (01x01), Movie3, TVShow-2 (01x04), TVShow-2 (01x03), Movie1, TVShow-1 (01x02), Movie2, TVShow-2 (01x02), TVShow-2 (01x01), Movie4]`
+
+    `# Out even=2 by episode true
+     [TVShow-1 (01x01), TVShow-1 (01x02), Movie1, TVShow-2 (01x01), TVShow-2 (01x02), Movie2, TVShow-1 (01x03), Movie3, TVShow-2 (01x03), TVShow-2 (01x04), Movie4]`
+
 
 # Fillers
 
