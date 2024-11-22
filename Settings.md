@@ -22,9 +22,10 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
                
 
 
-* **"Playback Seek Tolerance (Seconds)"**
+* **"Playback Seek Tolerance (Seconds)"** - Adjust (in seconds) to ignore differentials between load times and live offset
 
-* **""Adjust Seek Threshold (Percentage)"**
+
+* **""Adjust Seek Threshold (Percentage)"** - Adjust (by percentage) to ignore loading content near the end of its runtime.
 
 ## Parser
 
@@ -48,7 +49,7 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
 
           †Direct file parsing or adjacent -mediainfo.xml file.
 
-* **"Save Accurate Duration to Kodi's Library"** - Replace Kodi's database duration values with those parsed and deemed accurate either by sourcing the meta directly from the media file or by Kodi's player using ffmpeg.
+* **"Save Accurate Duration to Kodi Library"** - Replace Kodi's database duration values with those parsed and deemed accurate either by sourcing the meta directly from the media file or by Kodi's player using ffmpeg.
 
 * **"Interleave set value"** - Interleave content from each path before finalizing the channel. Applies to multiple path configurations where each path is parsed individually. See example below, FYI not to be confused with Even Show Distribution. 
 
