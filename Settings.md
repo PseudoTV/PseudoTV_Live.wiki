@@ -8,6 +8,19 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
 
 # Globals
 
+## Player
+
+* **"Playback Method"**:
+
+    1. "PVR Callback" - Playback is initiated as a PVR channel. Kodi PVR UI and all its features are available.
+                        Pros: Kodi PVR UI, Channel Surfing...
+                        Cons: Locked into linear playback, unlessed media selected via EPG.
+
+    1. "Playlist" - Playback is queued as a standard Kodi playlist. Standard Kodi UI is provided. 
+                    Pros: Player Seeking, not locked into linear playback.
+                    Cons: Lose PVR UI and its features.
+
+
 ## Parser
 
 * **"Interleave set value"** - Interleave content from each path before finalizing the channel. Applies to multiple path configurations where each path is parsed individually. See example below, FYI not to be confused with Even Show Distribution. 
