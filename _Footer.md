@@ -1,0 +1,1 @@
+[[ https://cdn2.steamgriddb.com/logo/8cc86efa8516f4638e05d49b07244ed5.png | height = 100px ]]
