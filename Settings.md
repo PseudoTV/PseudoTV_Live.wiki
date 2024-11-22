@@ -19,6 +19,8 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
     1. "Playlist" - Playback is queued as a standard Kodi playlist. Standard Kodi UI is provided. 
                     Pros: Player Seeking, not locked into linear playback.
                     Cons: Lose PVR UI and its features.
+               
+
 
 * **"Playback Seek Tolerance (Seconds)"**
 
@@ -36,6 +38,13 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
 
      1. "Prefer File Metadata" - Parse runtimes directly from individual files, slower however accurate.
                                
+                               * NFO: Adjacent NFO Parsing as a fallback to all supported formats.
+
+                               * Youtube: `plugin.video.youtube, plugin.video.tubed, plugin.video.invidious`
+
+                               * Formats: `avi, mp4, m4v, 3gp, 3gp2, f4v, mov, mkv, flv, ts, m2ts, strm`
+
+                               * Modules (not provided): `FFProbe, MoviePY, Hachoir, OpenCV, MediaInfo†` †Direct file parsing or adjacent `-mediainfo.xml` file.
 
 * **"Save Accurate Duration to Kodi's Library"** - Replace Kodi's database duration values with those parsed and deemed accurate either by sourcing the meta directly from the media file or by Kodi's player using ffmpeg.
 
