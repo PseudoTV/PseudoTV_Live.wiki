@@ -35,10 +35,15 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
      1. "Prefer Kodi Metadata" - Use less accurate generalized runtimes parsed from meta providers.
 
      1. "Prefer File Metadata" - Parse runtimes directly from individual files, slower however accurate.
+
                                  * NFO: Adjacent NFO Parsing as a fallback to all supported formats.
+
                                  * Youtube: `plugin.video.youtube, plugin.video.tubed, plugin.video.invidious`
+
                                  * Formats: `avi, mp4, m4v, 3gp, 3gp2, f4v, mov, mkv, flv, ts, m2ts, strm`
+
                                  * Modules (not provided): `FFProbe, MoviePY, Hachoir, OpenCV, MediaInfo`
+
                                    *MediaInfo - Direct file parsing or adjacent `-mediainfo.xml` file.
            
                                  
