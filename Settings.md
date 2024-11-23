@@ -57,7 +57,7 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
     `#     [[  PATH1  ],[     PATH2     ],[       PATH2       ]]`
 
     `# In 
-     [[1,2,3,4,5],['a','b','c','d'],['A','B','C','D','E']]`
+             [[1,2,3,4,5],['a','b','c','d'],['A','B','C','D','E']]`
 
     `# Out sets=0 
      [1, 2, 3, 4, 5, 'a', 'b', 'c', 'd', 'A', 'B', 'C', 'D', 'E'] `
