@@ -34,6 +34,9 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
 * **"Pagination Size"** - How many entries are requested per path, based on a channel configuration. The lower the size the faster a channel will build.
 
 * **"Parse for Accurate Duration Meta"**
+     Accurate runtimes are important for building an accurate EPG. Most users can leave default option without issues. However, if you 
+     notice syncing issues between start-end times on your programing guide it maybe necessary to parse for accurate meta. This can be enabled 
+     globally for all channels, or on a per channel bases through Adv. channel rules.
 
      1. "Prefer Kodi Metadata" - Use less accurate generalized runtimes parsed from meta providers.
 
