@@ -56,7 +56,6 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
      
     `# In 
      [[  PATH1  ],[     PATH2     ],[       PATH2       ]]
-
      [[1,2,3,4,5],['a','b','c','d'],['A','B','C','D','E']]`
      
 
