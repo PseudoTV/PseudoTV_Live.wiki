@@ -29,9 +29,9 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
 
 ## Parser
 
-* **"Sort Method"**
+* **"Sort Method"** - Default Sort Method for all channels, overridden per channel by SmartPlaylist, DynamicPlaylist and Adv. Channel rules.
 
-* **"Pagination Size"**
+* **"Pagination Size"** - How many entries are requested per path, based on a channel configuration. The lower the size the faster a channel will build.
 
 * **"Parse for Accurate Duration Meta"**
 
@@ -51,7 +51,7 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
 
 * **"Save Accurate Duration to Kodi Library"** - Replace Kodi's database duration values with those parsed and deemed accurate either by sourcing the meta directly from the media file or by Kodi's player using ffmpeg.
 
-* **"Interleave set value"** - Interleave content from each path before finalizing the channel. Applies to multiple path configurations where each path is parsed individually. See example below, FYI not to be confused with Even Show Distribution. 
+* **"Interleave set value"** - Interleave content from each path before finalizing the channel. Applies to multiple path configurations where each path is parsed individually. See examples below, FYI not to be confused with Even Show Distribution. 
 
     `# In 
      [[1,2,3,4,5],['a','b','c','d'],['A','B','C','D','E']]`
@@ -65,16 +65,16 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
     `# Out sets=2 
      [1, 2, 'a', 'b', 'A', 'B', 3, 4, 'c', 'd', 'C', 'D', 5, 'E'] `
 
-* **"Even Show Distribution"** - After finalizing channel content ie. "Interleaving". Group available content by TV Show Title with the option of putting available content in episode order and movies by year. Non TV content will be append at the end of each block. See example below. Any remaining content will be append to the end of the block.
+* **"Even Show Distribution"** - After finalizing channel content ie. "Interleaving". Group available content by TV Show Title with the option of putting available content in episode order and movies by year. Non TV content will be append at the end of each block. *See example below.
 
     `# In 
-     [TVShow-1 (01x04), Movie5, TVShow-1 (01x02), TVShow-1 (01x03), Movie3, Movie2, TVShow-1 (01x01), TVShow-2 (01x04), Movie1, TVShow-2 (01x02), TVShow-2 (01x03), TVShow-2 (01x01), Movie4]`
+     [TVShow-1 (01x04), Movie (1985), TVShow-1 (01x02), TVShow-1 (01x03), Movie (1983), Movie (1982), TVShow-1 (01x01), TVShow-2 (01x04), Movie (1981), TVShow-2 (01x02), TVShow-2 (01x03), TVShow-2 (01x01), Movie (1984)]`
 
-    `# Out even=2 by episode false 
-     [TVShow-1 (01x03), TVShow-1 (01x01), Movie5, TVShow-2 (01x04), TVShow-2 (01x03), Movie3, TVShow-1 (01x02), Movie1, TVShow-2 (01x02), TVShow-2 (01x01), Movie2, Movie4]`
+    `# Out set=2 "Force Episode Ordering" = false 
+     [TVShow-1 (01x04), TVShow-1 (01x02), Movie (1985), TVShow-2 (01x04), TVShow-2 (01x02), Movie (1983), TVShow-1 (01x01), Movie (1982), TVShow-2 (01x03), TVShow-2 (01x01), Movie (1981), Movie (1984)]`
 
-    `# Out even=2 by episode true
-     [TVShow-1 (01x01), TVShow-1 (01x02), Movie1, TVShow-2 (01x01), TVShow-2 (01x02), Movie2, TVShow-1 (01x03), Movie3, TVShow-2 (01x03), TVShow-2 (01x04), Movie4, Movie5]`
+    `# Out set=2 "Force Episode Ordering" = true
+     [TVShow-1 (01x01), TVShow-1 (01x02), Movie (1981), TVShow-2 (01x01), TVShow-2 (01x02), Movie (1982), TVShow-1 (01x03), Movie (1983), TVShow-2 (01x03), TVShow-2 (01x04), Movie (1984), Movie (1985)]`
 
 
 # Fillers
