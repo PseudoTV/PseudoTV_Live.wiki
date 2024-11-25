@@ -1,4 +1,3 @@
-All Global Settings apply to all channels as their default, Use Advanced Channel Rules to apply rules to individual channels.
 
 # General
 
@@ -7,6 +6,8 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
 # Options
 
 # Globals
+
+All Global Settings apply to all channels as their default, Use Advanced Channel Rules to apply rules to individual channels.
 
 ## Player
 
