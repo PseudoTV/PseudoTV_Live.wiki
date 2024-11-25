@@ -10,5 +10,5 @@
 # Playlists
 
 * [SmartPlaylists](https://kodi.wiki/view/Smart_playlists)
-* [Dynamic SmartPlaylists](https://forum.kodi.tv/showthread.php?tid=341640d)
+* [Dynamic SmartPlaylists](https://forum.kodi.tv/showthread.php?tid=341640)
 * [Nodes](https://kodi.wiki/view/Video_nodes)
