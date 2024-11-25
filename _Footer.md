@@ -5,4 +5,4 @@
 [[Github Discussions]](https://github.com/PseudoTV/PseudoTV_Live/discussions)
 [[Subreddit]](https://www.reddit.com/r/PseudoTV)
 
-[![Kodi Forums]([https://cdn2.steamgriddb.com/logo/8cc86efa8516f4638e05d49b07244ed5.png | height = 100px ])](https://forum.kodi.tv/forumdisplay.php?fid=231)
+[![Kodi Forums]([[https://cdn2.steamgriddb.com/logo/8cc86efa8516f4638e05d49b07244ed5.png | height = 100px ]])](https://forum.kodi.tv/forumdisplay.php?fid=231)
