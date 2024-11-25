@@ -7,7 +7,7 @@
 * [Apple's Bonjour service (Windows)](https://support.apple.com/en-us/106380)
 
 
-# Intelligent Playlists
+# Playlists
 
 * [SmartPlaylists](https://kodi.wiki/view/Smart_playlists)
 * [Dynamic SmartPlaylists](https://forum.kodi.tv/showthread.php?tid=341640d)
