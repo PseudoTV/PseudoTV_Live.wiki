@@ -26,7 +26,7 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
 * **"Playback Seek Tolerance (Seconds)"** - Adjust (in seconds) to ignore differentials between load times and live offset
 
 
-* **""Adjust Seek Threshold (Percentage)"** - Adjust (by percentage) to ignore loading content near the end of its runtime.
+* **"Adjust Seek Threshold (Percentage)"** - Adjust (by percentage) to ignore loading content near the end of its runtime.
 
 ## Parser
 
