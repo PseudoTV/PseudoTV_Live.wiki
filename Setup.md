@@ -15,6 +15,7 @@ Methods (Channel Manager):
 
 * Channel  - `plugin://plugin.video.youtube/play/?channel_id=UCcKfSNBlSTsfT-WgPmCVyXQ&action=list`
 * Playlist - `plugin://plugin.video.youtube/play/?playlist_id=PL4mjwxcyyfPhjYqacwB0aUnu-In_NWMyP&action=list`
+
 Random shuffle the above by adding '&order=random' to the end of the path. ex. `plugin://plugin.video.youtube/play/?playlist_id=PL4mjwxcyyfPhjYqacwB0aUnu-In_NWMyP&action=list&order=random`
 
 1. Place one or more video url below into a standard playlist `.cue,.m3u,.m3u8,.strm,.pls,.wpl`, then select "Add Path", "Basic Playlist" and select the playlist.
