@@ -5,7 +5,7 @@
 ## Custom
 
 ### Youtube
-Support Plugins: `plugin.video.youtube, plugin.video.tubed, plugin.video.invidious`
+Supported Plugins: `plugin.video.youtube, plugin.video.tubed, plugin.video.invidious`
 
 Methods (Channel Manager):
 
@@ -17,7 +17,7 @@ Methods (Channel Manager):
 * Playlist - `plugin://plugin.video.youtube/play/?playlist_id=PL4mjwxcyyfPhjYqacwB0aUnu-In_NWMyP&action=list`
 * Random   - '&order=random'
 
-1. "Add Path", "Basic Playlist", Select a standard playlist `.cue,.m3u,.m3u8,.strm,.pls,.wpl` with video entries.
+1. Place one or more video url below into a standard playlist `.cue,.m3u,.m3u8,.strm,.pls,.wpl`, then select "Add Path", "Basic Playlist" and select the playlist.
 
 * Video - `plugin://plugin.video.youtube/play/?video_id=qDBGsUhyZc8`
 
