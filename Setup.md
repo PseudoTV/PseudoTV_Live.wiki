@@ -13,8 +13,8 @@ Methods (Channel Manager):
 
 1. Place one or more of the paths below into a strm file, then select "Add Path", "Import from Strm", then select one of the paths.
 
-  * Channel  - `plugin://plugin.video.youtube/play/?channel_id=UCcKfSNBlSTsfT-WgPmCVyXQ&action=list`
-  * Playlist - `plugin://plugin.video.youtube/play/?playlist_id=PL4mjwxcyyfPhjYqacwB0aUnu-In_NWMyP&action=list`
+   * Channel  - `plugin://plugin.video.youtube/play/?channel_id=UCcKfSNBlSTsfT-WgPmCVyXQ&action=list`
+   * Playlist - `plugin://plugin.video.youtube/play/?playlist_id=PL4mjwxcyyfPhjYqacwB0aUnu-In_NWMyP&action=list`
 
 Random shuffle the above by adding '&order=random' to the end of the path. ex. `plugin://plugin.video.youtube/play/?playlist_id=PL4mjwxcyyfPhjYqacwB0aUnu-In_NWMyP&action=list&order=random`
 
