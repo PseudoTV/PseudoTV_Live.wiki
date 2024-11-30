@@ -20,6 +20,6 @@ Random shuffle the above by adding '&order=random' to the end of the path. ex. `
 
 1. Place one or more video url below into a standard playlist `.cue,.m3u,.m3u8,.strm,.pls,.wpl`, then select "Add Path", "Basic Playlist" and select the playlist.
 
-* Video - `plugin://plugin.video.youtube/play/?video_id=qDBGsUhyZc8`
+   * Video - `plugin://plugin.video.youtube/play/?video_id=qDBGsUhyZc8`
 
 ### Sources
