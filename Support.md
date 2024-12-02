@@ -32,8 +32,3 @@
 
 ## Instance Insight (Snapshot)
 View a snapshot of your system with limited however usable debugging information. Accessible only while Kodi and PseudoTV Live is running via web browser. IP and Port from Kodi system and PseudoTV Live settings, ex. `http://192.168.0.123:50001/remote.html`
-
-
-
-## Instance Insight (Snapshot)
-View a snapshot of your system with limited however usable debugging information. Accessible only while Kodi and PseudoTV Live is running via web browser. IP and Port from Kodi system and PseudoTV Live settings, ex. `http://192.168.0.123:50001/remote.html`
