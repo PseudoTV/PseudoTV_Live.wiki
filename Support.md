@@ -22,5 +22,14 @@
 
 1. Follow the instructions after clicking "Issues" in the header above.
 
+## Project Discussion
+
+* [Kodi Forums](https://forum.kodi.tv/forumdisplay.php?fid=231)
+
+* [PseudoTV Subreddit](https://www.reddit.com/search?q=pseudotv&sort=new)
+
+* [Github Discussion](https://github.com/PseudoTV/PseudoTV_Live/discussions)
+
+
 ## Instance Insight (Snapshot)
 View a snapshot of your system with limited however usable debugging information. Accessible only while Kodi and PseudoTV Live is running via web browser. IP and Port from Kodi system and PseudoTV Live settings, ex. `http://192.168.0.123:50001/remote.html`
