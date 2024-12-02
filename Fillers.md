@@ -10,6 +10,6 @@ Ratings are Limited to Movie content. Currently only MPAA format is supported.
 Bumper support for TV content only, Movie content uses audio codec.
 
 # Post-Roll
-# Adverts
+## Adverts
 
-# Trailers
+## Trailers
