@@ -10,4 +10,4 @@
      [![https://i.imgur.com/MY7CO2p.mp4](https://i.imgur.com/cIczNeO.gif)](https://i.imgur.com/MY7CO2p.mp4)
 
 1. "...guide only shows file name, no video meta."
-   - Answer: Assure all relevant paths in Kodi source list are [scraped using a meta provider](https://kodi.wiki/view/Adding_video_sources). When configuring your channel double check the path included in the channel has a meta provider assigned to it.
+   - Answer: Assure all relevant paths in Kodi source list are scraped using a meta provider. When configuring your channel double check the path included in the channel has a [meta provider assigned to it.](https://kodi.wiki/view/Adding_video_sources)
