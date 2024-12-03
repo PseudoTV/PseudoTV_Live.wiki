@@ -8,3 +8,6 @@
    - Answer: Here are two solutions. One, when creating a channel add two seperate paths; One for TV content the other for Movies, then add a interleaving rule. Two, I've modified smartPlaylist parsing to treat "mixed" content as a TV/Movie Hybrid. In-Order to use the "Mixed" type within PseudoTV specific steps have to be taken when creating the smartPlaylist. Open Smartplaylist editor, Select "Mixed" Type. Enter playlist name and when prompted save the file. While in the "Mixed" smartplaylist navigate to playlist type select "TV", Enter a rule to select a "Path", "Virtualfolder" or "Playlist" with an inclusive operator of "is" or "contains". Navigate again to playlist type select "Movie" and repeat the steps above. Before leaving the editor it is required you switch playlist type back to "Mixed" and save. Below is a demonstration.
 
      [![https://i.imgur.com/MY7CO2p.mp4](https://i.imgur.com/cIczNeO.gif)](https://i.imgur.com/MY7CO2p.mp4)
+
+1. "...guide only shows file name, no video meta."
+   - Answer: Assure all relevant paths in Kodi source list are [scraped using a meta provider](https://kodi.wiki/view/Adding_video_sources). When configuring your channel double check the path included in the channel has a meta provider assigned to it.
