@@ -8,6 +8,6 @@
 [ ]()
 [[[https://cdn.iconscout.com/icon/free/png-256/free-discord-logo-icon-download-in-svg-png-gif-file-formats--social-media-pack-logos-icons-3073764.png | height = 100px ]]](https://discord.com/channels/726310663605190662/726310664032878602)
 [ ]()
-[[[https://www.goiania.go.leg.br/imagens/Bluesky.png | height = 100px ]]](https://bsky.app/profile/pseudotv.com)
+[[[https://github.com/PseudoTV/PseudoTV_Live/blob/master/wiki/images/bluesky.png | height = 100px ]]](https://bsky.app/profile/pseudotv.com)
 [ ]()
 [[[https://cdn2.steamgriddb.com/logo/8cc86efa8516f4638e05d49b07244ed5.png | height = 100px ]]](https://forum.kodi.tv/forumdisplay.php?fid=231)
