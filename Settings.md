@@ -5,9 +5,7 @@
 
 # Options
 
-* **"Centralized file location"** - The root folder for PseudoTV Live: `logos, fillers, channel configurations, m3u and xmltv files`. Default path: `special://profile/addon_data/plugin.video.pseudotv.live/cache` 
-
-It is recommend you change this path if you are concerned with [write amplification](https://en.wikipedia.org/wiki/Write_amplification).
+* **"Centralized file location"** - The root folder for PseudoTV Live: `logos, fillers, channel configurations, m3u and xmltv files`. Default path: `special://profile/addon_data/plugin.video.pseudotv.live/cache`. It is recommend you change this path if you are concerned with [write amplification](https://en.wikipedia.org/wiki/Write_amplification).
 
 # Globals
 
