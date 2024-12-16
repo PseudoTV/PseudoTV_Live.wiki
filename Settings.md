@@ -5,6 +5,9 @@
 
 # Options
 
+* **"Centralized file location"** - The root folder PseudoTV Live will store: logos, fillers, channel configurations, m3u and xmltv files.
+The default path is `special://profile/addon_data/plugin.video.pseudotv.live/cache` however, it is recommend you change this path if you are concerned with Write Amplification.
+
 # Globals
 
 All Global Settings apply to all channels as their default, Use Advanced Channel Rules to apply rules to individual channels.
@@ -78,6 +81,13 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
 # Fillers
 
 # Multi-Room
+
+* Bonjour service
+
+* Manual configuration. 
+
+[[*See "Centralized file location"|Settings#Options ]]
+
 
 # Miscellaneous
 
