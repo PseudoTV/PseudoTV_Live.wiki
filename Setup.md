@@ -25,3 +25,11 @@ Methods (Channel Manager):
    * Video - `plugin://plugin.video.youtube/play/?video_id=qDBGsUhyZc8`
 
 ### Sources
+
+# Multi-Room
+
+There are two methods for setting up multi-room, manual configuration and Bonjour (Hassle-Free) configuration.
+
+* Bonjour service
+
+* Manual configuration. 
