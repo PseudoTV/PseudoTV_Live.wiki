@@ -3,10 +3,9 @@
 ## Advanced Channel Rules
 
 Advanced Channel rules are channel specific and override global rules which are the default behavior for all channels.
+
 `Smart-Playlist Rules`
-
  `└─Advanced Channel Rules`
-
     `└─Global Channel Rules`
 
 # Autotuning
