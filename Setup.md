@@ -1,10 +1,18 @@
-# Channels
+# Channel Manager
 
-## Autotune
+## Advanced Channel Rules
 
-## Custom
+Advanced Channel rules are channel specific and override global rules which are the default behavior for all channels. Hierarchy graph below. `Smart-Playlist Rules
+ └─Advanced Channel Rules
+    └─Global Channel Rules`
 
-### Youtube
+
+
+# Autotuning
+
+# Custom Content
+
+# Youtube
 Supported Plugins: `plugin.video.youtube, plugin.video.tubed, plugin.video.invidious`
 
 Methods (Channel Manager):
