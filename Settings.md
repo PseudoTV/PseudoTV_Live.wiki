@@ -81,9 +81,13 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
 
 # Multi-Room
 
+* **"Server Status"** - PseudoTV's file server status. ie. This instance of PseudoTV Live is hosting files for other instances to use.
 
-[[*See "Centralized file location"|Settings#Options ]]
+* **"TCP Port"** - It is recommend you leave this port unchanged. However, if a conflict arises change as needed.
 
+* **"ZeroConf Status"** - Kodi's ZeroConf status. ie. This instance of Kodi is announcing itself over your local network allowing other instances of Kodi to recognize it. Required for automatic multi-room. If offline, click to enable.
+
+* **"Select Servers"** - Select found instances of PseudoTV for local multi-room configuration.
 
 # Miscellaneous
 
