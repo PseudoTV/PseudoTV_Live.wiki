@@ -4,7 +4,9 @@
 
 Advanced Channel rules are channel specific and override global rules which are the default behavior for all channels.
 
-![Rule Hierarchy](https://github.com/PseudoTV/PseudoTV_Live/blob/master/wiki/images/rule_hierarchy.png)
+Smart-Playlist Rules
+└─Advanced Channel Rules
+  └─Global Channel Rules
 
 
 
