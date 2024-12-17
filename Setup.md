@@ -35,6 +35,6 @@ Methods (Channel Manager):
   1. Multi-Lineups - Manually configure each instance of Kodi's PVR backend (IPTV Simple) with the [["Server Status"|Settings#Multi-Room]] 
      information of the instance you want to share.
 
-  1. Single-Lineups - Designate a "Server" instance of PseudoTV Live that will contain your channel configurations and be responsible for 
+  1. Single-Lineup - Designate a "Server" instance of PseudoTV Live that will contain your channel configurations and be responsible for 
      building lineups. Configure with a [["Centralized file location"|Settings#Options ]] then in each "Client" instance configure Kodi's PVR 
      backend (IPTV Simple) with the files found in your centralized file location.
