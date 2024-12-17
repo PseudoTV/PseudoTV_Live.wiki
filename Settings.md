@@ -81,9 +81,6 @@ All Global Settings apply to all channels as their default, Use Advanced Channel
 
 # Multi-Room
 
-* Bonjour service
-
-* Manual configuration. 
 
 [[*See "Centralized file location"|Settings#Options ]]
 
