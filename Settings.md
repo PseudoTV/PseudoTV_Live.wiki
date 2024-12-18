@@ -9,7 +9,7 @@
 
 # Globals
 
-Global Settings are the default base rules for all channels. Use Advanced Channel Rules to apply rules to individual channels. Advanced rules supercede Global rules.
+Global Settings are the default base rules for all channels. Use Advanced Channel Rules to apply rules to individual channels. Advanced rules supersede Global rules.
 
 ## Player
 
