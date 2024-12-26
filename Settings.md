@@ -34,7 +34,7 @@ Global Settings are the default base rules for all channels. Use Advanced Channe
 
 * **"Sort Method"** - Default Sort Method for all channels, overridden per channel by SmartPlaylist, DynamicPlaylist and Adv. Channel rules.
 
-* **"Pagination Size"** - How many entries are requested per path are parsed per building cycle, based on a the channel configuration. The lower the size the faster a channel will build.
+* **"Pagination Size"** - How many entries are requested per path, per channel during each channel building cycle. The lower the size the faster a channel will build, the larger the size the quicker the channel will fill it's guide-data quota.
 
 * **"Parse for Accurate Duration Meta"** - Accurate runtimes are important for building an accurate EPG. Most users can leave default option without issues. However, if you notice syncing issues between start-end times on your programing guide it maybe necessary to parse for accurate meta. This can be enabled globally for all channels, or on a per channel bases through Adv. channel rules.
 
