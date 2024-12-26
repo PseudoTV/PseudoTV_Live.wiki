@@ -15,4 +15,4 @@
 1. "...channels disappear after awhile."
    - Answer: If you sporadically use Kodi, PseudoTV Live does not have enough time to fill all channel guides far enough into the future to keep up with your usage. PseudoTV Live runs channel building every hour and only fills channels that fall behind the following parameters:
      * Kodi's PVR & Live TV "Future days to display" - Pseudo uses this value to determine how far into the future to build guidedata.
-     * PseudoTV's [["Pagination Size"|Settings#Parser]] - Pseudo parses content in blocks ("limits") to each query. Consider increasing this value which will fill channel guidedata in haste.
+     * PseudoTV's [["Pagination Size"|Settings#Parser]] - Pseudo parses content in blocks ("limits") to each query. Consider increasing this value which will fill the channel guidedata quota at haste.
