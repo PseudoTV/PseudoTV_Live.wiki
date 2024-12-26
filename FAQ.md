@@ -11,3 +11,8 @@
 
 1. "...guide only shows file name, no video meta."
    - Answer: Assure all relevant paths in Kodi source list are scraped using a meta provider. When configuring your channel double check the path included in the channel has a [meta provider assigned to it.](https://kodi.wiki/view/Adding_video_sources)
+
+1. "...channels disappear after awhile."
+   - Answer: If you sporadically use Kodi, PseudoTV Live isn't given enough time to build channel guides far enough into the future. PseudoTV Live runs channel building every hour and only fills channels that fall behind the following matrix's:
+   * Kodi's PVR & Live TV "Future days to display" - Pseudo uses this value to determine how far into the future to build guidedata.
+   * PseudoTV's [["Pagination Size"|Settings#Parser]] - Pseudo parses content in blocks ("limits") to each query. Consider increasing this value which will fill the channel to the guidedata quota in haste.
