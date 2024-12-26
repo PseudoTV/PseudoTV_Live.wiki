@@ -19,11 +19,10 @@ Global Settings are the default base rules for all channels. Use Advanced Channe
                         Pros: Kodi PVR UI, Channel Surfing...
                         Cons: Locked into linear playback, unlessed media selected via EPG.
 
-    1. "Playlist" - Playback is queued as a standard Kodi playlist. Standard Kodi UI is provided. 
+    1. "Playlist" - Playback is queued† as a standard Kodi playlist. Standard Kodi UI is provided. 
                     Pros: Player Seeking, not locked into linear playback.
                     Cons: Lose PVR UI and its features.
-               
-
+                    †Playlist que size determined by [["Pagination Size"|Settings#Parser]]
 
 * **"Playback Seek Tolerance (Seconds)"** - Adjust (in seconds) to ignore differentials between load times and live offset
 
