@@ -34,6 +34,8 @@ Methods (Channel Manager):
 
 # Multi-Room
 
+PseudoTV Live must be installed on all instances of Kodi.
+
 * Bonjour (ZeroConf) - When enabled and while running PseudoTV, other instances of PseudoTV will be detected over your local network. Enable them via [["Select Servers"|Settings#Multi-Room]]. PseudoTV Live will configure Kodi's PVR backend (IPTV Simple) automatically. This method allows each instance its own channel lineup which are then share between all instances and is the recommended method for multi-room.
 
 * Manual User - Manually configure each instance of Kodi/PseudoTV for multi-room.
