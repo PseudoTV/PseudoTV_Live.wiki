@@ -20,3 +20,9 @@
 1. "Why are there duplicate channels in my guide?" 
 
    - Answer: Under limited circumstances in error Pseudo may create duplicate IPTV Simple configurations. You can verify this is the issue by opening IPTV Simples settings and verify if there are duplicate or unwanted configurations. 
+
+1. "Guide entries are blank."
+   - Answer: If this is a reoccurring issues it is recommended you enable "Enable Automatic PVR Refresh". Otherwise, you can clear Kodi's PVR & Live TV guidedata in Kodi's settings.
+![](https://i.imgur.com/YL3fue6.png)
+![](https://i.imgur.com/ve2zY0M.png)
+![](https://i.imgur.com/l0yQ5v4.png)
