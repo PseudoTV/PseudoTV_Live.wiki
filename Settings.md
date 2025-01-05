@@ -29,6 +29,15 @@ Global Settings are the default base rules for all channels. Use Advanced Channe
 
 * **"Adjust Seek Threshold (Percentage)"** - Adjust (by percentage) to ignore loading content near the end of its runtime.
 
+## Overlay
+
+* **"Overlay Resource"**
+* **"Show OnNext"**
+* **"Show OSD on Change"**
+* **"Restart Percentage"**
+* **
+
+
 ## Parser
 
 * **"Sort Method"** - Default Sort Method for all channels, overridden per channel by SmartPlaylist, DynamicPlaylist and Adv. Channel rules.
