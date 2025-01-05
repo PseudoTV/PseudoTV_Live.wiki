@@ -22,7 +22,9 @@
    - Answer: Under limited circumstances in error Pseudo may create duplicate IPTV Simple configurations. You can verify this is the issue by opening IPTV Simples settings and verify if there are duplicate or unwanted configurations. 
 
 1. "Guide entries are blank."
-   - Answer: If this is a reoccurring issues it is recommended you enable "Enable Automatic PVR Refresh". Otherwise, you can try clearing Kodi's PVR & Live TV database.
+   - Answer: Here are the most common reason:
+     * Channel configuration is invalid or does not contain valid media. There is no guidedata, or has yet to build. Verifiable by examining the xmltv file or [[by examining instance snapshot"|Support#instance-insight-snapshot]]
+     * PVR Refresh hasn't taken place or its database is corrupt. If this is a reoccurring issues it is recommended you enable "Enable Automatic PVR Refresh". Otherwise, you can try clearing Kodi's PVR & Live TV database.
 
      [[[https://i.imgur.com/jZabfHy.png | height = 200px ]]](https://i.imgur.com/jZabfHy.png)
      [[[https://i.imgur.com/YL3fue6.png | height = 200px ]]](https://i.imgur.com/YL3fue6.png)
