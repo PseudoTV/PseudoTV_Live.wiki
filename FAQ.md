@@ -23,10 +23,5 @@
 
 1. "Guide entries are blank."
    - Answer: Here are the most common reason:
-     * Channel configuration is invalid or does not contain valid media. There is no guidedata, or has yet to build. Verifiable by examining the xmltv file or [[by examining instance snapshot"|Support#instance-insight-snapshot]]
-     * PVR Refresh hasn't taken place or its database is corrupt. If this is a reoccurring issues it is recommended you enable "Enable Automatic PVR Refresh". Otherwise, you can try clearing Kodi's PVR & Live TV database.
-
-     [[[https://i.imgur.com/jZabfHy.png | height = 200px ]]](https://i.imgur.com/jZabfHy.png)
-     [[[https://i.imgur.com/YL3fue6.png | height = 200px ]]](https://i.imgur.com/YL3fue6.png)
-     [[[https://i.imgur.com/ve2zY0M.png | height = 200px ]]](https://i.imgur.com/ve2zY0M.png)
-     [[[https://i.imgur.com/l0yQ5v4.png | height = 200px ]]](https://i.imgur.com/l0yQ5v4.png)
+     * Channel configuration is invalid or does not contain valid media. There is no guidedata, or has yet to build. Verifiable by examining the xmltv file or [[by examining instance snapshot |Support#instance-insight-snapshot]]
+     * PVR Refresh hasn't taken place or its database is corrupt. If this is a reoccurring issues it is recommended you enable "Enable Automatic PVR Refresh". Otherwise, you can try [[clearing Kodi's PVR & Live TV database|Support#clear-kodi-pvr-database]].
