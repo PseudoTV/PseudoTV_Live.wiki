@@ -32,3 +32,9 @@
 
 ## Instance Insight (Snapshot)
 View a snapshot of your system with limited however usable debugging information. Accessible only while Kodi and PseudoTV Live are running via web browser. IP and Port from Kodi system and PseudoTV Live settings, ex. `http://192.168.0.123:50001/remote.html`
+
+## Clear Kodi PVR Database
+[[[https://i.imgur.com/jZabfHy.png | height = 200px ]]](https://i.imgur.com/jZabfHy.png)
+[[[https://i.imgur.com/YL3fue6.png | height = 200px ]]](https://i.imgur.com/YL3fue6.png)
+[[[https://i.imgur.com/ve2zY0M.png | height = 200px ]]](https://i.imgur.com/ve2zY0M.png)
+[[[https://i.imgur.com/l0yQ5v4.png | height = 200px ]]](https://i.imgur.com/l0yQ5v4.png)
