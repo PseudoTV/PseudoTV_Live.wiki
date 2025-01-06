@@ -7,6 +7,10 @@
 
 * **"Centralized file location"** - The root folder for PseudoTV Live: `logos, fillers, configurations, m3u and xmltv files`. Default path: `special://profile/addon_data/plugin.video.pseudotv.live/cache`. It is recommend you change this path to a HDD or pRAMdisk, if you are concerned with [write amplification](https://en.wikipedia.org/wiki/Write_amplification).
 
+* **"Run during playback"** - Run background tasks while Kodi is playing. Recommend left enabled in-order to keep PseudoTV Live updated.
+
+* **"JSONRPC Delay"** - Some Kodi device may crash during rapidly repeating json calls. This settings controls the delay between calls in milliseconds. A high value can greatly impact your pseudo experience and it is recommend only for advanced users. Setting also applies to throttling channel surfing calls in-order to reduce thread collision.
+
 # Globals
 
 Global Settings are the default base rules for all channels. Use Advanced Channel Rules to apply rules to individual channels. Advanced rules supersede Global rules.
