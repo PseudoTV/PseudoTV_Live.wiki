@@ -25,3 +25,10 @@
    - Answer: Here are the most common reason:
      * Channel configuration is invalid or does not contain valid media. There is no guidedata, or has yet to build. Verifiable by examining the xmltv file or [[by examining instance snapshot |Support#instance-insight-snapshot]]
      * PVR Refresh hasn't taken place or its database is corrupt. If this is a reoccurring issues it is recommended you enable "Enable Automatic PVR Refresh". [[Otherwise, you can try clearing Kodi's PVR & Live TV database|Support#clear-kodi-pvr-database]].
+
+1. "Channels are not adding all media in its path".
+   - Answer: Here are the most common reason:
+     * Exclusions, ie. Channel rules that exclude specific content. ex. (Include 3D) If you are using a Smartplaylist verify the Smartplaylist is configured correctly.
+     * Path does not contain media, media with duration metadata, and/or duration does not meet minimum requirement set by [["Playback Seek Tolerance (Seconds)" |Settings#player]]. Verify path content and try enabling [["Parse for Accurate Duration Meta" |Settings#parser]].
+     * Path hierarchy and/or "Pagination Size" is set to low. It is always recommend you configure channel paths as close to the media as possible in-order to reduce parsing times and assure content is added correctly. If you require a higher directory; then it is recommend you increase [["Pagination Size" |Settings#Parser]]. Pagination Limits are by root path, not per subdirectory. Once the quota is filled PseudoTV won't parse beyond it.
+     * Coding error, if you believe this is the case please [[report the issue |Support#reporting-issues]].
