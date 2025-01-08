@@ -3,6 +3,7 @@
 [ ]()
 [[[https://github.com/PseudoTV/PseudoTV_Live/blob/master/wiki/images/youtube.png | height = 100px ]]](https://www.youtube.com/@PseudoTVLive)
 [ ]()
+[ ]()
 [[[https://github.com/PseudoTV/PseudoTV_Live/blob/master/wiki/images/github.png | height = 100px ]]](https://github.com/PseudoTV/PseudoTV_Live/discussions)
 [ ]()
 [[[https://github.com/PseudoTV/PseudoTV_Live/blob/master/wiki/images/reddit.png | height = 100px ]]](https://www.reddit.com/r/PseudoTV)
