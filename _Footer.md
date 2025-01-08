@@ -10,4 +10,6 @@
 [ ]()
 [[[https://github.com/PseudoTV/PseudoTV_Live/blob/master/wiki/images/bluesky.png | height = 100px ]]](https://bsky.app/profile/pseudotv.com)
 [ ]()
+[[[https://github.com/PseudoTV/PseudoTV_Live/blob/master/wiki/images/instagram.png | height = 100px ]]]()
+[ ]()
 [[[https://github.com/PseudoTV/PseudoTV_Live/blob/master/wiki/images/kodi.png | height = 100px ]]](https://forum.kodi.tv/forumdisplay.php?fid=231)
