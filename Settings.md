@@ -28,10 +28,10 @@ Global Settings are the default base rules for all channels. Use Advanced Channe
                     Cons: Lose PVR UI and its features.
                     †Playlist que size determined by [["Pagination Size"|Settings#Parser]]
 
-* **"Playback Seek Tolerance (Seconds)"** - Adjust (in seconds) to ignore differentials between load times and live offset
+* **"Playback Seek Tolerance (Seconds)"** - Adjust (in seconds) to ignore differentials between load times and live offset. Setting also applies as the minimum allowable duration.
 
 
-* **"Adjust Seek Threshold (Percentage)"** - Adjust (by percentage) to ignore loading content near the end of its runtime.
+* **"Adjust Seek Threshold (Percentage)"** - Adjust (by percentage) to ignore loading content near the end of its runtime. Setting also applies as threshold for played media.
 
 ## Overlay
 
