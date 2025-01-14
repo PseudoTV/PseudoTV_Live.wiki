@@ -44,7 +44,7 @@ Global Settings are the default base rules for all channels. Use Advanced Channe
 
 ## Parser
 
-* **"Sort Method"** - Default Sort Method for all channels, overridden per channel by SmartPlaylist, DynamicPlaylist and Adv. Channel rules.
+* **"Sort Method"** - Default Sort Method for all channels, overridden per channel by SmartPlaylist and Advanced Channel rules.
 
 * **"Pagination Size"** - How many entries are requested per path, per channel during each channel building cycle. The lower the size the faster a channel will build, the larger the size the quicker the channel will fill it's guide-data quota.
 
