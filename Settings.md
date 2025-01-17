@@ -105,9 +105,9 @@ Global Settings are the default base rules for all channels. Use Advanced Channe
 
 ## Debugging
 
-* **"Debugging"* - [[See Support|Support#prerequisites]]
+* **"Debugging"** - [[See Support|Support#prerequisites]]
 
-* **"Queue Executor"* - Enable threaded executors when running queue functions. Users may experience performance improvements at the expense of memory and system stability. 
+* **"Queue Executor"** - Enable threaded executors when running queue functions. Users may experience performance improvements at the expense of memory and system stability. 
 
-* **"Disable Cache"* - Disable all persistent and volatile cache.
+* **"Disable Cache"** - Disable all persistent and volatile cache.
 
