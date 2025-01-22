@@ -24,7 +24,7 @@
 # Supported Formats
   
   * [Kodi Supported Formats](https://kodi.wiki/view/Features_and_supported_formats)
-  * [[See Supported Parsers|Settings#parser]]
+  * [[PseudoTV Supported Duration Parsers|Settings#parser]]
 
 # Features
   1. Predefined Channels based on Kodi's library content categorized by; TV Shows, TV Networks, TV Genre, Movie Genre, Movie Studios, Mixed Genre, Music Genre.
