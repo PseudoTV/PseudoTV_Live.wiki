@@ -9,7 +9,7 @@
    * [NAS, NFS or SMB shared media w/ Scraped media](https://kodi.wiki/view/Scrapers)
    * [Apple's Bonjour service (Windows)](https://support.apple.com/en-us/106380)
 
-# Installation - 
+# Installation
    - [Help with installation](https://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files#:~:text=Install%20from%20zip%20file%20allows,at%20the%20time%20of%20installation.)
    * Method 1: Install [Lunatixz Beta repository](https://github.com/Lunatixz/KODI_Addons/raw/master/zips/repository.lunatixz)
    * Method 2: Install [PseudoTV Live repository](https://github.com/PseudoTV/PseudoTV_Live/tree/master/zips/repository.pseudotv)
@@ -17,6 +17,31 @@
 
 # Playlists
 
-* [SmartPlaylists](https://kodi.wiki/view/Smart_playlists)
-* [Dynamic SmartPlaylists](https://forum.kodi.tv/showthread.php?tid=341640)
-* [Nodes](https://kodi.wiki/view/Video_nodes)
+  * [SmartPlaylists](https://kodi.wiki/view/Smart_playlists)
+  * [Dynamic SmartPlaylists](https://forum.kodi.tv/showthread.php?tid=341640)
+  * [Nodes](https://kodi.wiki/view/Video_nodes)
+
+# Features
+  1. Predefined Channels based on Kodi's library content categorized by; TV Shows, TV Networks, TV Genre, Movie Genre, Movie Studios, Mixed Genre, Music Genre.
+  1. Automatic Channel logos, sourced from Kodi resource packs.
+  1. Optional video overlay to display channel bug and other pending features.
+  1. IPTV-Simple VOD support. Watch any EPG event (Past/Present/Future) directly via "Play Programme" context item.
+  1. "Play from here" context menu option queue's channel as a playlist from any starting position.
+  1. "More Info" context menu option, displays detailed content information.
+  1. Custom Channel grouping & Genre colors.
+  1. Third-Party M3U/XMLTV Importing
+  1. Efficient meta parsing & pagination. 
+  1. Media meta parsing for "accurate" duration data.
+  1. Option to save "accurate" (Parsed) duration meta to Kodi's database.
+  1. "on the fly" channel creation, with automated background building.
+  1. Ease of use; UI provided by Kodi's PVR interface.
+  1. Music Genre PVR "Radio" Channels
+  1. Multi-Room channel configurations w/Automatic client detection.
+  1. "Auto Tuning" Automatic "Pre-Defined" channel creation when no channels are configured.
+  1. Your choice of "Playback Methods". See post [#3](https://forum.kodi.tv/showthread.php?tid=355549&pid=2962876#pid2962876) for details.
+  1. Smart Seeking. See post #3 for details.
+  1. "User-Defined" Channel Manager, create custom channels from any source available to Kodi. ie. Plugins, UPNP, Nodes, Smart playlists.
+  1. Seasonal Holiday Channel, See Changelog for details.
+  1. "Recommended Channels" & "Recommended Services" Plugins preconfigured for easy import into PseudoTV Live.
+  1. Advanced Channel rules.
+  1. Fillers (Bumpers,Trailers,Adverts,Ratings).
