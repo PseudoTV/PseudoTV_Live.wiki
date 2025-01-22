@@ -9,7 +9,8 @@
    * [NAS, NFS or SMB shared media w/ Scraped media](https://kodi.wiki/view/Scrapers)
    * [Apple's Bonjour service (Windows)](https://support.apple.com/en-us/106380)
 
-# Installation - [Help with installation](https://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files#:~:text=Install%20from%20zip%20file%20allows,at%20the%20time%20of%20installation.)
+# Installation - 
+   - [Help with installation](https://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files#:~:text=Install%20from%20zip%20file%20allows,at%20the%20time%20of%20installation.)
 
    * Method 1: Install [Lunatixz Beta repository](https://github.com/Lunatixz/KODI_Addons/raw/master/zips/repository.lunatixz)
    * Method 2: Install [PseudoTV Live repository](https://github.com/PseudoTV/PseudoTV_Live/tree/master/zips/repository.pseudotv)
