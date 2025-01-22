@@ -1,7 +1,6 @@
 # Prerequisites
 
-* [Kodi v.20+]
-(https://kodi.tv/download/)
+* [Kodi v.20+](https://kodi.tv/download/)
 
 # Recommend
    * [Centralized Kodi database](https://kodi.wiki/view/MySQL)
