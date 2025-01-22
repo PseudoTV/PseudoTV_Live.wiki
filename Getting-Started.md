@@ -12,7 +12,7 @@
    - [Help with installation](https://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files#:~:text=Install%20from%20zip%20file%20allows,at%20the%20time%20of%20installation.)
    * Method 1: Install [Lunatixz Beta repository](https://github.com/Lunatixz/KODI_Addons/raw/master/zips/repository.lunatixz)
    * Method 2: Install [PseudoTV Live repository](https://github.com/PseudoTV/PseudoTV_Live/tree/master/zips/repository.pseudotv)
-   * Method 3: Add the following link to "https://tinyurl.com/32tjnut4" Kodi's File Manager.
+   * Method 3: Add the following link to ["https://tinyurl.com/32tjnut4"](https://tinyurl.com/32tjnut4) Kodi's File Manager.
 
 # Playlists
 
