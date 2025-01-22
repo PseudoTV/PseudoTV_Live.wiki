@@ -14,11 +14,12 @@
    * Method 2: Install [PseudoTV Live repository](https://github.com/PseudoTV/PseudoTV_Live/tree/master/zips/repository.pseudotv)
    * Method 3: Add the following link ["https://tinyurl.com/32tjnut4"](https://tinyurl.com/32tjnut4) to Kodi's File Manager.
 
-# Playlists
+# Supported Playlists
 
   * [SmartPlaylists](https://kodi.wiki/view/Smart_playlists)
   * [Dynamic SmartPlaylists](https://forum.kodi.tv/showthread.php?tid=341640)
   * [Nodes](https://kodi.wiki/view/Video_nodes)
+  * [Basic Playlists](https://kodi.wiki/view/Basic_playlists)
 
 # Features
   1. Predefined Channels based on Kodi's library content categorized by; TV Shows, TV Networks, TV Genre, Movie Genre, Movie Studios, Mixed Genre, Music Genre.
