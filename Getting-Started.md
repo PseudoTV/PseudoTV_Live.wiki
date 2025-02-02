@@ -34,7 +34,6 @@
   1. "Play from here" context menu option queue's channel as a playlist from any starting position.
   1. "More Info" context menu option, displays detailed content information.
   1. Custom Channel grouping & Genre colors.
-  1. Third-Party M3U/XMLTV Importing
   1. Efficient meta parsing & pagination. 
   1. Media meta parsing for "accurate" duration data.
   1. Option to save "accurate" (Parsed) duration meta to Kodi's database.
