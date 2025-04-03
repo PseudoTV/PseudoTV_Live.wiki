@@ -17,6 +17,10 @@
 # Supported Playlists
 
   * [SmartPlaylists](https://kodi.wiki/view/Smart_playlists)
+    1. Movie -
+    1. Episode -
+    1. TV Show -
+    1. Mixed - [FAQ #3](https://github.com/PseudoTV/PseudoTV_Live/wiki/FAQ)
   * [Dynamic SmartPlaylists](https://forum.kodi.tv/showthread.php?tid=341640)
   * [Nodes](https://kodi.wiki/view/Video_nodes)
   * [Basic Playlists](https://kodi.wiki/view/Basic_playlists)
