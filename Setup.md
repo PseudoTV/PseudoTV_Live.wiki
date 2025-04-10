@@ -1,8 +1,19 @@
 # Channel Manager
 
+# Paths
+
+* [["Pagination Size & Interleave"|Settings#Parser]] influence channel configurations.
+
+* It's recommend [[Smart-Playlists & Nodes|Getting-Started#supported-playlists]] paths are used when applicable.
+
+* In order to use external path; first add the path as a [Kodi video source](https://kodi.wiki/view/Adding_video_sources#Adding_Sources)
+
+
+
+
 ## Advanced Channel Rules
 
-* Advanced Channel rules are channel specific, they override global rules which are the default rules for all channels. However, Smart-Playlistscontain their own set of rules that superseded all others. Hierarchy example: `Smart-Playlist Rules ─> Advanced Channel Rules -> Global Channel Rules`.
+* Advanced Channel rules are channel specific, they override global rules which are the default rules for all channels. However, Smart-Playlists contain their own set of rules that superseded all others. Hierarchy example: `Smart-Playlist Rules ─> Advanced Channel Rules -> Global Channel Rules`.
 
 * When assigning channel rules keep in mind the "ID" number associated with the rule is in sequential order with rule order. Lowest rule ids run first then to highest. This may come into play when stacking multiple rules.
 
