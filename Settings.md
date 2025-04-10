@@ -67,9 +67,9 @@ Global Settings are the default base rules for all channels. Use Advanced Channe
 * **"Interleave set value"** - Interleave content from each path before finalizing the channel. Applies to multiple path configurations where each path is parsed individually. See examples below, FYI not to be confused with Even Show Distribution. 
 
      
-    `# Paths      [[  PATH1  ],[     PATH2     ],[       PATH3       ]]`
+    `# Paths      [[    PATH1    ],[    PATH2    ],[    PATH3    ]]`
 
-    `# In         [[1,2,3,4,5],['a','b','c','d'],['A','B','C','D','E']]`
+    `# In         [[1, 2, 3, 4, 5],['a', 'b', 'c', 'd'],['A', 'B', 'C', 'D', 'E']]`
 
     `# Out sets=0 [1, 2, 3, 4, 5, 'a', 'b', 'c', 'd', 'A', 'B', 'C', 'D', 'E'] `
 
