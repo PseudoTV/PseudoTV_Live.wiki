@@ -6,8 +6,9 @@
 
 * It's recommend [[Smart-Playlists & Nodes|Getting-Started#supported-playlists]] paths are used when applicable.
 
-* In order to use external path; first add the path as a [Kodi video source](https://kodi.wiki/view/Adding_video_sources#Adding_Sources)
+* In order to use external paths first add the path to [Kodi video sources](https://kodi.wiki/view/Adding_video_sources#Adding_Sources)
 
+* 
 
 
 
