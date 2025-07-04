@@ -66,16 +66,14 @@ Global Settings are the default base rules for all channels. Use Advanced Channe
 
 * **"Interleave set value"** - Interleave content from each path before finalizing the channel. Applies to multiple path configurations where each path is parsed individually. See examples below, FYI not to be confused with Even Show Distribution. 
 
-     
-    `# Paths      [[    PATH1    ],[    PATH2    ],[    PATH3    ]]`
-
-    `# In         [[1, 2, 3, 4, 5],['a', 'b', 'c', 'd'],['A', 'B', 'C', 'D', 'E']]`
-
-    `# Out sets=0 [1, 2, 3, 4, 5, 'a', 'b', 'c', 'd', 'A', 'B', 'C', 'D', 'E'] `
-
-    `# Out sets=1 [1, 'a', 'A', 2, 'b', 'B', 3, 'c', 'C', 4, 'd', 'D', 5, 'E'] `
-
-    `# Out sets=2 [1, 2, 'a', 'b', 'A', 'B', 3, 4, 'c', 'd', 'C', 'D', 5, 'E'] `
+    `# Paths                    [[    PATH1    ], [    PATH2    ], [    PATH3    ]]`
+    `# In                       [[1, 2, 3, 4], ['a', 'b' , 'c'], ['A', 'B', 'C', 'D', 'E']]`
+    `# Out sets=0 repeats=False [1, 2, 3, 4, 'a', 'b', 'c', 'A', 'B', 'C', 'D', 'E']`
+    `# Out sets=1 repeats=False [1, 'a', 'A', 2, 'b', 'B', 3, 'c', 'C', 4, 'D', 'E']`
+    `# Out sets=2 repeats=False [1, 2, 'a', 'b', 'A', 'B', 3, 4, 'c', 'C', 'D', 'E']`
+    `# Out sets=0 repeats=True  [1, 2, 3, 4, 'a', 'b', 'c', 'A', 'B', 'C', 'D', 'E']`
+    `# Out sets=1 repeats=True  [1, 'a', 'A', 2, 'b', 'B', 3, 'c', 'C', 4, 'a', 'D', 1, 'b', 'E']`
+    `# Out sets=2 repeats=True  [1, 2, 'a', 'b', 'A', 'B', 3, 4, 'c', 'a', 'C', 'D', 1, 2, 'b', 'c', 'E', 'A']`
 
 * **"Even Show Distribution"** - After finalizing channel content ie. "Interleaving". Group available content by TV Show Title with the option of putting available content in episode order and movies by year. Non TV content will be append at the end of each block. *See example below.
 
