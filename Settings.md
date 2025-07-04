@@ -95,7 +95,7 @@ Global Settings are the default base rules for all channels. Use Advanced Channe
 
 * **"Server Status"** - PseudoTV's file server status. ie. This instance of PseudoTV Live is hosting files for other instances to use.
 
-* **"TCP Port"** - It is recommend you leave this port unchanged. However, if a conflict arises change as needed.
+* **"TCP Port"** - It is recommend you leave this port unchanged. However, if a conflict arises change all instances of PseudoTV on your network to the same port.
 
 * **"ZeroConf Status"** - Kodi's ZeroConf status. ie. This instance of Kodi is announcing itself over your local network allowing other instances of Kodi to recognize it. Required for automatic multi-room. If offline, click to enable.
 
