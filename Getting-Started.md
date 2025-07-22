@@ -27,7 +27,7 @@
 
 # Supported Formats
   
-  * [Kodi Supported Formats](https://kodi.wiki/view/Features_and_supported_formats)
+  * [Kodi Supported Formats](https://kodi.wiki/view/Features_and_supported_formats#Format_support)
   * [[PseudoTV Supported Duration Parsers|Settings#parser]]
 
 # Features
