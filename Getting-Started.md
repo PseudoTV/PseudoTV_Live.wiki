@@ -8,11 +8,12 @@
    * [NAS, NFS or SMB shared media w/ Scraped media](https://kodi.wiki/view/Scrapers)
    * [Apple's Bonjour service (Windows)](https://support.apple.com/en-us/106380)
 
-# Installation
-   - [Help with installation](https://kodi.wiki/view/Archive:Install_add-ons_from_zip_files)
-   * Method 1: Install [Lunatixz Beta repository](https://github.com/Lunatixz/KODI_Addons/raw/master/zips/repository.lunatixz)
-   * Method 2: Install [PseudoTV Live repository](https://github.com/PseudoTV/PseudoTV_Live/tree/master/zips/repository.pseudotv)
-   * Method 3: Add the following link ["https://tinyurl.com/32tjnut4"](https://tinyurl.com/32tjnut4) to Kodi's File Manager.
+# Required
+   * [Install Repository](https://kodi.wiki/view/Archive:Install_add-ons_from_zip_files)
+     1. Method 1: Install [Lunatixz Beta repository](https://github.com/Lunatixz/KODI_Addons/raw/master/zips/repository.lunatixz)
+     1. Method 2: Install [PseudoTV Live repository](https://github.com/PseudoTV/PseudoTV_Live/tree/master/zips/repository.pseudotv)
+     1. Method 3: Add the following link ["https://tinyurl.com/32tjnut4"](https://tinyurl.com/32tjnut4) to Kodi's File Manager.
+   * [Kodi PVR backend IPTV-Simple](https://kodi.wiki/view/Add-on:PVR_IPTV_Simple_Client) *PseudoTV Live will self configure the PVR backend by default.
 
 # Supported Playlists
 
