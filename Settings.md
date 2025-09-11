@@ -62,7 +62,7 @@ Global Settings are the default base rules for all channels. Use Advanced Channe
 
 * **"Save Accurate Duration to Kodi Library"** - Replace Kodi's database duration values with those parsed and deemed accurate either by sourcing the meta directly from the media file or by Kodi's player using ffmpeg.
 
-* **"Interleave set value"** - Interleave content from each path before finalizing the channel. Applies to multiple path configurations where each path is parsed individually. See examples below, FYI not to be confused with Even Show Distribution. (‡) Note: "repeats" help distribute media between paths of unequal quantity allowing uniformity between between them.
+* **"Interleave set value"** - Interleave content from each path before finalizing the channel. Applies to multiple path configurations where each path is parsed individually. See examples below, FYI not to be confused with Even Show Distribution. (‡) Note: "repeats" help distribute media between paths of unequal quantity allowing uniformity.
 
     `# Paths___________________ [[    PATH1    ], [    PATH2    ], [    PATH3    ]]`
 
