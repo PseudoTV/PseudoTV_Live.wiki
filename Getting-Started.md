@@ -12,7 +12,7 @@
    * [Install Repository](https://kodi.wiki/view/Archive:Install_add-ons_from_zip_files)
      1. Method 1: [Lunatixz Beta repository](https://github.com/Lunatixz/KODI_Addons/raw/master/zips/repository.lunatixz)
      1. Method 2: [PseudoTV Live repository](https://github.com/PseudoTV/PseudoTV_Live/tree/master/zips/repository.pseudotv)
-     1. Method 3: Add the following link ["https://tinyurl.com/32tjnut4"](https://tinyurl.com/32tjnut4) to Kodi's File Manager.
+     1. Method 3: Add the following link ["https://tinyurl.com/32tjnut4"](https://tinyurl.com/Lunatixz-Kodi) to Kodi's File Manager.
    * PseudoTV Live Video-Plugin from the repository above.
    * [IPTV-Simple](https://kodi.wiki/view/Add-on:PVR_IPTV_Simple_Client) *PseudoTV Live will self configure the PVR backend by default.
 
