@@ -62,8 +62,7 @@ Global Settings are the default base rules for all channels. Use Advanced Channe
 
 * **"Save Accurate Duration to Kodi Library"** - Replace Kodi's database duration values with those parsed and deemed accurate either by sourcing the meta directly from the media file or by Kodi's player using ffmpeg.
 
-* **"Interleave set value"** - Interleave content from each path before finalizing the channel. Applies to multiple path configurations where each path is parsed individually. See examples below, FYI not to be confused with Even Show Distribution. 
-
+* **"Interleave set value"** - Interleave content from each path before finalizing the channel. Applies to multiple path configurations where each path is parsed individually. See examples below, FYI not to be confused with Even Show Distribution. (‡) Note: "repeats" help distribute media between paths of unequal quantity allowing uniformity between between them.
 
     `# Paths___________________ [[    PATH1    ], [    PATH2    ], [    PATH3    ]]`
 
@@ -82,7 +81,7 @@ Global Settings are the default base rules for all channels. Use Advanced Channe
     `# Out sets=2 repeats=True_ [1, 2, 'a', 'b', 'A', 'B', 3, 4, 'c', 'a', 'C', 'D', 1, 2, 'b', 'c', 'E', 'A']`
 
 
-* **"Even Show Distribution"** - After finalizing channel content ie. "Interleaving". Group available content by TV Show Title with the option of putting available content in episode order and movies by year. Non TV content will be append at the end of each block. *See example below.
+* **"Even Show Distribution"** - After finalizing channel content ie. "Interleaving". Group available content by TV Show Title with the option of putting available content in episode order and movies by year. The remaining content will be append at the end of each block. *See example below.
 
     `# In 
      [TVShow-1 (01x04), Movie (1985), TVShow-1 (01x02), TVShow-1 (01x03), Movie (1983), Movie (1982), TVShow-1 (01x01), TVShow-2 (01x04), Movie (1981), TVShow-2 (01x02), TVShow-2 (01x03), TVShow-2 (01x01), Movie (1984)]`
