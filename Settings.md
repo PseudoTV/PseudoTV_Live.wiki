@@ -129,6 +129,6 @@ Global Settings are the default base rules for all channels. Use Advanced Channe
 (‡) Note: You won't be able to view the key again once you leave this page, so make sure to save it somewhere safe.
  It's important to remember that your API key is like a password, so treat it as confidential information. Only you should know it and if it falls into the wrong hands, others may be able to use it to access OpenRouter services using your account.
 
-* Setup OpenRouters [BYOK↗](https://openrouter.ai/announcements/1-million-free-byok-requests-per-month) to unlock "Unlimited API".
+* Enter your OpenRouter API key into PseudoTV Live Settings
 
-* Enter your API key into PseudoTV Live Settings
+* Setup OpenRouter [BYOK↗](https://openrouter.ai/announcements/1-million-free-byok-requests-per-month) to unlock "Unlimited API".
