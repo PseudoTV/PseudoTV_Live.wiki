@@ -117,3 +117,16 @@ Global Settings are the default base rules for all channels. Use Advanced Channe
 
 * **"JSONRPC Delay"** - Some Kodi device may crash during rapidly repeating json calls. This settings controls the delay between calls in milliseconds. A high value can greatly impact your pseudo experience and it is recommend only for advanced users. Setting also applies to throttling channel surfing calls in-order to reduce thread collision.
 
+# Integrations
+
+## OpenRouter - How to Get API key
+
+* Visit the [OpenRouter↗](https://openrouter.ai/) website and create an account. Click the Sign in button in the top right corner and then Sign up to create your account.
+
+* Navigate to the API Keys Section; Once signed in, go to [API Keys↗](https://openrouter.ai/settings/keys) section.
+
+* Generate New API Key by clicking the Create Key button and give it a descriptive name, and optionally, a credit limit.
+(‡) Note: You won't be able to view the key again once you leave this page, so make sure to save it somewhere safe.
+ It's important to remember that your API key is like a password, so treat it as confidential information. Only you should know it and if it falls into the wrong hands, others may be able to use it to access OpenRouter services using your account.
+
+* Enter your API key into PseudoTV Live Settings
