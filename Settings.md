@@ -105,18 +105,6 @@ Global Settings are the default base rules for all channels. Use Advanced Channe
 
 * **"Select Servers"** - Select found instances of PseudoTV for local multi-room configuration.
 
-# Miscellaneous
-
-## Debugging
-
-* **"Debugging"** - [[See Support|Support#prerequisites]]
-
-* **"Queue Executor"** - Enable threaded executors when running queue functions. Users may experience performance improvements at the expense of memory and system stability. 
-
-* **"Disable Cache"** - Disable all persistent and volatile cache.
-
-* **"JSONRPC Delay"** - Some Kodi device may crash during rapidly repeating json calls. This settings controls the delay between calls in milliseconds. A high value can greatly impact your pseudo experience and it is recommend only for advanced users. Setting also applies to throttling channel surfing calls in-order to reduce thread collision.
-
 # Integrations
 
 ## OpenRouter - How to Get API key
@@ -132,3 +120,15 @@ Global Settings are the default base rules for all channels. Use Advanced Channe
 * Enter your OpenRouter API key into PseudoTV Live Settings
 
 * Setup OpenRouter [BYOK↗](https://openrouter.ai/announcements/1-million-free-byok-requests-per-month) to unlock "Unlimited API".
+
+# Miscellaneous
+
+## Debugging
+
+* **"Debugging"** - [[See Support|Support#prerequisites]]
+
+* **"Queue Executor"** - Enable threaded executors when running queue functions. Users may experience performance improvements at the expense of memory and system stability. 
+
+* **"Disable Cache"** - Disable all persistent and volatile cache.
+
+* **"JSONRPC Delay"** - Some Kodi device may crash during rapidly repeating json calls. This settings controls the delay between calls in milliseconds. A high value can greatly impact your pseudo experience and it is recommend only for advanced users. Setting also applies to throttling channel surfing calls in-order to reduce thread collision.
