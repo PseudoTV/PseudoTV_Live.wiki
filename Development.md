@@ -9,6 +9,8 @@
 * RULES_ACTION_CHANNEL_BUILD_FILEARRAY_PRE   - Initial FileArray (build bypass)
 * RULES_ACTION_CHANNEL_BUILD_PATH            - Alter parsing directory prior to build
 * RULES_ACTION_CHANNEL_BUILD_FILELIST_PRE    - Initial FileList prior to fillers, after interleaving
+* RULES_ACTION_CHANNEL_REQUEST_PRE           - 
+* RULES_ACTION_CHANNEL_REQUEST_POST          - 
 * RULES_ACTION_CHANNEL_BUILD_FILELIST_POST   - Final FileList after fillers
 * RULES_ACTION_CHANNEL_BUILD_TIME_PRE        - FileList prior to scheduling
 * RULES_ACTION_CHANNEL_BUILD_TIME_POST       - FileList after scheduling
@@ -16,8 +18,6 @@
 * RULES_ACTION_CHANNEL_STOP                  - restore channel global
 * RULES_ACTION_CHANNEL_TEMP_CITEM            - Temporary citem changes, rule injection
 * RULES_ACTION_CHANNEL_BUILD_FILELIST_RETURN - 
-* RULES_ACTION_CHANNEL_REQUEST_PRE           - 
-* RULES_ACTION_CHANNEL_REQUEST_POST          - 
 
 https://raw.githubusercontent.com/PseudoTV/PseudoTV_Live/refs/heads/master/plugin.video.pseudotv.live/remotes/rule.json
 https://raw.githubusercontent.com/PseudoTV/PseudoTV_Live/refs/heads/nightly/plugin.video.pseudotv.live/remotes/channels.json
