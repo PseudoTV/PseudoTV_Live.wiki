@@ -44,7 +44,7 @@ Adding Content:
 
    Ex. `plugin://plugin.video.youtube/play/?playlist_id=PL4mjwxcyyfPhjYqacwB0aUnu-In_NWMyP&action=list&order=random`
 
-1. Place one or more video url below into a standard playlist `.cue,.m3u,.m3u8,.strm,.pls,.wpl`, then select "Add Path", "Basic Playlist" and select the playlist.
+* Method 3. Place one or more video url below into a standard playlist `.cue,.m3u,.m3u8,.strm,.pls,.wpl`, then select "Add Path", "Basic Playlist" and select the playlist.
 
    * Video - `plugin://plugin.video.youtube/play/?video_id=qDBGsUhyZc8`
 
