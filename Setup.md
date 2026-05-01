@@ -30,9 +30,9 @@ It is recommend users follow the directions below to insure Youtube compatibilit
 1. Log In to Youtube, then export the cookie file to '/userdata/addon_data/plugin.video.pseudotv.live/www.youtube.com_cookies.txt'.
 
 
-Methods (Channel Manager):
+Adding Content:
 
-1. "Add Path", "Video Sources", Select one of the supported plugins, navigate until you find a path with content you'd like to use.
+1. Open the PseudoTV Channel Manager, configure a channel than "Add Path", "Video Sources", Select one of the supported plugins, navigate until you find a path with content you'd like to use.
 
 1. Place one or more of the paths below into a strm file, then select "Add Path", "Import from Strm", then select one of the paths.
 
