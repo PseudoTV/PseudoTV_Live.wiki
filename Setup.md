@@ -32,9 +32,10 @@ It is recommend users follow the directions below to insure Youtube compatibilit
 
 Adding Content:
 
-1. Open the PseudoTV Channel Manager, configure a channel than "Add Path", "Video Sources", Select one of the supported plugins, navigate until you find a path with content you'd like to use.
 
-1. Place one or more of the paths below into a strm file, then select "Add Path", "Import from Strm", then select one of the paths.
+* Method 1. Open the PseudoTV Channel Manager, configure a channel than "Add Path", "Video Sources", Select one of the supported plugins, navigate until you find a path with content you'd like to use.
+
+* Method 2. Place one or more of the paths below into a strm file, then select "Add Path", "Import from Strm", then select one of the paths.
 
    * Channel - `plugin://plugin.video.youtube/play/?channel_id=UCcKfSNBlSTsfT-WgPmCVyXQ&action=list`
    * Playlist - `plugin://plugin.video.youtube/play/?playlist_id=PL4mjwxcyyfPhjYqacwB0aUnu-In_NWMyP&action=list`
