@@ -27,7 +27,7 @@ Supported Plugins: `plugin.video.youtube, plugin.video.tubed, plugin.video.invid
 
 It is recommend users follow the directions below to insure Youtube compatibility with PseudoTV.
 1. Install a cookie saving utility to your PC browser. Ex. https://chromewebstore.google.com/detail/get-cookiestxt-locally
-1. Log In to Youtube, then export the cookie file to '/userdata/addon_data/plugin.video.pseudotv.live/www.youtube.com_cookies.txt'.
+1. Log In to Youtube, then export the cookie file to '[./](https://kodi.wiki/view/Special_protocol#Default_OS_mappings)userdata/addon_data/plugin.video.pseudotv.live/www.youtube.com_cookies.txt'.
 
 
 Adding Content:
