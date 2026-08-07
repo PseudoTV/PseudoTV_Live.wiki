@@ -1,6 +1,9 @@
-# Intro
+[0m
+> build · mimo-v2.5-free
+[0m
+# Development
 
-# Advanced Rules
+## Advanced Rules
 
 ## Instances 
 
