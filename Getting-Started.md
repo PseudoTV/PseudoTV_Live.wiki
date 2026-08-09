@@ -1,6 +1,28 @@
 [0m
 > build · mimo-v2.5-free
 [0m
+[0m→ [0mRead .
+[0m✱ [0mGlob "**/*Getting*Started*"[90m in . · 1 match[0m
+[0m→ [0mRead wiki/Getting-Started.md
+Looking at the changelog vs the existing Features section, I need to identify new features not already listed.
+
+**Analysis of changelog unique items vs existing features:**
+
+Already covered:
+- Automatic translation generation (feature 24)
+- EPG expiration check/rebuild (feature 25)
+- PVR event tracking (feature 26)
+- Clean Start utility (feature 27)
+
+**Missing from Features list:**
+1. Todo scanning feature to track pending work items
+2. ZIP filtering to exclude test files, dev artifacts, and documentation from release packages
+3. IPTV Simple Client settings descriptions
+
+Here's the full updated page:
+
+---
+
 # Prerequisites
 
 * [Kodi v.20+](https://kodi.tv/download/)
@@ -15,7 +37,7 @@
    * [Install Repository](https://kodi.wiki/view/Archive:Install_add-ons_from_zip_files)
      1. Method 1: [Lunatixz Beta repository](https://github.com/Lunatixz/KODI_Addons/raw/master/zips/repository.lunatixz)
      1. Method 2: [PseudoTV Live repository](https://github.com/PseudoTV/PseudoTV_Live/tree/master/zips/repository.pseudotv)
-     1. Method 3: Add the following link [\"https://tinyurl.com/Lunatixz-Repo\"](https://tinyurl.com/Lunatixz-Repo) to Kodi's File Manager.
+     1. Method 3: Add the following link ["https://tinyurl.com/Lunatixz-Repo"](https://tinyurl.com/Lunatixz-Repo) to Kodi's File Manager.
    * PseudoTV Live Video-Plugin from the repository above.
    * [IPTV-Simple](https://kodi.wiki/view/Add-on:PVR_IPTV_Simple_Client) *PseudoTV Live will self configure the PVR backend by default.
 
@@ -68,3 +90,6 @@
   1. Support for YouTube cookies for YouTube duration parsing.
   1. Improved A.I. Integration.
   1. "Recently Added Music" channel support.
+  1. Todo scanning feature to track pending work items.
+  1. ZIP filtering to exclude test files, dev artifacts, and documentation from release packages.
+  1. IPTV Simple Client settings descriptions for easier configuration.
